@@ -8317,5 +8317,100 @@
     "queriedAt": "2026-11-22T14:16:35.809Z",
     "query": "1001 Fischer Blvd Ste 2, Toms River, NJ, 08753-3818, United States",
     "error": "no result"
+  },
+  "No 233,Detongqiao road, Wenjiang district, Chengdu city, Sichuan province, China, Chengdu, 611130, China": {
+    "queriedAt": "2026-11-29T15:11:30.119Z",
+    "query": "No 233,Detongqiao road, Wenjiang district, Chengdu city, Sichuan province, China, Chengdu, 611130, China",
+    "error": "no result"
+  },
+  "4134 Via Mar De Delfinas, San Diego, CA, 92130, United States": {
+    "lat": 32.917385,
+    "lon": -117.2247047,
+    "queriedAt": "2026-11-29T15:11:31.605Z",
+    "query": "4134 Via Mar De Delfinas, San Diego, CA, 92130, United States"
+  },
+  "856 Ovates Lane, Wilmington, NC, 28409, United States": {
+    "queriedAt": "2026-11-29T15:11:33.056Z",
+    "query": "856 Ovates Lane, Wilmington, NC, 28409, United States",
+    "error": "no result"
+  },
+  "372-1, Mangyang-ri, Onyang-eup, Ulju-gun, ULSAN, 44969, Korea (South)": {
+    "queriedAt": "2026-11-29T15:11:34.660Z",
+    "query": "372-1, Mangyang-ri, Onyang-eup, Ulju-gun, ULSAN, 44969, Korea (South)",
+    "error": "no result"
+  },
+  "191 Elm St, Milford, NH, 03055, United States": {
+    "lat": 42.839376,
+    "lon": -71.6676513,
+    "queriedAt": "2026-11-29T15:11:36.308Z",
+    "query": "191 Elm St, Milford, NH, 03055, United States"
+  },
+  "4708 Crooked oak ln, Charlotte, NC, 28226, United States": {
+    "lat": 35.1413175,
+    "lon": -80.7987455,
+    "queriedAt": "2026-11-29T15:11:37.819Z",
+    "query": "4708 Crooked oak ln, Charlotte, NC, 28226, United States"
+  },
+  "1191 Monterey Pass Road, Monterey Park, CA, 91754, United States": {
+    "lat": 34.0486057,
+    "lon": -118.16094,
+    "queriedAt": "2026-11-29T15:11:39.288Z",
+    "query": "1191 Monterey Pass Road, Monterey Park, CA, 91754, United States"
+  },
+  "29129 clark rd, lucerne valley, CA, 92356, United States": {
+    "lat": 34.4364077,
+    "lon": -116.9698161,
+    "queriedAt": "2026-11-29T15:11:41.049Z",
+    "query": "29129 clark rd, lucerne valley, CA, 92356, United States"
+  },
+  "123 anywhere st, Shingle Springs, CA, 95682, United States": {
+    "queriedAt": "2026-11-29T15:11:42.639Z",
+    "query": "123 anywhere st, Shingle Springs, CA, 95682, United States",
+    "error": "no result"
+  },
+  "10640 glenmary rd, prince george, BC, v2k5e7, Canada": {
+    "queriedAt": "2026-11-29T15:11:44.107Z",
+    "query": "10640 glenmary rd, prince george, BC, v2k5e7, Canada",
+    "error": "no result"
+  },
+  "1234 Somewhere Place, Someplaceopolis, CA, 93550, United States": {
+    "queriedAt": "2026-11-29T15:11:45.488Z",
+    "query": "1234 Somewhere Place, Someplaceopolis, CA, 93550, United States",
+    "error": "no result"
+  },
+  "2540 Barryknoll st, Kettering, OH, 45420, United States": {
+    "lat": 39.7110171,
+    "lon": -84.1213133,
+    "queriedAt": "2026-11-29T15:11:46.853Z",
+    "query": "2540 Barryknoll st, Kettering, OH, 45420, United States"
+  },
+  "20910 Royal Anne Rd, Bothell, WA, 98021, United States": {
+    "lat": 47.8083172,
+    "lon": -122.2257271,
+    "queriedAt": "2026-11-29T15:11:48.572Z",
+    "query": "20910 Royal Anne Rd, Bothell, WA, 98021, United States"
+  },
+  "48931 Beacon Square, Macomb, MI, 48044, United States": {
+    "lat": 42.6571074,
+    "lon": -82.9285494,
+    "queriedAt": "2026-11-29T15:11:50.534Z",
+    "query": "48931 Beacon Square, Macomb, MI, 48044, United States"
+  },
+  "1111, 1111, 11111, Albania": {
+    "queriedAt": "2026-11-29T15:11:52.101Z",
+    "query": "1111, 1111, 11111, Albania",
+    "error": "no result"
+  },
+  "E. Badger Rd., Kennewick, WA, 99338, United States": {
+    "lat": 46.1986094,
+    "lon": -119.1536705,
+    "queriedAt": "2026-11-29T15:11:53.771Z",
+    "query": "E. Badger Rd., Kennewick, WA, 99338, United States"
+  },
+  "307 us route 202, Greene, ME, 04326, United States": {
+    "lat": 44.1998701,
+    "lon": -70.1192073,
+    "queriedAt": "2026-11-29T15:11:55.559Z",
+    "query": "307 us route 202, Greene, ME, 04326, United States"
   }
 }
