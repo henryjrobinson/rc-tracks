@@ -8412,5 +8412,56 @@
     "lon": -70.1192073,
     "queriedAt": "2026-11-29T15:11:55.559Z",
     "query": "307 us route 202, Greene, ME, 04326, United States"
+  },
+  "Jalan Bukit Tinggi Masjid Tanah, Kampung Balik Batu Melaka, 78300, Malaysia": {
+    "queriedAt": "2026-12-06T15:19:14.567Z",
+    "query": "Jalan Bukit Tinggi Masjid Tanah, Kampung Balik Batu Melaka, 78300, Malaysia",
+    "error": "no result"
+  },
+  "37 Greenstone Street, Rolleston, 07614, New Zealand": {
+    "lat": -43.6021461,
+    "lon": 172.3612455,
+    "queriedAt": "2026-12-06T15:19:15.899Z",
+    "query": "37 Greenstone Street, Rolleston, 07614, New Zealand"
+  },
+  "200 Peoples Plaza, Newark, DE, 19702, United States": {
+    "lat": 39.6023389,
+    "lon": -75.746636,
+    "queriedAt": "2026-12-06T15:19:17.166Z",
+    "query": "200 Peoples Plaza, Newark, DE, 19702, United States"
+  },
+  "207 M ST, ROCK SPRINGS, WY, 82901, United States": {
+    "lat": 41.5903332,
+    "lon": -109.2182089,
+    "queriedAt": "2026-12-06T15:19:18.626Z",
+    "query": "207 M ST, ROCK SPRINGS, WY, 82901, United States"
+  },
+  "33899 Gloria Avenue, North Ridgeville, OH, 44039, United States": {
+    "lat": 41.3945159,
+    "lon": -81.9897802,
+    "queriedAt": "2026-12-06T15:19:20.076Z",
+    "query": "33899 Gloria Avenue, North Ridgeville, OH, 44039, United States"
+  },
+  "137 Clay Rd, Rochester, NY, 14623, United States": {
+    "lat": 43.0919061,
+    "lon": -77.6155088,
+    "queriedAt": "2026-12-06T15:19:21.741Z",
+    "query": "137 Clay Rd, Rochester, NY, 14623, United States"
+  },
+  "Garfield Sobers Sports Complex, Bridgetown, Saint Michael Barbados, 00000, Barbados": {
+    "queriedAt": "2026-12-06T15:19:23.162Z",
+    "query": "Garfield Sobers Sports Complex, Bridgetown, Saint Michael Barbados, 00000, Barbados",
+    "error": "no result"
+  },
+  "107 east lockhart street, sayre, PA, 18840, United States": {
+    "lat": 41.9818624,
+    "lon": -76.5128441,
+    "queriedAt": "2026-12-06T15:19:24.679Z",
+    "query": "107 east lockhart street, sayre, PA, 18840, United States"
+  },
+  "Embassy Suites 5800 Rockside Woods Blvd N, Independence, OH, 44131, United States": {
+    "queriedAt": "2026-12-06T15:19:26.199Z",
+    "query": "Embassy Suites 5800 Rockside Woods Blvd N, Independence, OH, 44131, United States",
+    "error": "no result"
   }
 }
