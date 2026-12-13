@@ -8463,5 +8463,78 @@
     "queriedAt": "2026-12-06T15:19:26.199Z",
     "query": "Embassy Suites 5800 Rockside Woods Blvd N, Independence, OH, 44131, United States",
     "error": "no result"
+  },
+  "1645 S. Bentsen Palm Drive, Palmview, TX, 78572, United States": {
+    "lat": 26.2293292,
+    "lon": -98.3714849,
+    "queriedAt": "2026-12-13T21:09:04.022Z",
+    "query": "1645 S. Bentsen Palm Drive, Palmview, TX, 78572, United States"
+  },
+  "123 Watch Lane, A place, OH, 45478, United States": {
+    "queriedAt": "2026-12-13T21:09:05.913Z",
+    "query": "123 Watch Lane, A place, OH, 45478, United States",
+    "error": "no result"
+  },
+  "10050 nw 11th manor, Coral springs, FL, 33172, United States": {
+    "lat": 26.2458687,
+    "lon": -80.2584766,
+    "queriedAt": "2026-12-13T21:09:07.684Z",
+    "query": "10050 nw 11th manor, Coral springs, FL, 33172, United States"
+  },
+  "2635 S. Broad St., Hamilton, NJ, 08610, United States": {
+    "lat": 40.191928,
+    "lon": -74.7148634,
+    "queriedAt": "2026-12-13T21:09:10.124Z",
+    "query": "2635 S. Broad St., Hamilton, NJ, 08610, United States"
+  },
+  "5150 FM917, CLEBURNE, TX, 76031, United States": {
+    "queriedAt": "2026-12-13T21:09:11.662Z",
+    "query": "5150 FM917, CLEBURNE, TX, 76031, United States",
+    "error": "no result"
+  },
+  "790 W Ave Q SteB, Palmdale, CA, 93551, United States": {
+    "queriedAt": "2026-12-13T21:09:13.657Z",
+    "query": "790 W Ave Q SteB, Palmdale, CA, 93551, United States",
+    "error": "no result"
+  },
+  "2371 state highway 3, Harrisville, NY, 13648, United States": {
+    "lat": 44.1599343,
+    "lon": -75.3156099,
+    "queriedAt": "2026-12-13T21:09:15.284Z",
+    "query": "2371 state highway 3, Harrisville, NY, 13648, United States"
+  },
+  "7678 ruby cres, prince george, BC, v2k3t8, Canada": {
+    "lat": 53.9981292,
+    "lon": -122.7976491,
+    "queriedAt": "2026-12-13T21:09:16.543Z",
+    "query": "7678 ruby cres, prince george, BC, v2k3t8, Canada"
+  },
+  "Hastings, East Sussex, TN33333, United Kingdom": {
+    "queriedAt": "2026-12-13T21:09:18.079Z",
+    "query": "Hastings, East Sussex, TN33333, United Kingdom",
+    "error": "no result"
+  },
+  "Via como 88, vittoria, 97019, Italy": {
+    "lat": 36.9499439,
+    "lon": 14.5309081,
+    "queriedAt": "2026-12-13T21:09:19.749Z",
+    "query": "Via como 88, vittoria, 97019, Italy"
+  },
+  "52 sweden st, caribou, ME, 04736, United States": {
+    "lat": 46.8599598,
+    "lon": -68.0144832,
+    "queriedAt": "2026-12-13T21:09:21.089Z",
+    "query": "52 sweden st, caribou, ME, 04736, United States"
+  },
+  "153 N. Springboro Pike, Dayton, OH, 45449, United States": {
+    "lat": 39.6385251,
+    "lon": -84.2250259,
+    "queriedAt": "2026-12-13T21:09:22.509Z",
+    "query": "153 N. Springboro Pike, Dayton, OH, 45449, United States"
+  },
+  "286 auriga rd, Bloomingdale, GA, 31302, United States": {
+    "queriedAt": "2026-12-13T21:09:24.502Z",
+    "query": "286 auriga rd, Bloomingdale, GA, 31302, United States",
+    "error": "no result"
   }
 }
