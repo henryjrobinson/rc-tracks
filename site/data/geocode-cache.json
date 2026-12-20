@@ -8536,5 +8536,62 @@
     "queriedAt": "2026-12-13T21:09:24.502Z",
     "query": "286 auriga rd, Bloomingdale, GA, 31302, United States",
     "error": "no result"
+  },
+  "3435 New Rd, Ransomville, NY, 14131-9652, United States": {
+    "lat": 43.2424495,
+    "lon": -78.857988,
+    "queriedAt": "2026-12-20T11:51:38.107Z",
+    "query": "3435 New Rd, Ransomville, NY, 14131-9652, United States"
+  },
+  "powai, mumbai, FL, 123456, United States": {
+    "queriedAt": "2026-12-20T11:51:39.708Z",
+    "query": "powai, mumbai, FL, 123456, United States",
+    "error": "no result"
+  },
+  "2338 New Leicester Highway, Asheville, NC, 28806, United States": {
+    "lat": 35.5906826,
+    "lon": -82.6033738,
+    "queriedAt": "2026-12-20T11:51:41.125Z",
+    "query": "2338 New Leicester Highway, Asheville, NC, 28806, United States"
+  },
+  "Brampton, Brampton, ON, L6R2S3, Canada": {
+    "lat": 43.6857541,
+    "lon": -79.7700677,
+    "queriedAt": "2026-12-20T11:51:42.754Z",
+    "query": "Brampton, Brampton, ON, L6R2S3, Canada"
+  },
+  "3163 roxford church rd, Dennison, OH, 44621, United States": {
+    "queriedAt": "2026-12-20T11:51:44.370Z",
+    "query": "3163 roxford church rd, Dennison, OH, 44621, United States",
+    "error": "no result"
+  },
+  "221 Whitehall Drive, Markham, ON, L3R 0T5, Canada": {
+    "lat": 43.8578512,
+    "lon": -79.344279,
+    "queriedAt": "2026-12-20T11:51:46.039Z",
+    "query": "221 Whitehall Drive, Markham, ON, L3R 0T5, Canada"
+  },
+  "21760 Ethanac Rd, Perris, CA, 92570, United States": {
+    "lat": 33.7431334,
+    "lon": -117.2209797,
+    "queriedAt": "2026-12-20T11:51:47.753Z",
+    "query": "21760 Ethanac Rd, Perris, CA, 92570, United States"
+  },
+  "old new England highway ravensworth, Singleton, 23300, Australia": {
+    "queriedAt": "2026-12-20T11:51:49.318Z",
+    "query": "old new England highway ravensworth, Singleton, 23300, Australia",
+    "error": "no result"
+  },
+  "14960 Holmes Road, Gregory, MI, 48137, United States": {
+    "lat": 42.4536178,
+    "lon": -84.088821,
+    "queriedAt": "2026-12-20T11:51:50.763Z",
+    "query": "14960 Holmes Road, Gregory, MI, 48137, United States"
+  },
+  "7305 Lewis Road, Fort Wayne, IN, 46818, United States": {
+    "lat": 41.1445654,
+    "lon": -85.1736908,
+    "queriedAt": "2026-12-20T11:51:52.239Z",
+    "query": "7305 Lewis Road, Fort Wayne, IN, 46818, United States"
   }
 }
