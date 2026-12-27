@@ -8593,5 +8593,45 @@
     "lon": -85.1736908,
     "queriedAt": "2026-12-20T11:51:52.239Z",
     "query": "7305 Lewis Road, Fort Wayne, IN, 46818, United States"
+  },
+  "1210 N WILLOW AVE, COOKEVILLE, TN, 38501, United States": {
+    "lat": 36.179866,
+    "lon": -85.5104517,
+    "queriedAt": "2026-12-27T12:53:34.071Z",
+    "query": "1210 N WILLOW AVE, COOKEVILLE, TN, 38501, United States"
+  },
+  "Private Track, Twin Falls, ID, 83301, United States": {
+    "queriedAt": "2026-12-27T12:53:35.806Z",
+    "query": "Private Track, Twin Falls, ID, 83301, United States",
+    "error": "no result"
+  },
+  "1800 S STADIUM DR, Edinburg, TX, 78539, United States": {
+    "lat": 26.284245,
+    "lon": -98.161234,
+    "queriedAt": "2026-12-27T12:53:37.477Z",
+    "query": "1800 S STADIUM DR, Edinburg, TX, 78539, United States"
+  },
+  "35 N Grant St, Brownsburg, IN, 46112, United States": {
+    "lat": 39.8425913,
+    "lon": -86.3911935,
+    "queriedAt": "2026-12-27T12:53:39.138Z",
+    "query": "35 N Grant St, Brownsburg, IN, 46112, United States"
+  },
+  "adfafdsafdsa, fdsafdsafdsa, 500018, China": {
+    "queriedAt": "2026-12-27T12:53:40.678Z",
+    "query": "adfafdsafdsa, fdsafdsafdsa, 500018, China",
+    "error": "no result"
+  },
+  "5911 riverside dr, fort Myers, FL, 33919, United States": {
+    "lat": 26.6031001,
+    "lon": -81.8930603,
+    "queriedAt": "2026-12-27T12:53:42.227Z",
+    "query": "5911 riverside dr, fort Myers, FL, 33919, United States"
+  },
+  "12 Cove St, New Bedford, MA, 02744, United States": {
+    "lat": 41.6167306,
+    "lon": -70.9137711,
+    "queriedAt": "2026-12-27T12:53:43.707Z",
+    "query": "12 Cove St, New Bedford, MA, 02744, United States"
   }
 }
