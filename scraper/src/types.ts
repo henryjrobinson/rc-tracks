@@ -1,9 +1,16 @@
 // The site imports this file too, so it must not import anything.
 
 /** What a track can be made of. The one list, for the scraper and the site. */
-export const SURFACES = ['dirt', 'carpet', 'asphalt', 'turf'] as const;
+export const SURFACES = ['dirt', 'carpet', 'asphalt', 'turf', 'foam'] as const;
 export type Surface = (typeof SURFACES)[number];
 export const isKnownSurface = (surface: Surface | 'unknown' | undefined): surface is Surface => surface !== undefined && surface !== 'unknown';
+
+/**
+ * The surface that the site may state. One from a web search is only a word somewhere in five search results,
+ * often about another track, so it stays in the data as a lead and is not shown.
+ */
+export const statedSurface = ({ surface, surfaceSource }: Pick<Track, 'surface' | 'surfaceSource'>): Surface | undefined =>
+  isKnownSurface(surface) && surfaceSource !== 'brave' ? surface : undefined;
 
 export type LiveStatus = 'live' | 'race' | 'idle' | 'unknown';
 

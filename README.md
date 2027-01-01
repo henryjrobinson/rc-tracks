@@ -17,7 +17,7 @@ npm run crawl       # writes ../site/data/tracks.json
 npm run geocode     # writes ../site/data/tracks.geocoded.json (uses Nominatim, ~1 req/sec)
 ```
 
-`geocode` also keeps the surfaces that an earlier run found on track websites or with a web search, because LiveRC names a surface for only about a quarter of the tracks.
+`geocode` also keeps the surfaces that an earlier run found on track websites or with a web search, because LiveRC names a surface for only about a quarter of the tracks. The site does not show a surface from a web search (`surfaceSource: brave`), because those were often wrong.
 
 Every request goes through `scraper/src/http.ts`, which keeps these rules:
 

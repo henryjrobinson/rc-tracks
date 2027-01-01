@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
-import type { GeocodedTrack } from '../../scraper/src/types';
+import { statedSurface, type GeocodedTrack } from '../../scraper/src/types';
 
 export type SiteTrack = GeocodedTrack & { countryName?: string };
 
@@ -13,5 +13,5 @@ const countryNames = new Intl.DisplayNames(['en'], { type: 'region' });
 export async function loadTracks(): Promise<SiteTrack[]> {
   const tracks = JSON.parse(await readFile(resolve(process.cwd(), 'data/tracks.geocoded.json'), 'utf-8')) as GeocodedTrack[];
   if (tracks.length === 0) throw new Error('data/tracks.geocoded.json has no tracks');
-  return tracks.map((track) => ({ ...track, countryName: track.countryCode && countryNames.of(track.countryCode) }));
+  return tracks.map((track) => ({ ...track, surface: statedSurface(track), countryName: track.countryCode && countryNames.of(track.countryCode) }));
 }

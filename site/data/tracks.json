@@ -120,7 +120,7 @@
     "website": "https://1upracing.com/",
     "facebook": "https://www.facebook.com/1upracing",
     "description": "Indoor 1/28 raceway with RCP track surface located just outside of St. George, Utah.",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": true,
     "scales": [
       "1/28"
@@ -137,7 +137,8 @@
       "sessionsThisMonth": 920,
       "videosThisMonth": 107
     },
-    "scrapedAt": "2026-12-27T12:24:33.113Z"
+    "scrapedAt": "2026-12-27T12:24:33.113Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "21jumpstreetrc",
@@ -997,7 +998,7 @@
     "phone": "+1 510-284-7705",
     "email": "robert4472@comcast.net",
     "description": "Local and Mobile RCP track for mini scale cars",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "lifetime": {
       "laps": 19770,
@@ -1011,7 +1012,8 @@
       "sessionsThisMonth": 0,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:25:11.052Z"
+    "scrapedAt": "2026-12-27T12:25:11.052Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "997rcraceway",
@@ -4056,7 +4058,7 @@
     "email": "rjainsc@gmail.com",
     "facebook": "http://www.facebook.com/blastrc",
     "description": "6k sf indoor rc racing . Mini z, micro-b, 1/28 scale rcp track. 40x60 arena with 30' driving stand onroad oval roval weekly club racing located in Asheville north Carolina,",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": true,
     "scales": [
       "1/28"
@@ -4074,7 +4076,8 @@
       "sessionsThisMonth": 0,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:27:23.659Z"
+    "scrapedAt": "2026-12-27T12:27:23.659Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "blenheimrccc",
@@ -8505,7 +8508,7 @@
     "website": "https://www.horizonhobby.com/on/demandware.store/Sites-horizon-us-Site/default/Stores-Details?storeID=15583",
     "facebook": "https://www.facebook.com/groups/1495722831086100",
     "description": "Indoor RCP for 1/28 Scale, and in warmer months- 1/10 Scale TT02 Parking Lot Races- Every Saturday Night starting at 8pm.",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": true,
     "scales": [
       "1/10",
@@ -8523,7 +8526,8 @@
       "sessionsThisMonth": 84,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:30:37.288Z"
+    "scrapedAt": "2026-12-27T12:30:37.288Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "dantonaraceway",
@@ -10919,7 +10923,7 @@
     "website": "http://www.etheridgeraceparts.com",
     "facebook": "https://www.facebook.com/ERPraceparts",
     "description": "We are located in Cottondale, AL and we are excited to open our track. We are using an RCP foam track. Check out our Facebook page for race dates and come join us!",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "lifetime": {
       "laps": 400646,
@@ -10933,7 +10937,8 @@
       "sessionsThisMonth": 32,
       "videosThisMonth": 55
     },
-    "scrapedAt": "2026-12-27T12:32:20.741Z"
+    "scrapedAt": "2026-12-27T12:32:20.741Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "etc",
@@ -13758,7 +13763,7 @@
     "phone": "+1 559-417-0039",
     "email": "imhester@yahoo.com",
     "description": "Personal Mini Z track in my garage made of 30cm RCP tiles!",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "lifetime": {
       "laps": 19,
@@ -13772,7 +13777,8 @@
       "sessionsThisMonth": 0,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:34:27.056Z"
+    "scrapedAt": "2026-12-27T12:34:27.056Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "hgr3d",
@@ -14236,7 +14242,7 @@
     "website": "http://www.huraceway.com",
     "facebook": "https://www.facebook.com/profile.php?id=61573195850172",
     "description": "Home grown indoor RCP 1/28 scale race track.",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": true,
     "scales": [
       "1/28"
@@ -14253,7 +14259,8 @@
       "sessionsThisMonth": 0,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:34:47.603Z"
+    "scrapedAt": "2026-12-27T12:34:47.603Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "hkrc",
@@ -14788,7 +14795,7 @@
     "countryCode": "US",
     "email": "hobbytownusa.spfd@att.net",
     "description": "🏎️ HobbyTown SPFD Race Club – Racing Fun for Everyone! Love RC cars? So do we! Welcome to the HobbyTown Race Club, where RC fans come together to race, hang out, and just have a good time. We’re all about small-scale cars and big-time fun. Whether you're just getting into RC's or you've been tuning chassis and chasing lap times for years, this is the place to be. No stress, no pressure—just cool people, cool cars, and some seriously fun racing. What We’re All About: Weekly Mini-Z races (stock & mod classes) Other Classes TBD Chill practice nights to test and tune Tips, tricks, and setups shared by fellow racers New drivers always welcome—no experience needed! Friendly, low-key vibes (but we still love close racing!) We run at HobbyTown Springfield Mo, and we've got a smooth RCP track, ple",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "lifetime": {
       "laps": 337858,
@@ -14802,7 +14809,8 @@
       "sessionsThisMonth": 0,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:35:10.722Z"
+    "scrapedAt": "2026-12-27T12:35:10.722Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "hobbytownstcharles",
@@ -16993,7 +17001,7 @@
     "website": "http://www.jaxgominizsrc.com",
     "facebook": "https://www.facebook.com/groups/1248792305896039",
     "description": "JaxGo Mini-Z's RC the only place for Kyosho Mini-Z's Racing on RCP Track in North East Florida.",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "lifetime": {
       "laps": 1693396,
@@ -17007,7 +17015,8 @@
       "sessionsThisMonth": 1032,
       "videosThisMonth": 72
     },
-    "scrapedAt": "2026-12-27T12:36:43.897Z"
+    "scrapedAt": "2026-12-27T12:36:43.897Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "jbrchobbies",
@@ -17028,7 +17037,7 @@
     "website": "http://www.jbrchobbies.com",
     "facebook": "https://www.facebook.com/groups/2113274946117831",
     "description": "Local Weekend tear down track on official RCP track, we follow the 28SRA official rules, with an onsite hobby store for track side support.",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "lifetime": {
       "laps": 64443,
@@ -17042,7 +17051,8 @@
       "sessionsThisMonth": 387,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:36:45.354Z"
+    "scrapedAt": "2026-12-27T12:36:45.354Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "jbrl",
@@ -20478,7 +20488,7 @@
     "countryCode": "US",
     "phone": "+1 805-497-3664",
     "description": "Marty's Hobbies will be running Mini Z or any 1/28 rc based races. The track we run is all RCP, and layouts will be changed periodically.",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "scales": [
       "1/28"
@@ -20495,7 +20505,8 @@
       "sessionsThisMonth": 548,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:39:16.964Z"
+    "scrapedAt": "2026-12-27T12:39:16.964Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "maximusrcraceway",
@@ -22460,7 +22471,7 @@
     "website": "https://neverlandhobbies.co.nz",
     "facebook": "https://www.facebook.com/profile.php?id=61569986527382",
     "description": "Mini-Z foam tile track featuring a technical, flowing layout that rewards precision and clean driving. Low to medium grip conditions with a strong focus on close, respectful racing in a family friendly environment.",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "lifetime": {
       "laps": 17542,
@@ -22474,7 +22485,8 @@
       "sessionsThisMonth": 17,
       "videosThisMonth": 24
     },
-    "scrapedAt": "2026-12-27T12:40:41.768Z"
+    "scrapedAt": "2026-12-27T12:40:41.768Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "newcastleonroadrc",
@@ -22591,7 +22603,7 @@
     "email": "nextlevel@nextlevelrccars.com",
     "website": "https://www.nextlevelrccars.com",
     "description": "We run RCP Track for 1:28 Scale Racing. Kyosho Mini-Z, PN Racing, XBility and Atomic R/C Cars. We also live stream on Youtube - Next Level R/C Cars - Canada",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "lifetime": {
       "laps": 658488,
@@ -22605,7 +22617,8 @@
       "sessionsThisMonth": 681,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:40:47.523Z"
+    "scrapedAt": "2026-12-27T12:40:47.523Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "nfbraceway",
@@ -23853,7 +23866,7 @@
     "email": "ontrackrcracing@gmail.com",
     "facebook": "https://www.facebook.com/profile.php?id=100086483566242",
     "description": "1/18th scale track foam track 1RC classes Traxxas Latrax Rally Mini B & Mini T",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "scales": [
       "1/18"
@@ -23870,7 +23883,8 @@
       "sessionsThisMonth": 51,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:41:43.502Z"
+    "scrapedAt": "2026-12-27T12:41:43.502Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "oorr",
@@ -28215,7 +28229,7 @@
     "countryCode": "US",
     "phone": "+1 760-739-0672",
     "description": "RCP Racing holds rc racing usually 2nd & 4th Sundays in the San Diego area and other neighboring cities w/ the fb group RC Racers of San Diego",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "lifetime": {
       "laps": 502405,
@@ -28229,7 +28243,8 @@
       "sessionsThisMonth": 79,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:44:51.863Z"
+    "scrapedAt": "2026-12-27T12:44:51.863Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "rcracingfinland",
@@ -32897,7 +32912,7 @@
     "phone": "+1 301-399-2893",
     "email": "serpentracer1@aol.com",
     "description": "24x16 RCP Track for 1/28 racing Classes: F1 Kyosho box stock truck Kyosho box stock Kyosho pro AAA class Stock pan car 2500kv Super Stock 2500kv plastic body 3500kv Gt lexan body Mod if we get enough",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "scales": [
       "1/28"
@@ -32915,7 +32930,8 @@
       "sessionsThisMonth": 732,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:48:15.321Z"
+    "scrapedAt": "2026-12-27T12:48:15.321Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "snakeriverrc",
@@ -33032,7 +33048,7 @@
     "countryCode": "US",
     "phone": "+1 530-925-6074",
     "description": "Indoor RCP track, large 3 tile and 2 tile",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": true,
     "lifetime": {
       "laps": 0,
@@ -33046,7 +33062,8 @@
       "sessionsThisMonth": 0,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:48:21.596Z"
+    "scrapedAt": "2026-12-27T12:48:21.596Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "sorrcc",
@@ -33332,7 +33349,7 @@
     "website": "https://www.speedsquad.net",
     "facebook": "https://www.facebook.com/SpeedSquadLLC",
     "description": "Small RCP track for 1/28 scale racing.",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "scales": [
       "1/28"
@@ -33349,7 +33366,8 @@
       "sessionsThisMonth": 0,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:48:34.958Z"
+    "scrapedAt": "2026-12-27T12:48:34.958Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "spransyraceway",
@@ -35666,7 +35684,7 @@
     "countryCode": "US",
     "phone": "+1 608-220-7269",
     "description": "1RC and Mini-Z, circle and road course racing indoors on RCP",
-    "surface": "unknown",
+    "surface": "foam",
     "indoor": false,
     "lifetime": {
       "laps": 10521,
@@ -35680,7 +35698,8 @@
       "sessionsThisMonth": 7,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:50:15.905Z"
+    "scrapedAt": "2026-12-27T12:50:15.905Z",
+    "surfaceSource": "liverc"
   },
   {
     "slug": "theracersden",

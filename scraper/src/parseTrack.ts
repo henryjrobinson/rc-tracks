@@ -195,6 +195,8 @@ export function inferSurface(text: string): Track['surface'] {
   if (/\bdirt\b/.test(t) || /\bclay\b/.test(t)) return 'dirt';
   if (/\basphalt\b/.test(t) || /\btarmac\b/.test(t) || /\bblacktop\b/.test(t)) return 'asphalt';
   if (/\bturf\b/.test(t) || /astro\s*turf/.test(t)) return 'turf';
+  // RCP is the brand of foam tile that most 1/28 tracks use. Foam alone can also mean tires.
+  if (/\brcp\b/.test(t) || /\bfoam\s+(tiles?|track)\b/.test(t)) return 'foam';
   // Track-style fallbacks (less reliable but better than unknown)
   if (/\boff[\s-]?road\b/.test(t) && /\boutdoor\b/.test(t)) return 'dirt';
   return 'unknown';
