@@ -173,105 +173,106 @@ export function TrackBrowser({ tracks }: Props) {
 
   return (
     <>
-      <div className="search-bar">
-        <input
-          type="search"
-          placeholder="Search by name, city, ZIP, or address…"
-          value={q}
-          onChange={(e) => setQ(e.target.value)}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter') {
-              e.preventDefault();
-              handleLocate();
-            }
-          }}
-          aria-label="Search tracks or location"
-          disabled={locating}
-        />
-        <button
-          type="button"
-          onClick={handleLocate}
-          className="btn-locate"
-          title={locateTitle}
-          aria-label={locateTitle}
-          disabled={locating}
-        >
-          <PinIcon />
-          <span className="btn-locate-label">{q.trim() ? 'Find' : 'Near me'}</span>
-        </button>
-        <select
-          value={radius}
-          onChange={(e) => setRadius(Number(e.target.value))}
-          aria-label="Search radius (miles)"
-        >
-          {RADIUS_OPTIONS.map((r) => (
-            <option key={r} value={r}>
-              within {r} mi
-            </option>
-          ))}
-        </select>
-      </div>
-
-      <div className="filter-bar">
-        <select value={country} onChange={(e) => setCountry(e.target.value)} aria-label="Filter by country">
-          <option value="">All countries</option>
-          {countries.map(([cc, { name, n }]) => (
-            <option key={cc} value={cc}>
-              {name} ({n})
-            </option>
-          ))}
-        </select>
-        {country === 'US' && (
-          <select value={usState} onChange={(e) => setUsState(e.target.value)} aria-label="Filter by US state">
-            <option value="">All US states</option>
-            {usStates.map(([code, n]) => (
-              <option key={code} value={code}>
-                {code} ({n})
+      <div className="controls">
+        <div className="search-bar">
+          <input
+            type="search"
+            placeholder="Search by name, city, ZIP, or address…"
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter') {
+                e.preventDefault();
+                handleLocate();
+              }
+            }}
+            aria-label="Search tracks or location"
+            disabled={locating}
+          />
+          <button
+            type="button"
+            onClick={handleLocate}
+            className="btn-locate"
+            title={locateTitle}
+            aria-label={locateTitle}
+            disabled={locating}
+          >
+            <PinIcon />
+            <span className="btn-locate-label">{q.trim() ? 'Find' : 'Near me'}</span>
+          </button>
+          <select
+            value={radius}
+            onChange={(e) => setRadius(Number(e.target.value))}
+            aria-label="Search radius (miles)"
+          >
+            {RADIUS_OPTIONS.map((r) => (
+              <option key={r} value={r}>
+                within {r} mi
               </option>
             ))}
           </select>
-        )}
-        <select value={indoor} onChange={(e) => setIndoor(e.target.value)} aria-label="Indoor or outdoor">
-          <option value="">Indoor &amp; outdoor</option>
-          <option value="indoor">Indoor only</option>
-          <option value="outdoor">Outdoor only</option>
-        </select>
-        <select value={activity} onChange={(e) => setActivity(e.target.value)} aria-label="Activity recency">
-          {ACTIVITY_OPTIONS.map((opt) => (
-            <option key={opt.value} value={opt.value}>{opt.label}</option>
-          ))}
-        </select>
-      </div>
+        </div>
 
-      <div className="surface-row" role="group" aria-label="Filter by surface">
-        <span className="surface-label">Surface:</span>
-        {SURFACES.map((s) => {
-          const active = surfaces.has(s);
-          return (
-            <button
-              key={s}
-              type="button"
-              className={`chip ${active ? 'chip-active' : ''}`}
-              aria-pressed={active}
-              onClick={() => toggleSurface(s)}
-            >
-              {sentenceCase(s)}
+        <div className="filter-bar">
+          <select value={country} onChange={(e) => setCountry(e.target.value)} aria-label="Filter by country">
+            <option value="">All countries</option>
+            {countries.map(([cc, { name, n }]) => (
+              <option key={cc} value={cc}>
+                {name} ({n})
+              </option>
+            ))}
+          </select>
+          {country === 'US' && (
+            <select value={usState} onChange={(e) => setUsState(e.target.value)} aria-label="Filter by US state">
+              <option value="">All US states</option>
+              {usStates.map(([code, n]) => (
+                <option key={code} value={code}>
+                  {code} ({n})
+                </option>
+              ))}
+            </select>
+          )}
+          <select value={indoor} onChange={(e) => setIndoor(e.target.value)} aria-label="Indoor or outdoor">
+            <option value="">Indoor &amp; outdoor</option>
+            <option value="indoor">Indoor only</option>
+            <option value="outdoor">Outdoor only</option>
+          </select>
+          <select value={activity} onChange={(e) => setActivity(e.target.value)} aria-label="Activity recency">
+            {ACTIVITY_OPTIONS.map((opt) => (
+              <option key={opt.value} value={opt.value}>{opt.label}</option>
+            ))}
+          </select>
+        </div>
+
+        <div className="surface-row" role="group" aria-label="Filter by surface">
+          <span className="surface-label">Surface:</span>
+          {SURFACES.map((s) => {
+            const active = surfaces.has(s);
+            return (
+              <button
+                key={s}
+                type="button"
+                className={`chip ${active ? 'chip-active' : ''}`}
+                aria-pressed={active}
+                onClick={() => toggleSurface(s)}
+              >
+                {sentenceCase(s)}
+              </button>
+            );
+          })}
+          {surfaces.size > 0 && (
+            <button type="button" className="chip-clear" onClick={() => setSurfaces(new Set())}>
+              Clear
             </button>
-          );
-        })}
-        {surfaces.size > 0 && (
-          <button type="button" className="chip-clear" onClick={() => setSurfaces(new Set())}>
-            Clear
-          </button>
-        )}
+          )}
+          <label className="check">
+            <input type="checkbox" checked={hasWebsite} onChange={(e) => setHasWebsite(e.target.checked)} />
+            Has website
+          </label>
+        </div>
       </div>
 
       <div className="status-bar">
-        <label className="check">
-          <input type="checkbox" checked={hasWebsite} onChange={(e) => setHasWebsite(e.target.checked)} />
-          Has website
-        </label>
-
         {origin && originLabel && (
           <span className="origin-pill">
             Within {radius} mi of <strong>{shortenLabel(originLabel)}</strong>
@@ -287,8 +288,7 @@ export function TrackBrowser({ tracks }: Props) {
         )}
         {tripResult && (
           <span className="trip-pill">
-            Trip: <strong>{shortLabel(tripResult.startLabel)}</strong>
-            <span className="trip-pill-arrow"> → </span>
+            Trip: <strong>{shortLabel(tripResult.startLabel)}</strong>{' to '}
             <strong>{shortLabel(tripResult.endLabel)}</strong>
             <button
               type="button"
@@ -381,7 +381,7 @@ function TrackCard({ track, now }: { track: WithDistance; now: number | null }) 
         <span className="card-loc">
           {placeOf(track)}
           {track.distanceMi != null && (
-            <span className="distance"> · {Math.round(track.distanceMi)} mi</span>
+            <span className="distance">{Math.round(track.distanceMi)} mi</span>
           )}
         </span>
       </div>

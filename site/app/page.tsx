@@ -5,9 +5,10 @@ export default async function Home() {
   const tracks = await loadTracks();
   const usable = tracks.filter((t) => !t.fetchError);
   return (
-    <main className="page">
+    <>
+      <div className="top"><a className="home-link" href="https://camberbot.com/">Camberbot</a></div>
+      <main className="page">
       <header className="header">
-        <a className="home-link" href="https://camberbot.com/">Camberbot</a>
         <h1>RC track finder</h1>
         <p className="sub">
           {usable.length.toLocaleString('en-US')} RC tracks worldwide. Track details come from the public track pages on{' '}
@@ -22,6 +23,7 @@ export default async function Home() {
         Track listings, addresses, and contact info belong to their respective owners. Geocoding via{' '}
         <a href="https://nominatim.openstreetmap.org/" target="_blank" rel="noreferrer">Nominatim / OpenStreetMap</a>.
       </footer>
-    </main>
+      </main>
+    </>
   );
 }

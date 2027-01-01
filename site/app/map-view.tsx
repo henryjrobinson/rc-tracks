@@ -11,23 +11,11 @@ import type { SiteTrack } from '@/lib/tracks';
 import { placeOf, sentenceCase } from '@/lib/labels';
 import type { LatLon } from '@/lib/geo';
 
-const ICON = L.icon({
-  iconUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png',
-  iconRetinaUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png',
-  shadowUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png',
-  iconSize: [25, 41],
-  iconAnchor: [12, 41],
-  popupAnchor: [1, -34],
-  shadowSize: [41, 41],
-});
-
-const HIGHLIGHT_ICON = L.divIcon({
-  html: '<span class="trip-marker-pin"></span>',
-  className: 'trip-marker',
-  iconSize: [22, 22],
-  iconAnchor: [11, 11],
-  popupAnchor: [0, -12],
-});
+// The colors come from globals.css, so the pins change with the look.
+const pin = (className: string) =>
+  L.divIcon({ html: `<span class="${className}"></span>`, className: '', iconSize: [18, 18], iconAnchor: [9, 9], popupAnchor: [0, -10] });
+const ICON = pin('map-pin');
+const TRIP_ICON = pin('map-pin map-pin-trip');
 
 type Props = {
   tracks: SiteTrack[];
@@ -63,13 +51,14 @@ export function MapView({ tracks, origin, radiusMiles, route, highlightedSlugs }
         />
         <MarkerCluster tracks={geocoded} highlightedSlugs={highlightedSlugs ?? null} />
         {origin && radiusMeters && (
-          <Circle center={[origin.lat, origin.lon]} radius={radiusMeters} pathOptions={{ color: '#ff6a00', weight: 1.5, fillOpacity: 0.08 }} />
+          <Circle center={[origin.lat, origin.lon]} radius={radiusMeters} className="map-area" pathOptions={{ weight: 1.5, fillOpacity: 0.08 }} />
         )}
         {routePositions ? (
           <>
             <Polyline
               positions={routePositions}
-              pathOptions={{ color: '#ff6a00', weight: 4, opacity: 0.85 }}
+              className="map-line"
+              pathOptions={{ weight: 4, opacity: 0.85 }}
             />
             <FitToRoute positions={routePositions} />
           </>
@@ -78,9 +67,9 @@ export function MapView({ tracks, origin, radiusMiles, route, highlightedSlugs }
         )}
       </MapContainer>
       <div className="map-summary">
-        Showing {geocoded.length.toLocaleString()} tracks with coordinates ({tracks.length - geocoded.length} have no lat/lng yet)
+        Showing {geocoded.length.toLocaleString()} tracks with coordinates ({tracks.length - geocoded.length} have no place on the map yet)
         {highlightedCount > 0 && (
-          <> · <span className="map-summary-highlight">{highlightedCount} on trip route</span></>
+          <><span className="map-summary-highlight">{highlightedCount} on trip route</span></>
         )}
       </div>
     </div>
@@ -108,7 +97,7 @@ function MarkerCluster({
       if (t.lat == null || t.lon == null) continue;
       const isHighlighted = highlightedSlugs?.has(t.slug) ?? false;
       const marker = L.marker([t.lat, t.lon], {
-        icon: isHighlighted ? HIGHLIGHT_ICON : ICON,
+        icon: isHighlighted ? TRIP_ICON : ICON,
         title: t.name,
         zIndexOffset: isHighlighted ? 1000 : 0,
       });

@@ -249,7 +249,6 @@ export function TripPlanner({ tracks, result, onResultChange, onShowOnMap }: Pro
           <div className="trip-results-header">
             <span className="trip-results-stats">
               <strong>{Math.round(result.route.distanceMi)} mi</strong>
-              <span className="trip-results-divider">·</span>
               <span>{formatDuration(result.route.durationMin)}</span>
             </span>
             <span className="trip-results-actions">
@@ -302,7 +301,7 @@ function TripResultCard({ match }: { match: TripMatch }) {
         </a>
         <span className="card-loc">
           {placeOf(match)}
-          <span className="trip-detour"> · {match.detourMi.toFixed(1)} mi off route</span>
+          <span className="trip-detour">{match.detourMi.toFixed(1)} mi off route</span>
         </span>
       </div>
 
