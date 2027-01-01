@@ -1,17 +1,11 @@
-import { readFile, writeFile } from 'node:fs/promises';
-import { resolve, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { sleep } from './http.js';
+import { GEOCODED, readJson, saveJson } from './dataFiles.js';
+import { createPoliteFetch, Refused } from './http.js';
 import { inferSurface } from './parseTrack.js';
 import type { GeocodedTrack } from './types.js';
 
-const HERE = dirname(fileURLToPath(import.meta.url));
-const DATA_DIR = resolve(HERE, '../../site/data');
-const FILE = resolve(DATA_DIR, 'tracks.geocoded.json');
-
 const KEY = process.env.BRAVE_SEARCH_API_KEY;
 const ENDPOINT = 'https://api.search.brave.com/res/v1/web/search';
-const DELAY_MS = 1100;
+const politeFetch = createPoliteFetch();
 
 type BraveResult = {
   web?: { results?: Array<{ title?: string; description?: string }> };
@@ -23,7 +17,7 @@ async function main() {
     process.exit(1);
   }
 
-  const tracks: GeocodedTrack[] = JSON.parse(await readFile(FILE, 'utf-8'));
+  const tracks = await readJson<GeocodedTrack[]>(GEOCODED);
   const candidates = tracks.filter(
     (t) => !t.fetchError && t.surface === 'unknown' && (t.city || t.country),
   );
@@ -51,18 +45,22 @@ async function main() {
         console.log(`${progress} ${track.slug} — no surface keyword in snippets`);
       }
     } catch (err) {
+      if (err instanceof Refused) {
+        // Found surfaces are only ever added, so what is here is safe to keep.
+        await saveJson(GEOCODED, tracks);
+        throw err;
+      }
       failed++;
       const msg = err instanceof Error ? err.message : String(err);
       console.warn(`${progress} ${track.slug} — failed: ${msg.slice(0, 80)}`);
     }
 
     if (updated % 25 === 0 && updated > 0) {
-      await writeFile(FILE, JSON.stringify(tracks, null, 2));
+      await saveJson(GEOCODED, tracks);
     }
-    if (i < candidates.length - 1) await sleep(DELAY_MS);
   }
 
-  await writeFile(FILE, JSON.stringify(tracks, null, 2));
+  await saveJson(GEOCODED, tracks);
   console.log(`\nQueried: ${queried}, updated: ${updated}, failed: ${failed}`);
 }
 
@@ -73,18 +71,7 @@ function buildQuery(track: GeocodedTrack): string {
 
 async function braveSearch(q: string): Promise<string> {
   const url = `${ENDPOINT}?q=${encodeURIComponent(q)}&count=5&safesearch=moderate`;
-  const res = await fetch(url, {
-    headers: {
-      Accept: 'application/json',
-      'Accept-Encoding': 'gzip',
-      'X-Subscription-Token': KEY!,
-    },
-  });
-  if (!res.ok) {
-    const body = await res.text().catch(() => '');
-    throw new Error(`HTTP ${res.status}: ${body.slice(0, 120)}`);
-  }
-  const data = (await res.json()) as BraveResult;
+  const data = JSON.parse(await politeFetch(url, { accept: 'application/json', headers: { 'X-Subscription-Token': KEY! } })) as BraveResult;
   const results = data.web?.results ?? [];
   return results.map((r) => `${r.title ?? ''} ${r.description ?? ''}`).join(' ');
 }

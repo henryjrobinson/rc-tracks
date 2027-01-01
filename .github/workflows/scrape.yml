@@ -5,6 +5,11 @@ on:
     # Sundays 06:00 UTC
     - cron: '0 6 * * 0'
   workflow_dispatch:
+    inputs:
+      accept_fewer:
+        description: 'Save the crawl although LiveRC lists many fewer tracks. Look at the failed run first.'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -28,11 +33,13 @@ jobs:
 
       - name: Test
         working-directory: scraper
-        run: npm test
+        run: npm run typecheck && npm test
 
+      # 3 seconds between requests makes this about 70 minutes for 1,200 tracks.
+      # A refusal by LiveRC fails this step, so the steps below do not run and the old data stays.
       - name: Crawl LiveRC
         working-directory: scraper
-        run: npm run crawl
+        run: npm run crawl -- ${{ inputs.accept_fewer && '--accept-fewer' || '' }}
 
       - name: Geocode addresses
         working-directory: scraper

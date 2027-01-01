@@ -1,6 +1,4 @@
-import type { GeocodedTrack, Track } from './types.js';
-
-const isKnown = (surface: Track['surface']) => surface !== undefined && surface !== 'unknown';
+import { isKnownSurface, type GeocodedTrack, type Track } from './types.js';
 
 /**
  * The weekly crawl starts from an empty list and only reads LiveRC. Surfaces found on track websites or
@@ -11,7 +9,7 @@ export function keepFoundSurfaces(tracks: Track[], previous: GeocodedTrack[]): T
   const before = new Map(previous.map((track) => [track.slug, track]));
   return tracks.map((track) => {
     const old = before.get(track.slug);
-    if (isKnown(track.surface) || !old || !isKnown(old.surface)) return track;
+    if (isKnownSurface(track.surface) || !old || !isKnownSurface(old.surface)) return track;
     return { ...track, surface: old.surface, surfaceSource: old.surfaceSource };
   });
 }

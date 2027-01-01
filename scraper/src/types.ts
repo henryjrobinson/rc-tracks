@@ -1,3 +1,10 @@
+// The site imports this file too, so it must not import anything.
+
+/** What a track can be made of. The one list, for the scraper and the site. */
+export const SURFACES = ['dirt', 'carpet', 'asphalt', 'turf'] as const;
+export type Surface = (typeof SURFACES)[number];
+export const isKnownSurface = (surface: Surface | 'unknown' | undefined): surface is Surface => surface !== undefined && surface !== 'unknown';
+
 export type LiveStatus = 'live' | 'race' | 'idle' | 'unknown';
 
 export type IndexEntry = {
@@ -36,7 +43,7 @@ export type Track = IndexEntry & {
   website?: string;
   facebook?: string;
   description?: string;
-  surface?: 'dirt' | 'carpet' | 'asphalt' | 'turf' | 'unknown';
+  surface?: Surface | 'unknown';
   surfaceSource?: 'liverc' | 'website' | 'brave';
   indoor?: boolean;
   scales?: string[];

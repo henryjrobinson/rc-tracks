@@ -1,29 +1,20 @@
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
-import { resolve, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { fetchJson, sleep } from './http.js';
+import { GEOCODE_CACHE, GEOCODED, readJson, saveJson, TRACKS } from './dataFiles.js';
+import { createPoliteFetch, Refused } from './http.js';
 import { keepFoundSurfaces } from './keepSurfaces.js';
 import type { Track, GeocodedTrack } from './types.js';
 
-const HERE = dirname(fileURLToPath(import.meta.url));
-const DATA_DIR = resolve(HERE, '../../site/data');
-const IN = resolve(DATA_DIR, 'tracks.json');
-const OUT = resolve(DATA_DIR, 'tracks.geocoded.json');
-const CACHE = resolve(DATA_DIR, 'geocode-cache.json');
-
 const NOMINATIM = 'https://nominatim.openstreetmap.org/search';
-const DELAY_MS = 1100;
 
 type CacheEntry = { lat?: number; lon?: number; queriedAt: string; query: string; error?: string };
 type Cache = Record<string, CacheEntry>;
 type NominatimResult = { lat: string; lon: string };
 
 async function main() {
-  const crawled: Track[] = JSON.parse(await readFile(IN, 'utf-8'));
-  const previous: GeocodedTrack[] = existsSync(OUT) ? JSON.parse(await readFile(OUT, 'utf-8')) : [];
+  const politeFetch = createPoliteFetch();
+  const crawled = await readJson<Track[]>(TRACKS);
+  const previous = await readJson<GeocodedTrack[]>(GEOCODED, []);
   const tracks = keepFoundSurfaces(crawled, previous);
-  const cache: Cache = existsSync(CACHE) ? JSON.parse(await readFile(CACHE, 'utf-8')) : {};
+  const cache = await readJson<Cache>(GEOCODE_CACHE, {});
 
   let hits = 0;
   let misses = 0;
@@ -51,7 +42,7 @@ async function main() {
     misses++;
     try {
       const url = `${NOMINATIM}?q=${encodeURIComponent(query)}&format=json&limit=1`;
-      const results = await fetchJson<NominatimResult[]>(url);
+      const results = JSON.parse(await politeFetch(url, { accept: 'application/json' })) as NominatimResult[];
       const top = results[0];
       const entry: CacheEntry = top
         ? { lat: Number(top.lat), lon: Number(top.lon), queriedAt: new Date().toISOString(), query }
@@ -61,21 +52,20 @@ async function main() {
       const loc = top ? `${entry.lat?.toFixed(3)}, ${entry.lon?.toFixed(3)}` : 'no result';
       console.log(`${progress} ${track.slug} — ${loc}`);
     } catch (err) {
+      if (err instanceof Refused) throw err;
       failures++;
       const msg = err instanceof Error ? err.message : String(err);
-      cache[query] = { queriedAt: new Date().toISOString(), query, error: msg };
+      // Not in the cache: the next run asks again. Only "no result" is an answer worth keeping.
       out.push({ ...track, geocodeError: msg, geocodedAt: new Date().toISOString() });
       console.warn(`${progress} ${track.slug} — FAILED: ${msg}`);
     }
 
-    if (misses % 20 === 0) await writeFile(CACHE, JSON.stringify(cache, null, 2));
-    await sleep(DELAY_MS);
+    if (misses % 20 === 0) await saveJson(GEOCODE_CACHE, cache);
   }
 
-  await mkdir(DATA_DIR, { recursive: true });
-  await writeFile(CACHE, JSON.stringify(cache, null, 2));
-  await writeFile(OUT, JSON.stringify(out, null, 2));
-  console.log(`\nWrote ${out.length} tracks to ${OUT}`);
+  await saveJson(GEOCODE_CACHE, cache);
+  await saveJson(GEOCODED, out);
+  console.log(`\nWrote ${out.length} tracks to ${GEOCODED}`);
   console.log(`Cache hits: ${hits}, misses: ${misses}, failures: ${failures}`);
 }
 

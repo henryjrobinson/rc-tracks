@@ -1,21 +1,15 @@
-import { readFile, writeFile } from 'node:fs/promises';
-import { resolve, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { fetchText, sleep } from './http.js';
+import { GEOCODED, readJson, saveJson } from './dataFiles.js';
+import { createPoliteFetch } from './http.js';
 import { inferSurface } from './parseTrack.js';
-import type { GeocodedTrack } from './types.js';
+import { isKnownSurface, type GeocodedTrack } from './types.js';
 
-const HERE = dirname(fileURLToPath(import.meta.url));
-const DATA_DIR = resolve(HERE, '../../site/data');
-const FILE = resolve(DATA_DIR, 'tracks.geocoded.json');
-
-const DELAY_MS = 1000;
 const PER_SITE_TIMEOUT = 12_000;
 const MAX_BYTES = 600_000;
 
 async function main() {
-  const tracks: GeocodedTrack[] = JSON.parse(await readFile(FILE, 'utf-8'));
-  const candidates = tracks.filter((t) => t.website && t.surface !== 'carpet' && t.surface !== 'dirt' && t.surface !== 'asphalt' && t.surface !== 'turf');
+  const politeFetch = createPoliteFetch();
+  const tracks = await readJson<GeocodedTrack[]>(GEOCODED);
+  const candidates = tracks.filter((t) => t.website && !isKnownSurface(t.surface));
   console.log(`Total tracks: ${tracks.length}`);
   console.log(`Candidates with website + unknown surface: ${candidates.length}`);
 
@@ -29,7 +23,7 @@ async function main() {
     const url = track.website!;
     try {
       fetched++;
-      const html = await fetchTextLimited(url, PER_SITE_TIMEOUT, MAX_BYTES);
+      const html = await politeFetch(url, { timeoutMs: PER_SITE_TIMEOUT, maxBytes: MAX_BYTES, cutAtLimit: true });
       const text = stripHtml(html);
       const surface = inferSurface(text);
       if (surface !== 'unknown') {
@@ -41,40 +35,20 @@ async function main() {
         console.log(`${progress} ${track.slug} — no surface keyword on site`);
       }
     } catch (err) {
+      // A refusal counts as a failure too: it closes that one website, and the others stay open.
       failed++;
       const msg = err instanceof Error ? err.message : String(err);
       console.warn(`${progress} ${track.slug} — fetch failed: ${msg.slice(0, 80)}`);
     }
 
     if (updated % 25 === 0 && updated > 0) {
-      await writeFile(FILE, JSON.stringify(tracks, null, 2));
+      await saveJson(GEOCODED, tracks);
     }
-    if (i < candidates.length - 1) await sleep(DELAY_MS);
   }
 
-  await writeFile(FILE, JSON.stringify(tracks, null, 2));
+  await saveJson(GEOCODED, tracks);
   console.log(`\nFetched: ${fetched}, updated: ${updated}, failed: ${failed}`);
-  console.log(`Wrote ${tracks.length} tracks to ${FILE}`);
-}
-
-async function fetchTextLimited(url: string, timeoutMs: number, maxBytes: number): Promise<string> {
-  const ctrl = new AbortController();
-  const t = setTimeout(() => ctrl.abort(), timeoutMs);
-  try {
-    const res = await fetch(url, {
-      signal: ctrl.signal,
-      headers: {
-        'User-Agent': 'rc-tracks-enricher/0.1 (+https://github.com/henryjrobinson/rc-tracks; henryjrobinson@gmail.com)',
-        Accept: 'text/html,application/xhtml+xml',
-      },
-      redirect: 'follow',
-    });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const body = await res.text();
-    return body.length > maxBytes ? body.slice(0, maxBytes) : body;
-  } finally {
-    clearTimeout(t);
-  }
+  console.log(`Wrote ${tracks.length} tracks to ${GEOCODED}`);
 }
 
 function stripHtml(html: string): string {
