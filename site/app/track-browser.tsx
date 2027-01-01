@@ -2,35 +2,19 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
-import type { Track } from '@/lib/tracks';
+import { SURFACES } from '../../scraper/src/types';
+import type { SiteTrack } from '@/lib/tracks';
+import { placeOf, sentenceCase } from '@/lib/labels';
 import { geocode, getCurrentPosition, haversineMiles, type LatLon } from '@/lib/geo';
 
+import { PinIcon } from './pin-icon';
 import { TripPlanner, type TripResult } from './trip-planner';
 
 const MapView = dynamic(() => import('./map-view').then((m) => m.MapView), { ssr: false });
 
-type Props = { tracks: Track[] };
-
-const COUNTRY_NAMES: Record<string, string> = {
-  US: 'United States', CA: 'Canada', GB: 'United Kingdom', AU: 'Australia',
-  NZ: 'New Zealand', DE: 'Germany', FR: 'France', IT: 'Italy', ES: 'Spain',
-  NL: 'Netherlands', BE: 'Belgium', SE: 'Sweden', NO: 'Norway', DK: 'Denmark',
-  FI: 'Finland', MX: 'Mexico', JP: 'Japan', CN: 'China', KR: 'South Korea',
-  BR: 'Brazil', AR: 'Argentina', CH: 'Switzerland', AT: 'Austria', IE: 'Ireland',
-  PT: 'Portugal', CZ: 'Czech Republic', PL: 'Poland', HU: 'Hungary', RO: 'Romania',
-  TH: 'Thailand', SG: 'Singapore', MY: 'Malaysia', ID: 'Indonesia', PH: 'Philippines',
-  VN: 'Vietnam', IN: 'India', ZA: 'South Africa', IL: 'Israel', TR: 'Turkey',
-  RU: 'Russia', UA: 'Ukraine', CO: 'Colombia', HK: 'Hong Kong', PR: 'Puerto Rico',
-};
+type Props = { tracks: SiteTrack[] };
 
 const RADIUS_OPTIONS = [10, 25, 50, 100, 250, 500];
-const SURFACE_OPTIONS = [
-  { id: 'dirt', label: 'Dirt' },
-  { id: 'carpet', label: 'Carpet' },
-  { id: 'asphalt', label: 'Asphalt' },
-  { id: 'turf', label: 'Turf' },
-] as const;
-
 const ACTIVITY_OPTIONS: Array<{ value: string; label: string; days: number | null }> = [
   { value: '', label: 'Any time', days: null },
   { value: 'week', label: 'Active this week', days: 7 },
@@ -40,7 +24,7 @@ const ACTIVITY_OPTIONS: Array<{ value: string; label: string; days: number | nul
 ];
 
 type View = 'list' | 'map' | 'trip';
-type WithDistance = Track & { distanceMi?: number };
+type WithDistance = SiteTrack & { distanceMi?: number };
 
 export function TrackBrowser({ tracks }: Props) {
   const [view, setView] = useState<View>('list');
@@ -68,12 +52,12 @@ export function TrackBrowser({ tracks }: Props) {
   const tripPolyline = tripResult?.route.polyline ?? null;
 
   const countries = useMemo(() => {
-    const counts = new Map<string, number>();
+    const counts = new Map<string, { name: string; n: number }>();
     for (const t of tracks) {
-      if (!t.countryCode) continue;
-      counts.set(t.countryCode, (counts.get(t.countryCode) ?? 0) + 1);
+      if (!t.countryCode || !t.countryName) continue;
+      counts.set(t.countryCode, { name: t.countryName, n: (counts.get(t.countryCode)?.n ?? 0) + 1 });
     }
-    return [...counts.entries()].sort((a, b) => b[1] - a[1]);
+    return [...counts.entries()].sort((a, b) => b[1].n - a[1].n);
   }, [tracks]);
 
   const usStates = useMemo(() => {
@@ -208,7 +192,7 @@ export function TrackBrowser({ tracks }: Props) {
           aria-label={locateTitle}
           disabled={locating}
         >
-          <span className="btn-locate-icon" aria-hidden="true">📍</span>
+          <PinIcon />
           <span className="btn-locate-label">{q.trim() ? 'Find' : 'Near me'}</span>
         </button>
         <select
@@ -227,9 +211,9 @@ export function TrackBrowser({ tracks }: Props) {
       <div className="filter-bar">
         <select value={country} onChange={(e) => setCountry(e.target.value)} aria-label="Filter by country">
           <option value="">All countries</option>
-          {countries.map(([cc, n]) => (
+          {countries.map(([cc, { name, n }]) => (
             <option key={cc} value={cc}>
-              {COUNTRY_NAMES[cc] ?? cc} ({n})
+              {name} ({n})
             </option>
           ))}
         </select>
@@ -257,17 +241,17 @@ export function TrackBrowser({ tracks }: Props) {
 
       <div className="surface-row" role="group" aria-label="Filter by surface">
         <span className="surface-label">Surface:</span>
-        {SURFACE_OPTIONS.map((s) => {
-          const active = surfaces.has(s.id);
+        {SURFACES.map((s) => {
+          const active = surfaces.has(s);
           return (
             <button
-              key={s.id}
+              key={s}
               type="button"
-              className={`chip chip-${s.id} ${active ? 'chip-active' : ''}`}
+              className={`chip ${active ? 'chip-active' : ''}`}
               aria-pressed={active}
-              onClick={() => toggleSurface(s.id)}
+              onClick={() => toggleSurface(s)}
             >
-              {s.label}
+              {sentenceCase(s)}
             </button>
           );
         })}
@@ -317,7 +301,7 @@ export function TrackBrowser({ tracks }: Props) {
         <span className="grow" />
 
         <span className="summary">
-          {filtered.length.toLocaleString()} of {tracks.length.toLocaleString()}
+          {filtered.length.toLocaleString('en-US')} of {tracks.length.toLocaleString('en-US')}
         </span>
         <div className="view-toggle" role="tablist" aria-label="View mode">
           <button
@@ -383,7 +367,6 @@ export function TrackBrowser({ tracks }: Props) {
 }
 
 function TrackCard({ track }: { track: WithDistance }) {
-  const loc = [track.city, track.state, track.countryCode].filter(Boolean).join(', ');
   const activity = formatActivity(track);
   return (
     <article className="card">
@@ -392,7 +375,7 @@ function TrackCard({ track }: { track: WithDistance }) {
           {track.name}
         </a>
         <span className="card-loc">
-          {loc}
+          {placeOf(track)}
           {track.distanceMi != null && (
             <span className="distance"> · {Math.round(track.distanceMi)} mi</span>
           )}
@@ -404,9 +387,9 @@ function TrackCard({ track }: { track: WithDistance }) {
           <span className={`tag tag-activity activity-${activity.tone}`}>{activity.text}</span>
         )}
         {track.surface && track.surface !== 'unknown' && (
-          <span className={`tag tag-${track.surface}`}>{track.surface}</span>
+          <span className={`tag tag-${track.surface}`}>{sentenceCase(track.surface)}</span>
         )}
-        {track.indoor && <span className="tag">indoor</span>}
+        {track.indoor && <span className="tag">Indoor</span>}
         {track.scales?.map((s) => (
           <span key={s} className="tag tag-scale">{s}</span>
         ))}
@@ -437,7 +420,7 @@ function TrackCard({ track }: { track: WithDistance }) {
 
 type Activity = { text: string; tone: 'live' | 'recent' | 'old' };
 
-function formatActivity(track: Track): Activity | null {
+function formatActivity(track: SiteTrack): Activity | null {
   if (track.liveStatus === 'live' || track.liveStatus === 'race') {
     return { text: track.liveStatus === 'race' ? 'Race live now' : 'Practice live', tone: 'live' };
   }

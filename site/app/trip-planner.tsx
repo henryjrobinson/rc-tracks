@@ -1,7 +1,8 @@
 'use client';
 
 import { useRef, useState } from 'react';
-import type { Track } from '@/lib/tracks';
+import type { SiteTrack } from '@/lib/tracks';
+import { placeOf, sentenceCase } from '@/lib/labels';
 import {
   geocode,
   getCurrentPosition,
@@ -10,11 +11,12 @@ import {
   type LatLon,
   type Route,
 } from '@/lib/geo';
+import { PinIcon } from './pin-icon';
 
 const CORRIDOR_OPTIONS = [5, 10, 25, 50, 100];
 const MY_LOCATION_LABEL = 'Your current location';
 
-export type TripMatch = Track & { detourMi: number; alongMi: number };
+export type TripMatch = SiteTrack & { detourMi: number; alongMi: number };
 
 export type TripResult = {
   route: Route;
@@ -25,7 +27,7 @@ export type TripResult = {
 };
 
 type Props = {
-  tracks: Track[];
+  tracks: SiteTrack[];
   result: TripResult | null;
   onResultChange: (result: TripResult | null) => void;
   onShowOnMap?: () => void;
@@ -169,7 +171,7 @@ export function TripPlanner({ tracks, result, onResultChange, onShowOnMap }: Pro
             onClick={handleUseMyLocation}
             disabled={loading || locating}
           >
-            {locating ? 'Getting location…' : '📍 Use my location'}
+            {locating ? 'Getting location…' : <><PinIcon /> Use my location</>}
           </button>
         </label>
         <label className="trip-field">
@@ -291,7 +293,6 @@ export function TripPlanner({ tracks, result, onResultChange, onShowOnMap }: Pro
 }
 
 function TripResultCard({ match }: { match: TripMatch }) {
-  const loc = [match.city, match.state, match.countryCode].filter(Boolean).join(', ');
   const showTags = (match.surface && match.surface !== 'unknown') || match.indoor;
   return (
     <article className="card">
@@ -300,7 +301,7 @@ function TripResultCard({ match }: { match: TripMatch }) {
           {match.name}
         </a>
         <span className="card-loc">
-          {loc}
+          {placeOf(match)}
           <span className="trip-detour"> · {match.detourMi.toFixed(1)} mi off route</span>
         </span>
       </div>
@@ -308,9 +309,9 @@ function TripResultCard({ match }: { match: TripMatch }) {
       {showTags && (
         <div className="tags">
           {match.surface && match.surface !== 'unknown' && (
-            <span className={`tag tag-${match.surface}`}>{match.surface}</span>
+            <span className={`tag tag-${match.surface}`}>{sentenceCase(match.surface)}</span>
           )}
-          {match.indoor && <span className="tag">indoor</span>}
+          {match.indoor && <span className="tag">Indoor</span>}
         </div>
       )}
 

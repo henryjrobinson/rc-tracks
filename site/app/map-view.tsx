@@ -7,7 +7,8 @@ import 'leaflet.markercluster';
 import 'leaflet/dist/leaflet.css';
 import 'leaflet.markercluster/dist/MarkerCluster.css';
 import 'leaflet.markercluster/dist/MarkerCluster.Default.css';
-import type { Track } from '@/lib/tracks';
+import type { SiteTrack } from '@/lib/tracks';
+import { placeOf, sentenceCase } from '@/lib/labels';
 import type { LatLon } from '@/lib/geo';
 
 const ICON = L.icon({
@@ -29,7 +30,7 @@ const HIGHLIGHT_ICON = L.divIcon({
 });
 
 type Props = {
-  tracks: Track[];
+  tracks: SiteTrack[];
   origin?: LatLon | null;
   radiusMiles?: number;
   route?: LatLon[] | null;
@@ -90,7 +91,7 @@ function MarkerCluster({
   tracks,
   highlightedSlugs,
 }: {
-  tracks: Track[];
+  tracks: SiteTrack[];
   highlightedSlugs: Set<string> | null;
 }) {
   const map = useMap();
@@ -146,13 +147,13 @@ function FitToRoute({ positions }: { positions: [number, number][] }) {
   return null;
 }
 
-function buildPopupHtml(t: Track): string {
-  const loc = [t.city, t.state, t.countryCode].filter(Boolean).join(', ');
+function buildPopupHtml(t: SiteTrack): string {
+  const loc = placeOf(t);
   const lines: string[] = [
     `<strong><a href="${escapeAttr(t.url)}" target="_blank" rel="noreferrer">${escapeHtml(t.name)}</a></strong>`,
   ];
   if (loc) lines.push(escapeHtml(loc));
-  if (t.surface && t.surface !== 'unknown') lines.push(`<em>${t.surface}${t.indoor ? ' · indoor' : ''}</em>`);
+  if (t.surface && t.surface !== 'unknown') lines.push(`<em>${sentenceCase(t.surface)}${t.indoor ? ', indoor' : ''}</em>`);
   if (t.website) lines.push(`<a href="${escapeAttr(t.website)}" target="_blank" rel="noreferrer">Website</a>`);
   return lines.join('<br>');
 }

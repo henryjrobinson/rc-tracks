@@ -7,10 +7,10 @@
   --text-dim: #9aa0ad;
   --accent: #ff6a00;
   --accent-fade: rgba(255, 106, 0, 0.12);
-  --tag-dirt: #b06b3a;
-  --tag-carpet: #5a7fb0;
-  --tag-asphalt: #6b6f78;
-  --tag-turf: #4a8a55;
+  --tag-dirt: #dd9a66;
+  --tag-carpet: #8fb3e0;
+  --tag-asphalt: #c3c7d0;
+  --tag-turf: #7cc48a;
 }
 
 * {
@@ -43,6 +43,18 @@ a {
   flex-direction: column;
   gap: 0.5rem;
   margin-bottom: 1.5rem;
+}
+
+.home-link {
+  align-self: flex-start;
+  padding: 0.25rem 0;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home-link:hover {
+  color: var(--accent);
+  text-decoration: underline;
 }
 
 .header h1 {
@@ -136,13 +148,9 @@ a {
   background: rgba(154, 160, 173, 0.15);
   color: var(--text);
   font-weight: 600;
-  text-transform: none;
-  letter-spacing: 0;
 }
 
 .tag-activity {
-  text-transform: none;
-  letter-spacing: 0;
   font-weight: 500;
 }
 
@@ -207,7 +215,7 @@ a {
   cursor: not-allowed;
 }
 
-.btn-locate-icon { font-size: 1rem; }
+.pin-icon { width: 1.125em; height: 1.125em; flex: none; vertical-align: -0.2em; }
 
 @media (max-width: 519px) {
   .search-bar {
@@ -385,26 +393,31 @@ a {
   border-top: 1px solid var(--border);
 }
 
-.leaflet-popup-content-wrapper,
-.leaflet-popup-tip {
+/* Leaflet's own styles load after this file, so these need ".map-wrap" to win. */
+.map-wrap .leaflet-popup-content-wrapper,
+.map-wrap .leaflet-popup-tip {
   background: var(--surface);
   color: var(--text);
   border: 1px solid var(--border);
 }
 
-.leaflet-popup-content {
+.map-wrap .leaflet-popup-content {
   margin: 0.625rem 0.875rem;
   font-size: 0.9rem;
 }
 
-.leaflet-popup-content a { color: var(--accent); }
+.map-wrap .leaflet-popup-content a { color: var(--accent); }
+.map-wrap .leaflet-container a.leaflet-popup-close-button { color: var(--text); }
 
-.leaflet-container .leaflet-control-attribution {
+.map-wrap .leaflet-control-attribution.leaflet-control {
   background: rgba(22, 26, 34, 0.85);
   color: var(--text-dim);
 }
 
-.leaflet-container .leaflet-control-attribution a { color: var(--text-dim); }
+.map-wrap .leaflet-control-attribution.leaflet-control a { color: var(--text-dim); }
+
+/* The numbers sit on light green, yellow and orange, where the light text of the page cannot be read. */
+.marker-cluster { color: #1a0f00; }
 
 .trip-marker {
   background: transparent;
@@ -485,13 +498,11 @@ a {
   border-radius: 999px;
   background: var(--surface-2);
   color: var(--text-dim);
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
 }
 
 .tag-dirt { background: rgba(176, 107, 58, 0.18); color: var(--tag-dirt); }
 .tag-carpet { background: rgba(90, 127, 176, 0.18); color: var(--tag-carpet); }
-.tag-asphalt { background: rgba(107, 111, 120, 0.25); color: var(--text-dim); }
+.tag-asphalt { background: rgba(107, 111, 120, 0.25); color: var(--tag-asphalt); }
 .tag-turf { background: rgba(74, 138, 85, 0.18); color: var(--tag-turf); }
 
 .card-meta {
@@ -550,7 +561,7 @@ a {
     align-items: start;
   }
   .trip-form .trip-submit {
-    margin-top: calc(0.8rem + 0.04em + 0.25rem);
+    margin-top: calc(0.8rem * 1.5 + 0.25rem);
   }
 }
 
@@ -563,8 +574,6 @@ a {
 .trip-label {
   font-size: 0.8rem;
   color: var(--text-dim);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
 
 .trip-field input,
@@ -578,6 +587,11 @@ a {
   border-radius: 8px;
   font-size: 1rem;
   font-family: inherit;
+}
+
+input::placeholder {
+  color: var(--text-dim);
+  opacity: 1;
 }
 
 .trip-field input:focus,
@@ -716,21 +730,14 @@ a {
   border: 0;
 }
 
-@keyframes shimmer {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
+@keyframes pulse {
+  50% { opacity: 0.5; }
 }
 
 .skeleton {
   display: block;
-  background: linear-gradient(
-    90deg,
-    var(--surface-2) 0%,
-    var(--border) 50%,
-    var(--surface-2) 100%
-  );
-  background-size: 200% 100%;
-  animation: shimmer 1.4s ease-in-out infinite;
+  background: var(--border);
+  animation: pulse 1.4s ease-in-out infinite;
   border-radius: 6px;
 }
 
