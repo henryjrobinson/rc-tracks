@@ -5,7 +5,7 @@ import './globals.css';
 const geist = localFont({ src: './geist.woff2', variable: '--font-geist-sans', weight: '100 900' });
 
 /** The colors: 'night', 'camberbot' or 'plain'. globals.css has all three. */
-const LOOK = 'night';
+const LOOK = 'camberbot';
 
 const title = 'RC track finder | Camberbot';
 const description = 'Find RC tracks worldwide by name, place, surface and how recently they raced. See them on a map or along your next road trip.';
