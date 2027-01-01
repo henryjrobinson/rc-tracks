@@ -1,0 +1,270 @@
+/*
+ * The racing colors. lib/look.ts puts data-colors and data-mode on <html>, and has the names that a person sees.
+ * The Camberbot app and the track finder each have this same file. Change both.
+ * The shades are close to the famous paint jobs, and are not their official codes.
+ *
+ * --stage is the ground that the car stands on, and --mark is what the coach points at.
+ */
+
+/* Papaya orange. The orange of the old McLarens, with blue for what the coach points at. */
+:root,
+:root[data-colors="orange"] {
+  color-scheme: light;
+  --stage: #fcfaf7;
+  --card: #ffffff;
+  --muted: #f5efe7;
+  --foreground: #1b1a18;
+  --muted-foreground: #4d4842;
+  --primary: #ff7a00;
+  --primary-foreground: #1f0e00;
+  --mark: #0061a8;
+  --border: #e9e2d9;
+  --input: #8f857a;
+  --car-light: #ff7a00;
+  --car-mid: #aaa59d;
+  --car-dark: #45423d;
+  --car-tire: #1b1a18;
+  --car-tread: #45423d;
+  --destructive: #b01e0a;
+}
+:root[data-colors="orange"][data-mode="dark"] {
+  color-scheme: dark;
+  --stage: #151412;
+  --card: #211f1c;
+  --muted: #302c27;
+  --foreground: #f7f2ea;
+  --muted-foreground: #beb5a9;
+  --primary: #ff7a00;
+  --primary-foreground: #1f0e00;
+  --mark: #5fc0ff;
+  --border: #39342e;
+  --input: #817868;
+  --car-light: #ff7a00;
+  --car-mid: #98928a;
+  --car-dark: #55514a;
+  --car-tire: #060504;
+  --car-tread: #45423d;
+  --destructive: #ff9b8c;
+}
+
+/* Kit-box red. Red and blue, like the two stars of Tamiya. */
+:root[data-colors="red"] {
+  color-scheme: light;
+  --stage: #fbfafa;
+  --card: #ffffff;
+  --muted: #f3eff0;
+  --foreground: #15171c;
+  --muted-foreground: #454954;
+  --primary: #d3121b;
+  --primary-foreground: #ffffff;
+  --mark: #0a51a8;
+  --border: #e6e2e3;
+  --input: #8c8487;
+  --car-light: #d3121b;
+  --car-mid: #a3a7ae;
+  --car-dark: #3d4149;
+  --car-tire: #15171c;
+  --car-tread: #3b404b;
+  --destructive: #8f0f2c;
+}
+:root[data-colors="red"][data-mode="dark"] {
+  color-scheme: dark;
+  --stage: #131417;
+  --card: #1e2025;
+  --muted: #2b2e35;
+  --foreground: #f4f2f0;
+  --muted-foreground: #b5b7be;
+  --primary: #d81e26;
+  --primary-foreground: #ffffff;
+  --mark: #74b4ff;
+  --border: #33363e;
+  --input: #747986;
+  --car-light: #d81e26;
+  --car-mid: #8d929c;
+  --car-dark: #4d525d;
+  --car-tire: #05060a;
+  --car-tread: #3b404b;
+  --destructive: #ffa3a8;
+}
+
+/* Hot pink. Pink and navy, like the pink Formula 1 cars. */
+:root[data-colors="pink"] {
+  color-scheme: light;
+  --stage: #fcfafb;
+  --card: #ffffff;
+  --muted: #f6eef2;
+  --foreground: #161a33;
+  --muted-foreground: #474b63;
+  --primary: #e0006c;
+  --primary-foreground: #ffffff;
+  --mark: #1650b8;
+  --border: #eae1e6;
+  --input: #8f838a;
+  --car-light: #ec0374;
+  --car-mid: #a6a6b4;
+  --car-dark: #3f435c;
+  --car-tire: #161a33;
+  --car-tread: #3d4262;
+  --destructive: #a5170a;
+}
+:root[data-colors="pink"][data-mode="dark"] {
+  color-scheme: dark;
+  --stage: #12142a;
+  --card: #1c1f3a;
+  --muted: #2a2d4d;
+  --foreground: #f6f1f6;
+  --muted-foreground: #b9b8cd;
+  --primary: #f5359a;
+  --primary-foreground: #1f0011;
+  --mark: #6fd0ff;
+  --border: #333759;
+  --input: #7a7c9c;
+  --car-light: #f5359a;
+  --car-mid: #9395ac;
+  --car-dark: #4f5375;
+  --car-tire: #05071a;
+  --car-tread: #3d4262;
+  --destructive: #ffa08f;
+}
+
+/* Le Mans blue. Powder blue and orange, like the Gulf cars at Le Mans. */
+:root[data-colors="blue"] {
+  color-scheme: light;
+  --stage: #f4f9fc;
+  --card: #ffffff;
+  --muted: #e6f0f6;
+  --foreground: #0e2438;
+  --muted-foreground: #3c5266;
+  --primary: #8acbe8;
+  --primary-foreground: #0b2136;
+  --mark: #c24200;
+  --border: #d6e3eb;
+  --input: #778a99;
+  --car-light: #8acbe8;
+  --car-mid: #94a3af;
+  --car-dark: #3a4b5c;
+  --car-tire: #0e2438;
+  --car-tread: #33495e;
+  --destructive: #a81c0c;
+}
+:root[data-colors="blue"][data-mode="dark"] {
+  color-scheme: dark;
+  --stage: #0d1b28;
+  --card: #162838;
+  --muted: #22394d;
+  --foreground: #eef6fb;
+  --muted-foreground: #a9bdcc;
+  --primary: #8acbe8;
+  --primary-foreground: #0b2136;
+  --mark: #ff8a3d;
+  --border: #2a4257;
+  --input: #6d8598;
+  --car-light: #8acbe8;
+  --car-mid: #8497a6;
+  --car-dark: #456075;
+  --car-tire: #040d16;
+  --car-tread: #33495e;
+  --destructive: #ff9d8f;
+}
+
+/* Speed yellow. Bright yellow and black. You see it from the far end of the track. */
+:root[data-colors="yellow"] {
+  color-scheme: light;
+  --stage: #fbfbf8;
+  --card: #ffffff;
+  --muted: #f2f1e8;
+  --foreground: #14140f;
+  --muted-foreground: #47473e;
+  --primary: #ffd800;
+  --primary-foreground: #17150a;
+  --mark: #a63a00;
+  --border: #e5e4d9;
+  --input: #88877a;
+  --car-light: #ffd800;
+  --car-mid: #a3a299;
+  --car-dark: #41413a;
+  --car-tire: #14140f;
+  --car-tread: #41413a;
+  --destructive: #b01e0a;
+}
+:root[data-colors="yellow"][data-mode="dark"] {
+  color-scheme: dark;
+  --stage: #141410;
+  --card: #20201b;
+  --muted: #2f2f28;
+  --foreground: #f7f6ec;
+  --muted-foreground: #bab9ab;
+  --primary: #ffd800;
+  --primary-foreground: #17150a;
+  --mark: #7fc8ff;
+  --border: #38382f;
+  --input: #7f7e6e;
+  --car-light: #ffd800;
+  --car-mid: #96958a;
+  --car-dark: #53534a;
+  --car-tire: #050503;
+  --car-tread: #41413a;
+  --destructive: #ff9b8c;
+}
+
+/* Racing green. British racing green with cream. */
+:root[data-colors="green"] {
+  color-scheme: light;
+  --stage: #faf9f3;
+  --card: #ffffff;
+  --muted: #efeee2;
+  --foreground: #10241a;
+  --muted-foreground: #3f5147;
+  --primary: #00512e;
+  --primary-foreground: #ffffff;
+  --mark: #b33a00;
+  --border: #e1e0d2;
+  --input: #85897a;
+  --car-light: #00683b;
+  --car-mid: #9fa596;
+  --car-dark: #3c4a42;
+  --car-tire: #10241a;
+  --car-tread: #34483d;
+  --destructive: #b01e0a;
+}
+:root[data-colors="green"][data-mode="dark"] {
+  color-scheme: dark;
+  --stage: #0b1a13;
+  --card: #14271d;
+  --muted: #20382b;
+  --foreground: #f4f2e4;
+  --muted-foreground: #aebdb1;
+  --primary: #35b574;
+  --primary-foreground: #03180d;
+  --mark: #ffc44d;
+  --border: #294334;
+  --input: #6c8576;
+  --car-light: #35b574;
+  --car-mid: #8b9a8f;
+  --car-dark: #4a6155;
+  --car-tire: #030c07;
+  --car-tread: #34483d;
+  --destructive: #ff9d8f;
+}
+
+/* The same in all colors. */
+:root {
+  --caution: #fef3c6;
+  --on-caution: #7b3306;
+  --good: #f0fdf4;
+  --on-good: #016630;
+  --dirt: #84400f;
+  --carpet: #1f4f8f;
+  --asphalt: #474d59;
+  --turf: #1d6330;
+}
+:root[data-mode="dark"] {
+  --caution: #41300c;
+  --on-caution: #ffd98a;
+  --good: #143a24;
+  --on-good: #8ce0a8;
+  --dirt: #dd9a66;
+  --carpet: #8fb3e0;
+  --asphalt: #c3c7d0;
+  --turf: #7cc48a;
+}

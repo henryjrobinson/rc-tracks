@@ -1,4 +1,5 @@
 import { loadTracks } from '@/lib/tracks';
+import { LookSetting } from './look-setting';
 import { TrackBrowser } from './track-browser';
 
 export default async function Home() {
@@ -6,7 +7,7 @@ export default async function Home() {
   const usable = tracks.filter((t) => !t.fetchError);
   return (
     <>
-      <div className="top"><a className="home-link" href="https://camberbot.com/">Camberbot</a></div>
+      <div className="top"><a className="home-link" href="https://camberbot.com/">Camberbot</a><LookSetting /></div>
       <main className="page">
       <header className="header">
         <h1>RC track finder</h1>

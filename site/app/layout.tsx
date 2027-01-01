@@ -1,11 +1,9 @@
 import type { Metadata } from 'next';
 import localFont from 'next/font/local';
+import { LOOK_SCRIPT } from '@/lib/look';
 import './globals.css';
 
 const geist = localFont({ src: './geist.woff2', variable: '--font-geist-sans', weight: '100 900' });
-
-/** The colors: 'night', 'camberbot' or 'plain'. globals.css has all three. */
-const LOOK = 'camberbot';
 
 const title = 'RC track finder | Camberbot';
 const description = 'Find RC tracks worldwide by name, place, surface and how recently they raced. See them on a map or along your next road trip.';
@@ -20,7 +18,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={geist.variable} data-look={LOOK}>
+    <html lang="en" className={geist.variable} suppressHydrationWarning>
+      <head>
+        {/* Before the first picture of the page, or it would flash in the wrong colors. */}
+        <script dangerouslySetInnerHTML={{ __html: LOOK_SCRIPT }} />
+      </head>
       <body>{children}</body>
     </html>
   );

@@ -1,69 +1,11 @@
-/*
- * The style of the Camberbot app. The names and the numbers come from web/app/globals.css there, so both look alike.
- * A look is a set of colors and nothing else. layout.tsx picks it with data-look on <html>.
- */
+@import './colors.css';
+
+/* The style of the Camberbot app. The names and the numbers come from web/app/globals.css there, so both look alike. */
 :root {
+  --background: var(--stage);
   --radius: 0.5rem;
   --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.05), 0 1px 3px rgb(0 0 0 / 0.06);
   --shadow-md: 0 4px 16px rgb(0 0 0 / 0.08);
-}
-
-/* The colors of the track finder since its first day. */
-:root[data-look='night'] {
-  color-scheme: dark;
-  --background: #0c0e12;
-  --foreground: #e6e8ee;
-  --card: #161a22;
-  --muted: #232935;
-  --muted-foreground: #a7adba;
-  --primary: #ff6a00;
-  --primary-foreground: #1a0f00;
-  --border: #2a2f3a;
-  --input: #687082;
-  --mark: #ff7a1a;
-  --destructive: #ff8f7a;
-  --dirt: #dd9a66;
-  --carpet: #8fb3e0;
-  --asphalt: #c3c7d0;
-  --turf: #7cc48a;
-}
-
-/* The app. */
-:root[data-look='camberbot'] {
-  --background: #fafafa;
-  --foreground: #10192b;
-  --card: #ffffff;
-  --muted: #f1efe8;
-  --muted-foreground: #3d4558;
-  --primary: #10192b;
-  --primary-foreground: #ffffff;
-  --border: #e5e5e5;
-  --input: #8a8674;
-  --mark: #c22e17;
-  --destructive: #b01e0a;
-  --dirt: #84400f;
-  --carpet: #1f4f8f;
-  --asphalt: #474d59;
-  --turf: #1d6330;
-}
-
-/* The second look of the app: white, grays and blue. */
-:root[data-look='plain'] {
-  --background: #f3f5f8;
-  --foreground: #1f2937;
-  --card: #ffffff;
-  --muted: #eceff3;
-  --muted-foreground: #4b5563;
-  --primary: #2563eb;
-  --primary-foreground: #ffffff;
-  --border: #d1d5db;
-  --input: #858d9a;
-  --mark: #1d4ed8;
-  --destructive: #b91c1c;
-  --dirt: #84400f;
-  --carpet: #1f4f8f;
-  --asphalt: #474d59;
-  --turf: #1d6330;
 }
 
 * { box-sizing: border-box; }
@@ -79,7 +21,7 @@ body {
 }
 
 /* The paint job behind the app, as faint as a watermark. An element of its own, because Safari on a phone does not keep a fixed background in place. */
-:root:not([data-look='plain']) body::before {
+body::before {
   content: '';
   position: fixed;
   inset: 0;
@@ -88,7 +30,7 @@ body {
   opacity: 0.08;
   pointer-events: none;
 }
-:root[data-look='night'] body::before { opacity: 0.04; }
+:root[data-mode='dark'] body::before { filter: invert(1); opacity: 0.05; }
 
 a { color: inherit; text-underline-offset: 4px; }
 
@@ -96,13 +38,25 @@ button, input, select { font: inherit; color: inherit; }
 button { cursor: pointer; }
 
 :is(a, button, input, select):focus-visible {
-  outline: 3px solid color-mix(in srgb, var(--primary) 50%, transparent);
+  outline: 3px solid color-mix(in srgb, var(--foreground) 50%, transparent);
   outline-offset: 1px;
 }
 
-.top { display: flex; align-items: center; height: 3.75rem; padding: 0 0.875rem; }
+.top { display: flex; align-items: center; justify-content: space-between; height: 3.75rem; padding: 0 0.875rem; background: var(--primary); color: var(--primary-foreground); }
+.top > :is(a, button):focus-visible { outline-color: var(--primary-foreground); }
 .home-link { display: flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; border-radius: var(--radius); }
 .home-link:hover { text-decoration: underline; }
+
+.look-open { min-height: 44px; padding: 0 0.625rem; background: none; border: 0; border-radius: var(--radius); font-size: 0.875rem; font-weight: 500; }
+.look-open:hover { background: color-mix(in srgb, var(--primary-foreground) 15%, transparent); }
+.look { position: absolute; inset: 3.5rem 0.875rem auto auto; width: min(22rem, calc(100vw - 1.75rem)); margin: 0; padding: 0.75rem; background: var(--card); color: var(--foreground); border: 1px solid var(--border); border-radius: calc(var(--radius) * 1.4); box-shadow: var(--shadow-md); }
+.look-colors { display: grid; grid-template-columns: 1fr 1fr; gap: 0.375rem; margin-bottom: 0.625rem; }
+.look-colors .chip { display: flex; align-items: center; gap: 0.5rem; padding: 0 0.625rem; white-space: nowrap; }
+.swatch { display: inline-flex; flex: none; overflow: hidden; border-radius: 4px; box-shadow: 0 0 0 1px #fff; }
+.swatch i { width: 10px; height: 20px; }
+.look .surface-label { margin: 0 0 0.25rem; }
+.look .view-toggle { display: flex; }
+.look .view-toggle button { flex: 1; }
 
 .page { max-width: 56rem; margin: 0 auto; padding: 1.25rem 1rem 2rem; }
 
