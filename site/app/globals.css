@@ -147,8 +147,10 @@ input::placeholder { color: var(--muted-foreground); opacity: 1; }
 .tag-dirt { --tone: var(--dirt); }
 .tag-carpet { --tone: var(--carpet); }
 .tag-asphalt { --tone: var(--asphalt); }
+.tag-foam { --tone: #6b3a86; }
+[data-mode="dark"] .tag-foam { --tone: #c9a3de; }
 .tag-turf, .activity-live { --tone: var(--turf); }
-:is(.tag-dirt, .tag-carpet, .tag-asphalt, .tag-turf, .activity-live) { background: color-mix(in srgb, var(--tone) 13%, var(--card)); color: var(--tone); }
+:is(.tag-dirt, .tag-carpet, .tag-asphalt, .tag-foam, .tag-turf, .activity-live) { background: color-mix(in srgb, var(--tone) 13%, var(--card)); color: var(--tone); }
 .activity-recent { color: var(--foreground); font-weight: 600; }
 
 .card-meta { display: flex; flex-wrap: wrap; gap: 0 1rem; margin-top: 0.25rem; font-size: 0.875rem; }
