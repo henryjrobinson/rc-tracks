@@ -72,7 +72,7 @@ test('enrich-website: a website that refuses is skipped and the next one is read
   });
   const { code, output } = await run('enrich-website');
   assert.equal(code, 0, output);
-  assert.deepEqual(JSON.parse(read('tracks.geocoded.json')).map((x: GeocodedTrack) => [x.surfaces, x.surfaceSource]), [[undefined, undefined], [['carpet'], 'website']]);
+  assert.deepEqual(JSON.parse(read('tracks.geocoded.json')).map((x: GeocodedTrack) => [x.layouts, x.surfaceSource]), [[undefined, undefined], [[{ surface: 'carpet' }], 'website']]);
 });
 
 const place = (q: string) => `https://nominatim.openstreetmap.org/search?q=${encodeURIComponent(q)}&format=json&limit=1`;

@@ -1,0 +1,19 @@
+{
+  "deltarc": {
+    "layouts": [
+      { "racing": "offroad", "surface": "dirt", "indoor": false, "scales": ["1/8", "1/10"] },
+      { "racing": "offroad", "surface": "carpet", "indoor": true },
+      { "racing": "oval", "surface": "dirt", "indoor": false }
+    ],
+    "how": "A racer who knows the track, and its LiveRC page",
+    "on": "2027-01-01"
+  },
+  "norcalhobbies": {
+    "layouts": [
+      { "racing": "offroad", "surface": "carpet" },
+      { "racing": "onroad", "surface": "asphalt" }
+    ],
+    "how": "A racer who knows the track",
+    "on": "2027-01-01"
+  }
+}

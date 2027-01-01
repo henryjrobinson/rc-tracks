@@ -2,7 +2,7 @@
 
 import { useRef, useState } from 'react';
 import type { SiteTrack } from '@/lib/tracks';
-import { placeOf, surfaceLabel } from '@/lib/labels';
+import { placeOf } from '@/lib/labels';
 import {
   geocode,
   getCurrentPosition,
@@ -12,6 +12,7 @@ import {
   type Route,
 } from '@/lib/geo';
 import { PinIcon } from './pin-icon';
+import { TrackTags } from './track-tags';
 
 const CORRIDOR_OPTIONS = [5, 10, 25, 50, 100];
 const MY_LOCATION_LABEL = 'Your current location';
@@ -292,7 +293,6 @@ export function TripPlanner({ tracks, result, onResultChange, onShowOnMap }: Pro
 }
 
 function TripResultCard({ match }: { match: TripMatch }) {
-  const showTags = match.surfaces || match.indoor;
   return (
     <article className="card">
       <div className="card-head">
@@ -305,14 +305,7 @@ function TripResultCard({ match }: { match: TripMatch }) {
         </span>
       </div>
 
-      {showTags && (
-        <div className="tags">
-          {match.surfaces?.map((surface) => (
-            <span key={surface} className={`tag tag-${surface}`}>{surfaceLabel(surface)}</span>
-          ))}
-          {match.indoor && <span className="tag">Indoor</span>}
-        </div>
-      )}
+      <TrackTags track={match} />
 
       <div className="card-meta">
         {match.website && (

@@ -1,7 +1,7 @@
 import { GEOCODED, readJson, saveJson } from './dataFiles.js';
 import { createPoliteFetch } from './http.js';
-import { namedTrackSurfaces } from './parseTrack.js';
-import { hasSurface, type GeocodedTrack } from './types.js';
+import { mergeLayouts, websiteLayouts } from './layouts.js';
+import { surfacesOf, type GeocodedTrack } from './types.js';
 
 const PER_SITE_TIMEOUT = 12_000;
 const MAX_BYTES = 600_000;
@@ -9,9 +9,9 @@ const MAX_BYTES = 600_000;
 async function main() {
   const politeFetch = createPoliteFetch();
   const tracks = await readJson<GeocodedTrack[]>(GEOCODED);
-  const candidates = tracks.filter((t) => t.website && !hasSurface(t));
+  const candidates = tracks.filter((t) => t.website && t.surfaceSource !== 'liverc');
   console.log(`Total tracks: ${tracks.length}`);
-  console.log(`Candidates with website + unknown surface: ${candidates.length}`);
+  console.log(`Candidates with a website, where LiveRC names no surface: ${candidates.length}`);
 
   let updated = 0;
   let fetched = 0;
@@ -25,12 +25,12 @@ async function main() {
       fetched++;
       const html = await politeFetch(url, { timeoutMs: PER_SITE_TIMEOUT, maxBytes: MAX_BYTES, cutAtLimit: true });
       const text = stripHtml(html);
-      const surfaces = namedTrackSurfaces(text);
-      if (surfaces.length > 0) {
-        track.surfaces = surfaces;
+      const found = websiteLayouts(text);
+      if (found.length > 0) {
+        track.layouts = mergeLayouts([...(track.layouts ?? []), ...found]);
         track.surfaceSource = 'website';
         updated++;
-        console.log(`${progress} ${track.slug} → ${surfaces.join(', ')}`);
+        console.log(`${progress} ${track.slug} → ${surfacesOf(track).join(', ')}`);
       } else {
         console.log(`${progress} ${track.slug} — its website names no surface`);
       }
@@ -55,6 +55,8 @@ function stripHtml(html: string): string {
   return html
     .replace(/<script\b[^<]*(?:(?!<\/script>)<[^<]*)*<\/script>/gi, ' ')
     .replace(/<style\b[^<]*(?:(?!<\/style>)<[^<]*)*<\/style>/gi, ' ')
+    // A heading or a menu item is not a part of the sentence after it.
+    .replace(/<\/?(?:address|article|aside|br|button|dd|div|dt|footer|h[1-6]|header|hr|li|main|nav|ol|option|p|section|table|td|th|tr|ul)\b[^>]*>/gi, ' | ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/g, ' ')
     .replace(/\s+/g, ' ')

@@ -2,12 +2,14 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
-import { SURFACES } from '../../scraper/src/types';
+import { RACING, SURFACES } from '../../scraper/src/types';
 import type { SiteTrack } from '@/lib/tracks';
-import { placeOf, surfaceLabel } from '@/lib/labels';
+import { fits } from '../../scraper/src/fits';
+import { placeOf, RACING_LABELS, surfaceLabel } from '@/lib/labels';
 import { geocode, getCurrentPosition, haversineMiles, type LatLon } from '@/lib/geo';
 
 import { PinIcon } from './pin-icon';
+import { TrackTags } from './track-tags';
 import { TripPlanner, type TripResult } from './trip-planner';
 
 const MapView = dynamic(() => import('./map-view').then((m) => m.MapView), { ssr: false });
@@ -31,6 +33,7 @@ export function TrackBrowser({ tracks }: Props) {
   const [q, setQ] = useState('');
   const [country, setCountry] = useState('');
   const [usState, setUsState] = useState('');
+  const [racing, setRacing] = useState('');
   const [surfaces, setSurfaces] = useState<Set<string>>(new Set());
   const [indoor, setIndoor] = useState('');
   const [activity, setActivity] = useState('');
@@ -90,9 +93,7 @@ export function TrackBrowser({ tracks }: Props) {
     for (const t of tracks) {
       if (country && t.countryCode !== country) continue;
       if (usState && t.state !== usState) continue;
-      if (surfaces.size > 0 && !t.surfaces?.some((surface) => surfaces.has(surface))) continue;
-      if (indoor === 'indoor' && !t.indoor) continue;
-      if (indoor === 'outdoor' && t.indoor) continue;
+      if (!fits(t, { racing, surfaces, indoor })) continue;
       if (hasWebsite && !t.website) continue;
       if (activityCutoff != null) {
         const at = t.lastActiveAt ? Date.parse(t.lastActiveAt) : null;
@@ -116,7 +117,7 @@ export function TrackBrowser({ tracks }: Props) {
     }
     if (origin) list.sort((a, b) => (a.distanceMi ?? Infinity) - (b.distanceMi ?? Infinity));
     return list;
-  }, [tracks, q, country, usState, surfaces, indoor, hasWebsite, activityCutoff, origin, radius]);
+  }, [tracks, q, country, usState, racing, surfaces, indoor, hasWebsite, activityCutoff, origin, radius]);
 
   function toggleSurface(id: string) {
     setSurfaces((prev) => {
@@ -232,6 +233,10 @@ export function TrackBrowser({ tracks }: Props) {
               ))}
             </select>
           )}
+          <select value={racing} onChange={(e) => setRacing(e.target.value)} aria-label="Kind of racing">
+            <option value="">All racing</option>
+            {RACING.map((kind) => <option key={kind} value={kind}>{RACING_LABELS[kind]}</option>)}
+          </select>
           <select value={indoor} onChange={(e) => setIndoor(e.target.value)} aria-label="Indoor or outdoor">
             <option value="">Indoor &amp; outdoor</option>
             <option value="indoor">Indoor only</option>
@@ -386,18 +391,9 @@ function TrackCard({ track, now }: { track: WithDistance; now: number | null }) 
         </span>
       </div>
 
-      <div className="tags">
-        {activity && (
-          <span className={`tag tag-activity activity-${activity.tone}`}>{activity.text}</span>
-        )}
-        {track.surfaces?.map((surface) => (
-          <span key={surface} className={`tag tag-${surface}`}>{surfaceLabel(surface)}</span>
-        ))}
-        {track.indoor && <span className="tag">Indoor</span>}
-        {track.scales?.map((s) => (
-          <span key={s} className="tag tag-scale">{s}</span>
-        ))}
-      </div>
+      <TrackTags track={track}>
+        {activity && <span className={`tag tag-activity activity-${activity.tone}`}>{activity.text}</span>}
+      </TrackTags>
 
       <div className="card-meta">
         {track.website && (
