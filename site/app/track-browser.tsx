@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
 import { SURFACES } from '../../scraper/src/types';
 import type { SiteTrack } from '@/lib/tracks';
-import { placeOf, sentenceCase } from '@/lib/labels';
+import { placeOf, surfaceLabel } from '@/lib/labels';
 import { geocode, getCurrentPosition, haversineMiles, type LatLon } from '@/lib/geo';
 
 import { PinIcon } from './pin-icon';
@@ -90,7 +90,7 @@ export function TrackBrowser({ tracks }: Props) {
     for (const t of tracks) {
       if (country && t.countryCode !== country) continue;
       if (usState && t.state !== usState) continue;
-      if (surfaces.size > 0 && !surfaces.has(t.surface ?? 'unknown')) continue;
+      if (surfaces.size > 0 && !t.surfaces?.some((surface) => surfaces.has(surface))) continue;
       if (indoor === 'indoor' && !t.indoor) continue;
       if (indoor === 'outdoor' && t.indoor) continue;
       if (hasWebsite && !t.website) continue;
@@ -256,7 +256,7 @@ export function TrackBrowser({ tracks }: Props) {
                 aria-pressed={active}
                 onClick={() => toggleSurface(s)}
               >
-                {sentenceCase(s)}
+                {surfaceLabel(s)}
               </button>
             );
           })}
@@ -390,9 +390,9 @@ function TrackCard({ track, now }: { track: WithDistance; now: number | null }) 
         {activity && (
           <span className={`tag tag-activity activity-${activity.tone}`}>{activity.text}</span>
         )}
-        {track.surface && track.surface !== 'unknown' && (
-          <span className={`tag tag-${track.surface}`}>{sentenceCase(track.surface)}</span>
-        )}
+        {track.surfaces?.map((surface) => (
+          <span key={surface} className={`tag tag-${surface}`}>{surfaceLabel(surface)}</span>
+        ))}
         {track.indoor && <span className="tag">Indoor</span>}
         {track.scales?.map((s) => (
           <span key={s} className="tag tag-scale">{s}</span>

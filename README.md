@@ -17,7 +17,15 @@ npm run crawl       # writes ../site/data/tracks.json
 npm run geocode     # writes ../site/data/tracks.geocoded.json (uses Nominatim, ~1 req/sec)
 ```
 
-`geocode` also keeps the surfaces that an earlier run found on track websites or with a web search, because LiveRC names a surface for only about a quarter of the tracks. The site does not show a surface from a web search (`surfaceSource: brave`), because those were often wrong.
+### Surfaces
+
+A track shows a surface only when a source names it, and it can show more than one. LiveRC comes first. `npm run enrich-website` reads the websites of the other tracks, and `geocode` keeps what it found. Nothing is worked out from the kind of racing or from a web search, because those were often wrong. Foam tile is shown as "Foam tile (RCP)".
+
+When somebody has seen the track, add it to `site/data/confirmed-surfaces.json`. That wins over LiveRC and over the website, and the weekly scrape never changes it:
+
+```json
+{ "track-slug": { "surfaces": ["foam", "asphalt"], "how": "Visited the track", "on": "2027-01-15" } }
+```
 
 Every request goes through `scraper/src/http.ts`, which keeps these rules:
 
