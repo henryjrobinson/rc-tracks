@@ -205,6 +205,8 @@ input::placeholder { color: var(--muted-foreground); opacity: 1; }
 .skeleton-card { height: 88px; margin-bottom: 0.75rem; }
 
 footer { margin-top: 2.5rem; color: var(--muted-foreground); font-size: 0.875rem; max-width: 65ch; }
+footer nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: 0.5rem; }
+footer nav a { display: inline-flex; align-items: center; min-height: 44px; }
 
 @media (min-width: 720px) {
   .top { padding: 0 1.125rem; }

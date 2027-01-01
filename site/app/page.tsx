@@ -21,8 +21,17 @@ export default async function Home() {
 
       <footer>
         Updated every week.
-        Track listings, addresses, and contact info belong to their respective owners. Geocoding via{' '}
-        <a href="https://nominatim.openstreetmap.org/" target="_blank" rel="noreferrer">Nominatim / OpenStreetMap</a>.
+        Track listings, addresses, and contact info belong to their respective owners. Address search by{' '}
+        <a href="https://nominatim.openstreetmap.org/" target="_blank" rel="noreferrer">Nominatim</a> and routes by{' '}
+        <a href="https://project-osrm.org/" target="_blank" rel="noreferrer">OSRM</a>, with data from{' '}
+        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a>.
+        <nav aria-label="About this site">
+          {/* Full addresses, because this page is also shown at rc-tracks.vercel.app. */}
+          <a href="https://camberbot.com/about/#listing">Fix or remove a track</a>
+          <a href="https://camberbot.com/about/">About</a>
+          <a href="https://camberbot.com/privacy/">Privacy</a>
+          <a href="https://camberbot.com/credits/">Credits</a>
+        </nav>
       </footer>
       </main>
     </>

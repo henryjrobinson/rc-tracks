@@ -13,6 +13,8 @@ export const metadata: Metadata = {
   icons: 'https://camberbot.com/favicon.svg',
   title,
   description,
+  // The page is at two addresses. Search engines should show this one.
+  alternates: { canonical: 'https://camberbot.com/rctracks/' },
   openGraph: { title, description, url: 'https://camberbot.com/rctracks/', siteName: 'Camberbot', type: 'website' },
 };
 
