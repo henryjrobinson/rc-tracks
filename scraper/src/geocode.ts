@@ -3,6 +3,7 @@ import { existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchJson, sleep } from './http.js';
+import { keepFoundSurfaces } from './keepSurfaces.js';
 import type { Track, GeocodedTrack } from './types.js';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -19,7 +20,9 @@ type Cache = Record<string, CacheEntry>;
 type NominatimResult = { lat: string; lon: string };
 
 async function main() {
-  const tracks: Track[] = JSON.parse(await readFile(IN, 'utf-8'));
+  const crawled: Track[] = JSON.parse(await readFile(IN, 'utf-8'));
+  const previous: GeocodedTrack[] = existsSync(OUT) ? JSON.parse(await readFile(OUT, 'utf-8')) : [];
+  const tracks = keepFoundSurfaces(crawled, previous);
   const cache: Cache = existsSync(CACHE) ? JSON.parse(await readFile(CACHE, 'utf-8')) : {};
 
   let hits = 0;

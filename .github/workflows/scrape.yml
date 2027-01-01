@@ -26,6 +26,10 @@ jobs:
         working-directory: scraper
         run: npm ci
 
+      - name: Test
+        working-directory: scraper
+        run: npm test
+
       - name: Crawl LiveRC
         working-directory: scraper
         run: npm run crawl
