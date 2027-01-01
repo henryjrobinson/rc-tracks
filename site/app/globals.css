@@ -153,6 +153,10 @@ input::placeholder { color: var(--muted-foreground); opacity: 1; }
 [data-mode="dark"] .tag-concrete { --tone: #cfc4b2; }
 .tag-turf, .activity-live { --tone: var(--turf); }
 :is(.tag-dirt, .tag-carpet, .tag-asphalt, .tag-concrete, .tag-foam, .tag-turf, .activity-live) { background: color-mix(in srgb, var(--tone) 13%, var(--card)); color: var(--tone); }
+.layouts { display: grid; gap: 0.375rem; margin: 0.625rem 0 0; padding: 0; list-style: none; }
+.layouts li { display: grid; grid-template-columns: 4.5rem 1fr; gap: 0.5rem; align-items: baseline; }
+.layout-name { font-size: 0.875rem; font-weight: 500; }
+.layout-tags { display: flex; flex-wrap: wrap; gap: 0.375rem; }
 .activity-recent { color: var(--foreground); font-weight: 600; }
 
 .card-meta { display: flex; flex-wrap: wrap; gap: 0 1rem; margin-top: 0.25rem; font-size: 0.875rem; }

@@ -1,5 +1,6 @@
 import * as cheerio from 'cheerio';
-import { SURFACES, type IndexEntry, type LifetimeStats, type MonthlyStats, type Surface, type Track } from './types.js';
+import { namedLayouts } from './layouts.js';
+import { surfacesOf, type IndexEntry, type LifetimeStats, type MonthlyStats, type Track } from './types.js';
 
 const TITLE_SUFFIX = / :: Broadcast and Results :: LiveRC$/i;
 const NOSPAM = /noSpam\(\s*'([^']+)'\s*,\s*'([^']+)'\s*\)/i;
@@ -35,7 +36,7 @@ export function parseTrack(entry: IndexEntry, html: string, scrapedAt: string): 
   const countryCode = inferCountryCode(mapsAddress, country);
 
   const description = extractDescription($, addressEl);
-  const surfaces = namedSurfaces(description ?? '');
+  const layouts = namedLayouts(description ?? '');
   const indoor = /\bindoor\b/i.test(description ?? '');
 
   const facebook = $('a[href*="facebook.com"]').toArray()
@@ -61,8 +62,8 @@ export function parseTrack(entry: IndexEntry, html: string, scrapedAt: string): 
     website,
     facebook: facebook && !/sharer|share\.php|dialog/.test(facebook) ? facebook : undefined,
     description: description?.slice(0, 800),
-    surfaces: surfaces.length ? surfaces : undefined,
-    surfaceSource: surfaces.length ? 'liverc' : undefined,
+    layouts: layouts.length ? layouts : undefined,
+    surfaceSource: surfacesOf({ layouts }).length ? 'liverc' : undefined,
     indoor,
     scales: scales.length ? scales : undefined,
     dimensions,
@@ -187,28 +188,6 @@ function inferCountryCode(mapsAddr: string | undefined, country: string | undefi
   };
   return map[c];
 }
-
-/** RCP is the brand of foam tile that most 1/28 tracks use. Foam alone can also mean tires. */
-const SURFACE_WORDS: Record<Surface, string> = {
-  dirt: String.raw`\b(?:dirt|clay)\b`,
-  carpet: String.raw`\b(?:carpet|crc\s*fasttrak)\b`,
-  asphalt: String.raw`\b(?:asphalt|tarmac|blacktop)\b`,
-  concrete: String.raw`\bconcrete\b(?!\s+(?:kerb|curb|wall|barrier))`,
-  turf: String.raw`\b(?:astro\s*)?turf\b`,
-  foam: String.raw`\b(?:rcp|(?:eva\s+)?foam\s+(?:tiles?|track))\b`,
-};
-const TRACK_WORDS = String.raw`\b(?:tracks?|ovals?|surfaces?|raceways?|circuits?)\b`;
-const UP_TO_TWO_WORDS = String.raw`\W+(?:\w+\W+){0,2}`;
-
-const findSurfaces = (text: string, pattern: (word: string) => string): Surface[] =>
-  SURFACES.filter((surface) => new RegExp(pattern(SURFACE_WORDS[surface]), 'i').test(text));
-
-/** The surfaces that a track names in its own description. It never works one out from the kind of racing. */
-export const namedSurfaces = (description: string): Surface[] => findSurfaces(description, (word) => word);
-
-/** For a whole website, where "clay" can be a tire in the shop: the word counts only close to a word for a track. */
-export const namedTrackSurfaces = (page: string): Surface[] =>
-  findSurfaces(page, (word) => `${word}${UP_TO_TWO_WORDS}${TRACK_WORDS}|${TRACK_WORDS}${UP_TO_TWO_WORDS}${word}|${word}(?<=track)`);
 
 function extractScales(text: string): string[] {
   const found = new Set<string>();

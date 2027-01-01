@@ -1,4 +1,4 @@
-import { hasSurface, type GeocodedTrack, type Track } from './types.js';
+import { surfacesOf, type GeocodedTrack, type Track } from './types.js';
 
 /**
  * The weekly crawl starts from an empty list and only reads LiveRC. Surfaces found on track websites
@@ -9,7 +9,7 @@ export function keepFoundSurfaces(tracks: Track[], previous: GeocodedTrack[]): T
   const before = new Map(previous.map((track) => [track.slug, track]));
   return tracks.map((track) => {
     const old = before.get(track.slug);
-    if (hasSurface(track) || !old || !hasSurface(old)) return track;
-    return { ...track, surfaces: old.surfaces, surfaceSource: old.surfaceSource };
+    if (surfacesOf(track).length > 0 || !old || surfacesOf(old).length === 0) return track;
+    return { ...track, layouts: old.layouts, surfaceSource: old.surfaceSource };
   });
 }

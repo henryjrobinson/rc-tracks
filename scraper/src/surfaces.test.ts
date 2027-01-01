@@ -2,9 +2,11 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { test } from 'node:test';
-import { namedSurfaces, namedTrackSurfaces } from './parseTrack.js';
-import { SURFACES, type Surface } from './types.js';
+import { mergeLayouts, namedLayouts, websiteLayouts } from './layouts.js';
+import { RACING, SURFACES, surfacesOf, type Layout } from './types.js';
 
+const namedSurfaces = (text: string) => surfacesOf({ layouts: namedLayouts(text) });
+const namedTrackSurfaces = (text: string) => surfacesOf({ layouts: websiteLayouts(text) });
 const root = resolve(import.meta.dirname, '../..');
 
 test('both readers can find every surface in the list', () => {
@@ -34,10 +36,45 @@ test('on a website, a surface counts only close to a word for a track', () => {
   assert.deepEqual(namedTrackSurfaces('Our track is indoor carpet. Next to it is a dirt oval.'), ['dirt', 'carpet']);
 });
 
-test('every confirmed surface is in the list, and says who saw it and when', () => {
-  const confirmed = JSON.parse(readFileSync(join(root, 'site/data/confirmed-surfaces.json'), 'utf-8')) as Record<string, { surfaces: Surface[]; how: string; on: string }>;
-  for (const [slug, { surfaces, how, on }] of Object.entries(confirmed)) {
-    assert.ok(surfaces.length > 0 && surfaces.every((surface) => SURFACES.includes(surface)), slug);
+test('each kind of racing keeps its own surface, place and scales', () => {
+  assert.deepEqual(namedLayouts('We run an indoor off road turf track, an outdoor off road dirt track and an indoor 1/10 scale oval.'), [
+    { racing: 'offroad', surface: 'dirt', indoor: false }, { racing: 'offroad', surface: 'turf', indoor: true }, { racing: 'oval', indoor: true, scales: ['1/10'] },
+  ]);
+  assert.deepEqual(namedLayouts('Outdoor Dirt Oval & Offroad for 1/10 electric, and indoor carpet oval'), [
+    { racing: 'offroad', surface: 'dirt', indoor: false, scales: ['1/10'] }, { racing: 'oval', surface: 'dirt', indoor: false, scales: ['1/10'] }, { racing: 'oval', surface: 'carpet', indoor: true },
+  ]);
+  assert.deepEqual(namedLayouts('Indoor carpet Oval and RCP mini z track'), [{ racing: 'oval', surface: 'carpet', indoor: true }, { racing: 'miniz', surface: 'foam' }]);
+});
+
+test('one surface counts for a whole list of racing', () => {
+  for (const text of ['A carpet track that hosts on-road, off- road and oval racing', 'Carpet road course/oval track/off-road track']) {
+    assert.deepEqual(namedLayouts(text), (['offroad', 'onroad', 'oval'] as const).map((racing) => ({ racing, surface: 'carpet' })), text);
+  }
+  assert.deepEqual(namedLayouts('We race on/off road on carpet'), [{ racing: 'offroad', surface: 'carpet' }, { racing: 'onroad', surface: 'carpet' }]);
+});
+
+test('a surface never moves to another track', () => {
+  assert.deepEqual(namedLayouts('a public off-road track, RC crawler course, and asphalt circuit'), [{ racing: 'offroad' }, { racing: 'crawling' }, { surface: 'asphalt' }]);
+  assert.deepEqual(namedLayouts('Dirt Oval - Featuring Late Models - Rock Crawler Courses'), [{ racing: 'oval', surface: 'dirt' }, { racing: 'crawling' }]);
+  assert.deepEqual(namedLayouts('Carpet oval. Off-road track coming soon.'), [{ racing: 'oval', surface: 'carpet' }]);
+  assert.deepEqual(mergeLayouts([{ racing: 'offroad', surface: 'carpet' }, { racing: 'offroad', indoor: false }]).length, 2);
+});
+
+test('on a website, racing counts only beside a surface and a word for a track', () => {
+  assert.deepEqual(websiteLayouts('Off-road tires | Carpet spikes | Visit our indoor carpet off-road track | Crawler parts'), [{ racing: 'offroad', surface: 'carpet', indoor: true }]);
+});
+
+test('every confirmed track has known words, and says how it is known and since when', () => {
+  const confirmed = JSON.parse(readFileSync(join(root, 'site/data/confirmed-tracks.json'), 'utf-8')) as Record<string, { layouts: Layout[]; how: string; on: string }>;
+  for (const [slug, { layouts, how, on }] of Object.entries(confirmed)) {
+    assert.ok(layouts.length > 0, slug);
+    for (const { racing, surface, indoor, scales, ...rest } of layouts) {
+      assert.ok(surface ? SURFACES.includes(surface) : racing, slug);
+      assert.ok(racing === undefined || RACING.includes(racing), slug);
+      assert.ok(indoor === undefined || typeof indoor === 'boolean', slug);
+      assert.ok((scales ?? []).every((scale) => /^1\/\d{1,2}$/.test(scale)), slug);
+      assert.deepEqual(rest, {}, slug);
+    }
     assert.ok(how, slug);
     assert.match(on, /^\d{4}-\d{2}-\d{2}$/, slug);
   }

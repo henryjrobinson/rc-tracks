@@ -8,7 +8,7 @@ import 'leaflet/dist/leaflet.css';
 import 'leaflet.markercluster/dist/MarkerCluster.css';
 import 'leaflet.markercluster/dist/MarkerCluster.Default.css';
 import type { SiteTrack } from '@/lib/tracks';
-import { placeOf, surfaceLabel } from '@/lib/labels';
+import { layoutLine, placeOf } from '@/lib/labels';
 import type { LatLon } from '@/lib/geo';
 
 // The colors come from globals.css, so the pins change with the look.
@@ -142,7 +142,7 @@ function buildPopupHtml(t: SiteTrack): string {
     `<strong><a href="${escapeAttr(t.url)}" target="_blank" rel="noreferrer">${escapeHtml(t.name)}</a></strong>`,
   ];
   if (loc) lines.push(escapeHtml(loc));
-  if (t.surfaces) lines.push(`<em>${t.surfaces.map(surfaceLabel).join(', ')}${t.indoor ? ', indoor' : ''}</em>`);
+  if (t.layouts) lines.push(...t.layouts.map((layout) => `<em>${layoutLine(layout)}</em>`));
   if (t.website) lines.push(`<a href="${escapeAttr(t.website)}" target="_blank" rel="noreferrer">Website</a>`);
   return lines.join('<br>');
 }

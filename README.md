@@ -17,14 +17,19 @@ npm run crawl       # writes ../site/data/tracks.json
 npm run geocode     # writes ../site/data/tracks.geocoded.json (uses Nominatim, ~1 req/sec)
 ```
 
-### Surfaces
+### Tracks at a venue
 
-A track shows a surface only when a source names it, and it can show more than one. LiveRC comes first. `npm run enrich-website` reads the websites of the other tracks, and `geocode` keeps what it found. Nothing is worked out from the kind of racing or from a web search, because those were often wrong. Foam tile is shown as "Foam tile (RCP)".
+One venue can have several tracks, such as carpet for off-road and asphalt for on-road. Each track has `layouts`: a list with the racing, the surface, indoor or outdoor, and the scales. `scraper/src/layouts.ts` reads them from the description.
 
-When somebody has seen the track, add it to `site/data/confirmed-surfaces.json`. That wins over LiveRC and over the website, and the weekly scrape never changes it:
+- What a source does not say is left out. A surface is never worked out from the kind of racing or from another track at the venue, and never taken from a web search.
+- LiveRC comes first. `npm run enrich-website` reads the websites of the venues where LiveRC names no surface, and `geocode` keeps what it found.
+- The filters for racing, surface, and indoor or outdoor must all fit the same track.
+- Foam tile is shown as "Foam tile (RCP)".
+
+When somebody knows a venue, add it to `site/data/confirmed-tracks.json`. That replaces everything from LiveRC and the website, and the weekly scrape never changes it:
 
 ```json
-{ "track-slug": { "surfaces": ["foam", "asphalt"], "how": "Visited the track", "on": "2027-01-15" } }
+{ "track-slug": { "layouts": [{ "racing": "miniz", "surface": "foam", "indoor": true, "scales": ["1/28"] }], "how": "Visited the track", "on": "2027-01-15" } }
 ```
 
 Every request goes through `scraper/src/http.ts`, which keeps these rules:
@@ -44,7 +49,7 @@ npm install
 npm run dev
 ```
 
-The site takes its track type and list of surfaces from `scraper/src/types.ts`, so its build needs the whole repo.
+The site takes its track type and its lists of surfaces and racing from `scraper/src/types.ts`, so its build needs the whole repo.
 
 Static export, no backend. Every push to `main` goes live on Vercel, the weekly refresh included:
 
