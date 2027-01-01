@@ -2,7 +2,7 @@
 
 import { useRef, useState } from 'react';
 import type { SiteTrack } from '@/lib/tracks';
-import { placeOf, sentenceCase } from '@/lib/labels';
+import { placeOf, surfaceLabel } from '@/lib/labels';
 import {
   geocode,
   getCurrentPosition,
@@ -292,7 +292,7 @@ export function TripPlanner({ tracks, result, onResultChange, onShowOnMap }: Pro
 }
 
 function TripResultCard({ match }: { match: TripMatch }) {
-  const showTags = (match.surface && match.surface !== 'unknown') || match.indoor;
+  const showTags = match.surfaces || match.indoor;
   return (
     <article className="card">
       <div className="card-head">
@@ -307,9 +307,9 @@ function TripResultCard({ match }: { match: TripMatch }) {
 
       {showTags && (
         <div className="tags">
-          {match.surface && match.surface !== 'unknown' && (
-            <span className={`tag tag-${match.surface}`}>{sentenceCase(match.surface)}</span>
-          )}
+          {match.surfaces?.map((surface) => (
+            <span key={surface} className={`tag tag-${surface}`}>{surfaceLabel(surface)}</span>
+          ))}
           {match.indoor && <span className="tag">Indoor</span>}
         </div>
       )}

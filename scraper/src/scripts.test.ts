@@ -9,7 +9,7 @@ import { answer, robotsTxt, startFakeInternet } from './testServer.js';
 import type { GeocodedTrack } from './types.js';
 
 const SCRAPER = resolve(import.meta.dirname, '..');
-const track = (slug: string, more: Partial<GeocodedTrack> = {}) => ({ slug, url: `https://${slug}.liverc.com/`, name: slug, city: 'Plano', surface: 'unknown', scrapedAt: '2026-01-01', ...more });
+const track = (slug: string, more: Partial<GeocodedTrack> = {}) => ({ slug, url: `https://${slug}.liverc.com/`, name: slug, city: 'Plano', scrapedAt: '2026-01-01', ...more });
 
 async function setUp(t: TestContext, tracks: unknown[], pages: Parameters<typeof startFakeInternet>[0]) {
   const root = mkdtempSync(join(tmpdir(), 'rc-tracks-'));
@@ -27,7 +27,7 @@ globalThis.fetch = (url, init) => { const headers = new Headers(init?.headers); 
 
   const run = (script: string, ...args: string[]) => new Promise<{ code: number | null; output: string }>((done, fail) => {
     const child = spawn(process.execPath, ['--import', './local.mjs', '--import', 'tsx', `src/${script}.ts`, ...args], {
-      cwd: join(root, 'scraper'), env: { PATH: process.env.PATH, BRAVE_SEARCH_API_KEY: 'test-key' },
+      cwd: join(root, 'scraper'), env: { PATH: process.env.PATH },
     });
     let output = '';
     child.stdout.on('data', (part) => { output += part; });
@@ -72,21 +72,7 @@ test('enrich-website: a website that refuses is skipped and the next one is read
   });
   const { code, output } = await run('enrich-website');
   assert.equal(code, 0, output);
-  assert.deepEqual(JSON.parse(read('tracks.geocoded.json')).map((x: GeocodedTrack) => [x.surface, x.surfaceSource]), [['unknown', undefined], ['carpet', 'website']]);
-});
-
-const search = (q: string) => `https://api.search.brave.com/res/v1/web/search?q=${encodeURIComponent(q)}&count=5&safesearch=moderate`;
-
-test('enrich-brave: keeps what it found before a refusal, then stops with an error', async (t) => {
-  const { net, run, read } = await setUp(t, [track('a'), track('b'), track('c')], {
-    [search('a Plano rc track surface')]: answer(200, JSON.stringify({ web: { results: [{ title: 'dirt track' }] } })),
-    [search('b Plano rc track surface')]: answer(429),
-  });
-  const { code, output } = await run('enrich-brave');
-  assert.equal(code, 1, output);
-  assert.deepEqual(JSON.parse(read('tracks.geocoded.json')).map((x: GeocodedTrack) => x.surface), ['dirt', 'unknown', 'unknown']);
-  assert.equal(net.asked.length, 2);
-  assert.equal(net.asked[0].headers['x-subscription-token'], 'test-key');
+  assert.deepEqual(JSON.parse(read('tracks.geocoded.json')).map((x: GeocodedTrack) => [x.surfaces, x.surfaceSource]), [[undefined, undefined], [['carpet'], 'website']]);
 });
 
 const place = (q: string) => `https://nominatim.openstreetmap.org/search?q=${encodeURIComponent(q)}&format=json&limit=1`;
