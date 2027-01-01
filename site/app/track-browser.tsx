@@ -41,6 +41,7 @@ export function TrackBrowser({ tracks }: Props) {
   const [radius, setRadius] = useState(100);
   const [locStatus, setLocStatus] = useState<string>('');
   const [locating, setLocating] = useState(false);
+  const [now, setNow] = useState<number | null>(null);
   const abortRef = useRef<AbortController | null>(null);
 
   const [tripResult, setTripResult] = useState<TripResult | null>(null);
@@ -69,6 +70,9 @@ export function TrackBrowser({ tracks }: Props) {
     }
     return [...counts.entries()].sort((a, b) => a[0].localeCompare(b[0]));
   }, [tracks, country]);
+
+  // The page is built once a week. So "Active 5d ago" is worked out in the browser, or it would be days old.
+  useEffect(() => setNow(Date.now()), []);
 
   useEffect(() => {
     if (country !== 'US' && usState) setUsState('');
@@ -340,7 +344,7 @@ export function TrackBrowser({ tracks }: Props) {
         ) : (
           <div className="list">
             {filtered.map((t) => (
-              <TrackCard key={t.slug} track={t} />
+              <TrackCard key={t.slug} track={t} now={now} />
             ))}
           </div>
         )
@@ -366,8 +370,8 @@ export function TrackBrowser({ tracks }: Props) {
   );
 }
 
-function TrackCard({ track }: { track: WithDistance }) {
-  const activity = formatActivity(track);
+function TrackCard({ track, now }: { track: WithDistance; now: number | null }) {
+  const activity = now === null ? null : formatActivity(track, now);
   return (
     <article className="card">
       <div className="card-head">
@@ -420,12 +424,12 @@ function TrackCard({ track }: { track: WithDistance }) {
 
 type Activity = { text: string; tone: 'live' | 'recent' | 'old' };
 
-function formatActivity(track: SiteTrack): Activity | null {
+function formatActivity(track: SiteTrack, now: number): Activity | null {
   if (track.liveStatus === 'live' || track.liveStatus === 'race') {
     return { text: track.liveStatus === 'race' ? 'Race live now' : 'Practice live', tone: 'live' };
   }
   if (!track.lastActiveAt) return null;
-  const ms = Date.now() - Date.parse(track.lastActiveAt);
+  const ms = now - Date.parse(track.lastActiveAt);
   if (Number.isNaN(ms)) return null;
   const days = ms / 86_400_000;
   if (days < 7) return { text: `Active ${Math.max(1, Math.round(days))}d ago`, tone: 'recent' };
