@@ -8,6 +8,8 @@ const config: NextConfig = {
   output: 'export',
   images: { unoptimized: true },
   trailingSlash: true,
+  // camberbot.com/rctracks shows this same page, and has no _next folder of its own. So the live page names the full address of its files.
+  assetPrefix: process.env.VERCEL_ENV === 'production' ? 'https://rc-tracks.vercel.app' : undefined,
   outputFileTracingRoot: __dirname,
 };
 

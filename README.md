@@ -29,7 +29,10 @@ npm install
 npm run dev
 ```
 
-Static export, no backend. Deploys free on Vercel.
+Static export, no backend. Every push to `main` goes live on Vercel, the weekly refresh included:
+
+- https://rc-tracks.vercel.app
+- https://camberbot.com/rctracks/ shows the same page. The rule for it is in `frontend/public/_redirects` of rc-setup-assistant.
 
 ## Refresh
 
