@@ -1,3 +1,4 @@
+import { assertPublicUrl, publicOnly } from './publicAddress.js';
 import { isAllowed, parseRobots, type Robots } from './robots.js';
 
 /** Says who asks and where to read about it. The address is the one of this repo. */
@@ -7,6 +8,8 @@ const LIVERC = 'liverc.com';
 /** The pause between the end of one request and the start of the next one to the same site. */
 export const LIVERC_PAUSE_MS = 3000;
 const OTHER_PAUSE_MS = 1100;
+/** A site that wants a longer pause is not read, because its robots.txt could otherwise hold up the whole run. */
+const LONGEST_PAUSE_MS = 30_000;
 const RETRY_PAUSE_MS = 2000;
 const MAX_REDIRECTS = 5;
 /** Answers that mean "do not ask". A 503 is one, because sites also use it to block or slow down programs. */
@@ -81,7 +84,11 @@ export function createPoliteFetch(world: World = { fetch, sleep: (ms) => new Pro
     const stopped = refused.get(site);
     if (stopped) throw new Refused(stopped);
     if ((isLiveRc(site) || options.obeyRobots) && !forRobots) {
-      if (!robots.has(site)) robots.set(site, await readRobots(site, url.origin));
+      if (!robots.has(site)) {
+        const rules = await readRobots(site, url.origin);
+        if (rules.pauseMs > LONGEST_PAUSE_MS) refuse(site, `robots.txt of ${site} asks for a pause of more than ${LONGEST_PAUSE_MS / 1000} seconds`);
+        robots.set(site, rules);
+      }
       if (!isAllowed(robots.get(site)!, url.href)) throw new Refused(`robots.txt of ${site} does not allow ${url.href}`);
     }
 
@@ -94,7 +101,9 @@ export function createPoliteFetch(world: World = { fetch, sleep: (ms) => new Pro
         headers: { ...(isOwnSite ? options.headers : {}), 'User-Agent': USER_AGENT, Accept: options.accept ?? 'text/html,application/xhtml+xml' },
         signal: AbortSignal.timeout(options.timeoutMs ?? 20_000),
         redirect: 'manual',
-      });
+        // Node's fetch takes this, but the browser's types do not know it.
+        dispatcher: publicOnly,
+      } as RequestInit);
       const { status } = response;
       const location = response.headers.get('location');
       if (!response.ok) await response.body?.cancel();
@@ -118,7 +127,7 @@ export function createPoliteFetch(world: World = { fetch, sleep: (ms) => new Pro
     const start = new URL(address);
     let url = start;
     for (let hops = 0; hops <= MAX_REDIRECTS; hops++) {
-      if (!/^https?:$/.test(url.protocol)) throw new Error(`not a web address: ${url.href}`);
+      assertPublicUrl(url);
       const result = await hop(url, url.origin === start.origin, options, forRobots);
       if (!('location' in result)) return result;
       const next = new URL(result.location, url);
