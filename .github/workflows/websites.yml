@@ -1,0 +1,49 @@
+name: Website crawl
+
+on:
+  schedule:
+    # Wednesdays 06:00 UTC, away from the LiveRC crawl on Sundays
+    - cron: '0 6 * * 3'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: scraper/package-lock.json
+
+      - name: Install scraper deps
+        working-directory: scraper
+        run: npm ci
+
+      - name: Test
+        working-directory: scraper
+        run: npm run typecheck && npm test
+
+      # When most websites cannot be read, this fails and nothing is saved.
+      - name: Read the websites of the venues
+        working-directory: scraper
+        run: npm run crawl-websites
+
+      - name: Commit updated data
+        run: |
+          git config user.name "rc-tracks-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add site/data/websites.json
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            exit 0
+          fi
+          git commit -m "chore(data): monthly look at the venues' websites"
+          git pull --rebase
+          git push

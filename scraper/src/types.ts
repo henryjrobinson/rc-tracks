@@ -11,6 +11,11 @@ export type Racing = (typeof RACING)[number];
 /** One track at a venue. A venue can have carpet for off-road and asphalt for on-road. What its source does not say is left out. */
 export type Layout = { racing?: Racing; surface?: Surface; indoor?: boolean; scales?: string[] };
 
+/** A track that a website names, with the page and the words that say so. */
+export type Finding = Layout & { page: string; words: string };
+/** The last look at the website of a venue. `problem` is why it could not be read, and then `found` is from before. */
+export type WebsiteRead = { triedAt: string; pages: string[]; found: Finding[]; problem?: string };
+
 export const surfacesOf = ({ layouts }: Pick<Track, 'layouts'>): Surface[] =>
   SURFACES.filter((surface) => layouts?.some((layout) => layout.surface === surface));
 
@@ -52,10 +57,8 @@ export type Track = IndexEntry & {
   website?: string;
   facebook?: string;
   description?: string;
-  /** Left out when no source says what is there. */
+  /** What the venue says on LiveRC. Left out when it says nothing. */
   layouts?: Layout[];
-  /** Where the surfaces in `layouts` come from. */
-  surfaceSource?: 'liverc' | 'website';
   indoor?: boolean;
   scales?: string[];
   dimensions?: string;

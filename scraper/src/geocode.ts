@@ -1,6 +1,5 @@
 import { GEOCODE_CACHE, GEOCODED, readJson, saveJson, TRACKS } from './dataFiles.js';
 import { createPoliteFetch, Refused } from './http.js';
-import { keepFoundSurfaces } from './keepSurfaces.js';
 import type { Track, GeocodedTrack } from './types.js';
 
 const NOMINATIM = 'https://nominatim.openstreetmap.org/search';
@@ -11,9 +10,7 @@ type NominatimResult = { lat: string; lon: string };
 
 async function main() {
   const politeFetch = createPoliteFetch();
-  const crawled = await readJson<Track[]>(TRACKS);
-  const previous = await readJson<GeocodedTrack[]>(GEOCODED, []);
-  const tracks = keepFoundSurfaces(crawled, previous);
+  const tracks = await readJson<Track[]>(TRACKS);
   const cache = await readJson<Cache>(GEOCODE_CACHE, {});
 
   let hits = 0;

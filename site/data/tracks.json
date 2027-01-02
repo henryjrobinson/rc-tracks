@@ -45,10 +45,10 @@
         "surface": "carpet"
       },
       {
-        "surface": "turf"
+        "surface": "turf",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "1066rc",
@@ -150,10 +150,16 @@
     "scrapedAt": "2026-12-27T12:24:33.113Z",
     "layouts": [
       {
+        "racing": "miniz",
+        "indoor": true,
+        "scales": [
+          "1/28"
+        ]
+      },
+      {
         "surface": "foam"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "21jumpstreetrc",
@@ -234,8 +240,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "28sra",
@@ -416,8 +421,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "412rccomplex",
@@ -465,8 +469,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "417raceplace",
@@ -596,8 +599,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "4wayspeedway",
@@ -649,8 +651,7 @@
           "1/18"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "517motorplex",
@@ -687,8 +688,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "5280raceway",
@@ -733,8 +733,7 @@
         "racing": "miniz",
         "surface": "foam"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "555tnr",
@@ -778,8 +777,7 @@
       {
         "surface": "asphalt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "5rc",
@@ -843,10 +841,10 @@
     "scrapedAt": "2026-12-27T12:24:59.242Z",
     "layouts": [
       {
-        "surface": "concrete"
+        "surface": "concrete",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "5starrcraceways",
@@ -943,10 +941,10 @@
     "scrapedAt": "2026-12-27T12:25:03.569Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "702rconroadclub",
@@ -1114,8 +1112,7 @@
       {
         "surface": "foam"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "997rcraceway",
@@ -1169,8 +1166,7 @@
         "racing": "crawling",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "997rcracewayonroad",
@@ -1235,8 +1231,7 @@
           "1/18"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "aapartt",
@@ -1574,8 +1569,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "adocarc",
@@ -1675,8 +1669,7 @@
       {
         "surface": "asphalt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "aimone",
@@ -1727,8 +1720,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "aimrc",
@@ -1764,8 +1756,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "ajbtx",
@@ -1927,8 +1918,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "alnspeedway",
@@ -2088,7 +2078,15 @@
       "sessionsThisMonth": 266,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:25:50.120Z"
+    "scrapedAt": "2026-12-27T12:25:50.120Z",
+    "layouts": [
+      {
+        "racing": "miniz",
+        "scales": [
+          "1/28"
+        ]
+      }
+    ]
   },
   {
     "slug": "apexraceway",
@@ -2133,8 +2131,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "apexraceway2",
@@ -2174,8 +2171,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "apexracewayone28",
@@ -2353,8 +2349,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "area51",
@@ -2389,8 +2384,7 @@
       {
         "surface": "turf"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "area52rcpark",
@@ -2564,8 +2558,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "asrccc",
@@ -2603,10 +2596,13 @@
     "scrapedAt": "2026-12-27T12:26:10.549Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "indoor": false,
+        "scales": [
+          "1/8"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "asylumrc",
@@ -2673,8 +2669,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "attalarcspeedway",
@@ -2742,8 +2737,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "auburnrc",
@@ -2781,8 +2775,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "auburnrcoffroad",
@@ -2820,10 +2813,10 @@
     "scrapedAt": "2026-12-27T12:26:19.263Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "aucklandindoor",
@@ -3053,8 +3046,7 @@
         "racing": "miniz",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "awhobby",
@@ -3127,10 +3119,10 @@
     "scrapedAt": "2026-12-27T12:26:31.137Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "backontrackrc",
@@ -3239,10 +3231,10 @@
     "scrapedAt": "2026-12-27T12:26:35.502Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "badlandsrcclub",
@@ -3285,8 +3277,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "badlandsrcpark",
@@ -3386,8 +3377,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "barkriverlionsrc",
@@ -3513,10 +3503,10 @@
     "scrapedAt": "2026-12-27T12:26:47.174Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "battlegroundrcspeedway",
@@ -3662,8 +3652,7 @@
         "racing": "onroad",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "bbhobbiesky",
@@ -3978,8 +3967,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "bgbullring",
@@ -4016,8 +4004,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "bgfams",
@@ -4177,10 +4164,10 @@
     "scrapedAt": "2026-12-27T12:27:15.052Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "bigskyminispeedway",
@@ -4293,8 +4280,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "blackhorsercraceway",
@@ -4418,10 +4404,13 @@
         "racing": "oval"
       },
       {
-        "surface": "foam"
+        "racing": "miniz",
+        "surface": "foam",
+        "scales": [
+          "1/28"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "blenheimrccc",
@@ -4509,8 +4498,7 @@
         "indoor": false
       },
       {
-        "racing": "oval",
-        "indoor": false
+        "racing": "oval"
       }
     ]
   },
@@ -4551,8 +4539,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "bluebank1rcway",
@@ -4595,8 +4582,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "bmbrc",
@@ -4659,10 +4645,10 @@
     "scrapedAt": "2026-12-27T12:27:32.297Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "boltonrcspeedway",
@@ -4770,7 +4756,16 @@
       "sessionsThisMonth": 15,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:27:36.530Z"
+    "scrapedAt": "2026-12-27T12:27:36.530Z",
+    "layouts": [
+      {
+        "racing": "miniz",
+        "indoor": true,
+        "scales": [
+          "1/28"
+        ]
+      }
+    ]
   },
   {
     "slug": "boogsrctrack",
@@ -4840,8 +4835,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "borrccc",
@@ -5107,8 +5101,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "brickhouse",
@@ -5148,8 +5141,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "bricklanespeedway",
@@ -5318,8 +5310,7 @@
       {
         "surface": "asphalt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "brookhurstclubraceway",
@@ -5428,8 +5419,7 @@
         "surface": "dirt",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "bubsbackyardspeedway",
@@ -5467,8 +5457,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "buffalorallyrc",
@@ -5838,8 +5827,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "bwsraceway",
@@ -5878,8 +5866,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "cairnsrc",
@@ -5952,8 +5939,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "calraceway",
@@ -6063,8 +6049,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "canberraoffroad",
@@ -6377,8 +6362,7 @@
       {
         "surface": "concrete"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "cathn",
@@ -6446,8 +6430,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "ccr",
@@ -7138,8 +7121,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "cherrylandrc",
@@ -7177,13 +7159,17 @@
     "scrapedAt": "2026-12-27T12:29:17.161Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "indoor": false
       },
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true,
+        "scales": [
+          "1/10"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "cherryvalley",
@@ -7223,8 +7209,7 @@
         "surface": "dirt",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "chieflandraceway",
@@ -7699,8 +7684,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "coastal1rc",
@@ -7815,8 +7799,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "coastalrconroad",
@@ -7870,8 +7853,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "cobbieshobbies",
@@ -8050,8 +8032,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "coopersrc",
@@ -8101,8 +8082,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "cornerexitmedia",
@@ -8172,8 +8152,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "corvictoria",
@@ -8212,8 +8191,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "cosmicraceway",
@@ -8252,10 +8230,13 @@
     "scrapedAt": "2026-12-27T12:29:59.164Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true,
+        "scales": [
+          "1/18"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "counties",
@@ -8427,10 +8408,10 @@
     "scrapedAt": "2026-12-27T12:30:06.527Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "crashleyrc",
@@ -8532,8 +8513,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "crchobbies",
@@ -8583,8 +8563,7 @@
         "racing": "crawling",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "crcraceway",
@@ -8742,8 +8721,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "critterraceway",
@@ -8790,8 +8768,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "crowracewaysoshawa",
@@ -9163,10 +9140,14 @@
     "scrapedAt": "2026-12-27T12:30:37.288Z",
     "layouts": [
       {
-        "surface": "foam"
+        "racing": "miniz",
+        "surface": "foam",
+        "indoor": true,
+        "scales": [
+          "1/28"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "dantonaraceway",
@@ -9504,8 +9485,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "deltarc",
@@ -9561,8 +9541,7 @@
         "surface": "dirt",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "demonspeedway",
@@ -9599,8 +9578,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "dfw1rc",
@@ -9739,8 +9717,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "diehardrcracing",
@@ -9779,8 +9756,7 @@
         "racing": "offroad",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "dirtcitylubbock",
@@ -9818,8 +9794,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "dirtdudesrc",
@@ -9864,8 +9839,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "dirtrunners",
@@ -9915,8 +9889,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "disturbingthenor",
@@ -10049,8 +10022,7 @@
         "surface": "dirt",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "djrrc",
@@ -10230,8 +10202,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "dollarhobbyz",
@@ -10277,8 +10248,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "donjuansrctrack",
@@ -10520,9 +10490,12 @@
       {
         "racing": "oval",
         "surface": "dirt"
+      },
+      {
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "dprcspeedway",
@@ -10745,8 +10718,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "drracing",
@@ -10840,10 +10812,10 @@
     "scrapedAt": "2026-12-27T12:31:43.426Z",
     "layouts": [
       {
-        "surface": "asphalt"
+        "surface": "asphalt",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "dsrhobbies",
@@ -11068,8 +11040,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "eastantrimbuggyclub",
@@ -11240,8 +11211,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "edmontonrcpark",
@@ -11313,8 +11283,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "ehraidaho",
@@ -11667,8 +11636,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "ercraceway",
@@ -11714,8 +11682,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "erp",
@@ -11754,8 +11721,7 @@
       {
         "surface": "foam"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "etc",
@@ -11944,8 +11910,7 @@
           "1/8"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "familyfunraceway",
@@ -12165,10 +12130,12 @@
     "scrapedAt": "2026-12-27T12:32:37.781Z",
     "layouts": [
       {
-        "surface": "asphalt"
+        "surface": "asphalt",
+        "scales": [
+          "1/10"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "fastrlaprc",
@@ -12202,10 +12169,10 @@
     "scrapedAt": "2026-12-27T12:32:39.210Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "feiteng",
@@ -12278,8 +12245,7 @@
       {
         "surface": "concrete"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "finishlineraceway",
@@ -12330,8 +12296,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "firststatehobbies",
@@ -12463,8 +12428,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "flightpathraceway",
@@ -12622,8 +12586,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "fmrc",
@@ -12724,10 +12687,10 @@
     "scrapedAt": "2026-12-27T12:33:01.630Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "forgassracing",
@@ -12801,8 +12764,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "foxtrotrcpark",
@@ -12840,8 +12802,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "fpra",
@@ -12946,10 +12907,10 @@
     "scrapedAt": "2026-12-27T12:33:11.264Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "ftrcr",
@@ -13022,8 +12983,7 @@
         "surface": "turf",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "fullthrottle2026",
@@ -13088,7 +13048,16 @@
       "sessionsThisMonth": 407,
       "videosThisMonth": 39
     },
-    "scrapedAt": "2026-12-27T12:33:17.512Z"
+    "scrapedAt": "2026-12-27T12:33:17.512Z",
+    "layouts": [
+      {
+        "racing": "miniz",
+        "indoor": true,
+        "scales": [
+          "1/28"
+        ]
+      }
+    ]
   },
   {
     "slug": "fullthrottleraceway",
@@ -13131,8 +13100,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "fullthrottlercshawano",
@@ -13178,8 +13146,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "fwpg",
@@ -13315,8 +13282,7 @@
       {
         "racing": "crawling"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "galaxyrc",
@@ -13640,8 +13606,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "gflab",
@@ -13681,8 +13646,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "gfraceway",
@@ -14094,8 +14058,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "greenevillerc",
@@ -14164,8 +14127,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "gridzraceway",
@@ -14205,7 +14167,11 @@
     "scrapedAt": "2026-12-27T12:34:03.956Z",
     "layouts": [
       {
-        "racing": "miniz"
+        "racing": "miniz",
+        "indoor": true,
+        "scales": [
+          "1/28"
+        ]
       }
     ]
   },
@@ -14307,8 +14273,7 @@
       {
         "surface": "turf"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "gsrcraceway",
@@ -14472,8 +14437,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hamiltonrccc",
@@ -14519,10 +14483,10 @@
         ]
       },
       {
-        "surface": "turf"
+        "surface": "turf",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hankperryrc",
@@ -14687,8 +14651,7 @@
           "1/5"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hbrc",
@@ -14800,8 +14763,7 @@
         "racing": "miniz",
         "surface": "foam"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hgr3d",
@@ -14874,8 +14836,7 @@
       {
         "racing": "crawling"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "highbanksspeedway",
@@ -15053,8 +15014,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "highvoltagercspeedway",
@@ -15100,9 +15060,12 @@
       {
         "racing": "miniz",
         "surface": "foam"
+      },
+      {
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "highvoltagercspeedwaycarpetoffroad",
@@ -15144,10 +15107,10 @@
         "racing": "oval"
       },
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "highway99speedway",
@@ -15225,8 +15188,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hillsoffroadrc",
@@ -15318,8 +15280,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hittersundergroundraceway",
@@ -15357,10 +15318,14 @@
     "scrapedAt": "2026-12-27T12:34:47.603Z",
     "layouts": [
       {
-        "surface": "foam"
+        "racing": "miniz",
+        "surface": "foam",
+        "indoor": true,
+        "scales": [
+          "1/28"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hkrc",
@@ -15407,8 +15372,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hnmc",
@@ -15467,8 +15431,7 @@
       {
         "surface": "turf"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hobbyactionrcraceway",
@@ -15585,8 +15548,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hobbygymrc",
@@ -15758,10 +15720,10 @@
     "scrapedAt": "2026-12-27T12:35:01.929Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hobbytownboise",
@@ -15978,8 +15940,7 @@
       {
         "surface": "foam"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hobbytownstcharles",
@@ -16149,8 +16110,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hockingraceway",
@@ -16191,8 +16151,7 @@
         "racing": "oval",
         "surface": "asphalt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "holdmybeer",
@@ -16398,8 +16357,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hoosierrchobbyplexcarpet",
@@ -16643,8 +16601,7 @@
       {
         "racing": "miniz"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hotlapsrc",
@@ -16918,10 +16875,10 @@
     "scrapedAt": "2026-12-27T12:35:47.781Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "httpkillerrcracewayliverccom",
@@ -17034,8 +16991,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "hypnoticraceway",
@@ -17164,10 +17120,10 @@
     "scrapedAt": "2026-12-27T12:35:57.830Z",
     "layouts": [
       {
-        "surface": "concrete"
+        "surface": "concrete",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "i80remotecontrol",
@@ -17286,10 +17242,13 @@
     "scrapedAt": "2026-12-27T12:36:02.195Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "scales": [
+          "1/8",
+          "1/10"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "ifmar",
@@ -17359,8 +17318,7 @@
         "racing": "offroad",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "illawarraremotecontroloffroad",
@@ -17564,10 +17522,10 @@
         "racing": "oval"
       },
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "inertiarc",
@@ -17606,7 +17564,11 @@
     "scrapedAt": "2026-12-27T12:36:13.729Z",
     "layouts": [
       {
-        "racing": "miniz"
+        "racing": "miniz",
+        "indoor": true,
+        "scales": [
+          "1/28"
+        ]
       }
     ]
   },
@@ -17685,8 +17647,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "iowaminizracing",
@@ -17966,8 +17927,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "islandspeedwayoffroad",
@@ -18133,8 +18093,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "jaimehouze",
@@ -18274,8 +18233,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "jarshobby",
@@ -18335,8 +18293,7 @@
           "1/24"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "jaxgominizsrc",
@@ -18376,8 +18333,7 @@
         "racing": "miniz",
         "surface": "foam"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "jbrchobbies",
@@ -18416,8 +18372,7 @@
       {
         "surface": "foam"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "jbrl",
@@ -18543,8 +18498,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "jensenrcraceway",
@@ -18756,8 +18710,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "jjsraceway",
@@ -18829,10 +18782,10 @@
         "racing": "oval"
       },
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "johnsmobilerc",
@@ -19100,8 +19053,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "kandkrcraceway",
@@ -19142,10 +19094,10 @@
         "racing": "offroad"
       },
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "karlskronamrk",
@@ -19247,8 +19199,7 @@
       {
         "racing": "miniz"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "kcgcminiz",
@@ -19353,10 +19304,13 @@
     "scrapedAt": "2026-12-27T12:37:24.395Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "indoor": false,
+        "scales": [
+          "1/10"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "kemptonspeedway",
@@ -19646,8 +19600,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "kingstonrc",
@@ -19686,8 +19639,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "kippshobbies",
@@ -19726,8 +19678,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "klpracing",
@@ -20158,10 +20109,10 @@
         "racing": "oval"
       },
       {
-        "surface": "concrete"
+        "surface": "concrete",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "launchpointrc",
@@ -20213,8 +20164,7 @@
       {
         "racing": "crawling"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "lcrc",
@@ -20312,8 +20262,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "leadpusher",
@@ -20387,8 +20336,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "legendmemorial",
@@ -20424,8 +20372,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "lehircclub",
@@ -20495,8 +20442,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "leisurehours",
@@ -20535,8 +20481,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "lemocarpet",
@@ -20571,10 +20516,10 @@
     "scrapedAt": "2026-12-27T12:38:14.602Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "lesgo",
@@ -20649,8 +20594,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "lildega",
@@ -20688,8 +20632,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "limestoneraceway",
@@ -20771,8 +20714,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "little411",
@@ -20930,8 +20872,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "loganoffroad",
@@ -20976,8 +20917,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "loganvillerccomplex",
@@ -21206,8 +21146,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "lprcoffroad",
@@ -21254,8 +21193,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "lprconroad",
@@ -21334,8 +21272,7 @@
           "1/12"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "lrccc",
@@ -21414,8 +21351,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "lsrcc",
@@ -21456,10 +21392,10 @@
         "indoor": true
       },
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "ltkrc",
@@ -21586,10 +21522,10 @@
     "scrapedAt": "2026-12-27T12:38:53.781Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "machobbies",
@@ -21746,8 +21682,7 @@
       {
         "racing": "crawling"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "mainercraceways",
@@ -21960,8 +21895,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "mapletownspeedway",
@@ -22120,10 +22054,15 @@
     "scrapedAt": "2026-12-27T12:39:16.964Z",
     "layouts": [
       {
+        "racing": "miniz",
+        "scales": [
+          "1/28"
+        ]
+      },
+      {
         "surface": "foam"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "maximusrcraceway",
@@ -22164,8 +22103,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "mbrs",
@@ -22236,8 +22174,7 @@
         "racing": "onroad",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "mcrcraceway",
@@ -22351,8 +22288,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "metzrcraceway",
@@ -22498,8 +22434,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "mhorrc1",
@@ -22546,8 +22481,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "micromk",
@@ -22649,8 +22583,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "midwestminiraceway",
@@ -22785,8 +22718,7 @@
           "1/5"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "millspondrcraceway",
@@ -22871,8 +22803,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "miltonrcraceway",
@@ -22911,8 +22842,7 @@
         "racing": "oval",
         "surface": "concrete"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "minirc",
@@ -23084,8 +23014,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "mmmilerc",
@@ -23128,8 +23057,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "mmraceway",
@@ -23209,8 +23137,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "mmrdirect",
@@ -23287,8 +23214,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "modelboat",
@@ -23351,7 +23277,15 @@
       "sessionsThisMonth": 0,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:40:04.338Z"
+    "scrapedAt": "2026-12-27T12:40:04.338Z",
+    "layouts": [
+      {
+        "racing": "miniz",
+        "scales": [
+          "1/28"
+        ]
+      }
+    ]
   },
   {
     "slug": "monckscornerraceway",
@@ -23390,8 +23324,7 @@
         "racing": "offroad",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "mooreraceway",
@@ -23685,8 +23618,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "mtzion1rc",
@@ -23755,8 +23687,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "munnrdspeedway",
@@ -24076,10 +24007,12 @@
     "scrapedAt": "2026-12-27T12:40:35.983Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "scales": [
+          "1/10"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "nemoraceway",
@@ -24208,8 +24141,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "neverlandhobbiesracingclub",
@@ -24247,8 +24179,7 @@
         "racing": "miniz",
         "surface": "foam"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "newcastleonroadrc",
@@ -24378,10 +24309,13 @@
     "scrapedAt": "2026-12-27T12:40:47.523Z",
     "layouts": [
       {
-        "surface": "foam"
+        "racing": "miniz",
+        "surface": "foam",
+        "scales": [
+          "1/28"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "nfbraceway",
@@ -24644,8 +24578,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "nohugsraceway",
@@ -24684,8 +24617,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "norcalhobbies",
@@ -25045,8 +24977,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "oakesraceway",
@@ -25081,10 +25012,10 @@
     "scrapedAt": "2026-12-27T12:41:17.838Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "oakwoodsteam",
@@ -25437,8 +25368,7 @@
         "racing": "oval",
         "surface": "asphalt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "omanrc",
@@ -25661,10 +25591,12 @@
     "scrapedAt": "2026-12-27T12:41:43.502Z",
     "layouts": [
       {
-        "surface": "foam"
+        "surface": "foam",
+        "scales": [
+          "1/18"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "oorr",
@@ -26002,8 +25934,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "outlawrcbc",
@@ -26145,8 +26076,7 @@
         "racing": "onroad",
         "surface": "asphalt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "palomesaraceway",
@@ -26196,8 +26126,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "paragonrcspeedway",
@@ -26237,8 +26166,7 @@
         "surface": "dirt",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "parklanehobbies",
@@ -26308,8 +26236,7 @@
         "racing": "onroad",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "partycrashers",
@@ -26839,13 +26766,14 @@
     "scrapedAt": "2026-12-27T12:42:31.178Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "indoor": false
       },
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "phdr",
@@ -27112,8 +27040,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "piolhoseletricos",
@@ -27209,8 +27136,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "pitstoprcracerway",
@@ -27286,8 +27212,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "pitwallz",
@@ -27391,8 +27316,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "plok702",
@@ -27640,8 +27564,7 @@
           "1/24"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "polloshobbies",
@@ -27709,10 +27632,12 @@
     "scrapedAt": "2026-12-27T12:43:05.760Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "scales": [
+          "1/4"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "poorboysrcraceway",
@@ -27817,8 +27742,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "powerlinerc",
@@ -28016,8 +27940,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "ptsrcraceway",
@@ -28056,8 +27979,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "putrajayap6",
@@ -28197,8 +28119,7 @@
         "racing": "onroad",
         "surface": "asphalt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "qsrnwrcspeedway",
@@ -28236,8 +28157,7 @@
         "racing": "oval",
         "surface": "asphalt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "quicktime",
@@ -28325,8 +28245,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "r3dneckraceway",
@@ -28379,8 +28298,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "r3draceway",
@@ -28471,10 +28389,10 @@
     "scrapedAt": "2026-12-27T12:43:35.580Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "racelinerc",
@@ -28602,8 +28520,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "raceplacercoffroad",
@@ -28647,8 +28564,7 @@
         "racing": "onroad",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "racer72",
@@ -28778,8 +28694,7 @@
         "surface": "concrete",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rachracing",
@@ -29360,10 +29275,10 @@
     "scrapedAt": "2026-12-27T12:44:13.149Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rccaoffroad",
@@ -29401,8 +29316,7 @@
         "racing": "offroad",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rcchampraceway",
@@ -29439,10 +29353,10 @@
     "scrapedAt": "2026-12-27T12:44:15.938Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rccrawler807",
@@ -29480,8 +29394,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rcdelmayab",
@@ -29548,11 +29461,12 @@
     "layouts": [
       {
         "racing": "crawling",
-        "surface": "carpet",
         "indoor": true
+      },
+      {
+        "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rcdronsracepark",
@@ -29664,8 +29578,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rcgearscalgary",
@@ -29735,8 +29648,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rchq",
@@ -30150,8 +30062,7 @@
           "1/12"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rcorrscvalleyraceway",
@@ -30285,8 +30196,7 @@
         "racing": "offroad",
         "surface": "turf"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rcracersofsandiego",
@@ -30321,8 +30231,7 @@
       {
         "surface": "foam"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rcracingfinland",
@@ -30416,8 +30325,7 @@
         "racing": "offroad",
         "surface": "turf"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rcre",
@@ -30487,10 +30395,10 @@
     "scrapedAt": "2026-12-27T12:44:59.093Z",
     "layouts": [
       {
-        "surface": "asphalt"
+        "surface": "asphalt",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rcronraceway",
@@ -30527,8 +30435,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rcspeedfactory",
@@ -30574,10 +30481,10 @@
         "racing": "oval"
       },
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rcspeedway",
@@ -30619,10 +30526,10 @@
         "racing": "oval"
       },
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rctracks",
@@ -30730,8 +30637,7 @@
         "surface": "asphalt",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rcundergroundwmn",
@@ -30834,8 +30740,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rczonetracks",
@@ -30872,8 +30777,7 @@
         "racing": "offroad",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "redclayrc",
@@ -30978,8 +30882,7 @@
         "racing": "onroad",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "redlinercraceway",
@@ -31018,8 +30921,7 @@
         "surface": "asphalt",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "redredrockraceway",
@@ -31189,8 +31091,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "reflexrc",
@@ -31329,8 +31230,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "revolutionraceway",
@@ -31449,8 +31349,7 @@
       {
         "racing": "oval"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rgr2026",
@@ -31530,8 +31429,7 @@
         "racing": "crawling",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rhythmrc",
@@ -31578,10 +31476,10 @@
         ]
       },
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rickshobbyfarm",
@@ -31720,8 +31618,7 @@
         "racing": "offroad",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "riverbendrc",
@@ -31835,8 +31732,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "riversiderc",
@@ -31906,8 +31802,7 @@
         "racing": "oval",
         "surface": "concrete"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "riverviewrcraceway",
@@ -31945,8 +31840,7 @@
         "surface": "dirt",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rjsspeedrome",
@@ -32327,10 +32221,10 @@
     "scrapedAt": "2026-12-27T12:46:12.006Z",
     "layouts": [
       {
-        "surface": "turf"
+        "surface": "turf",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rockwallcountyrc",
@@ -32559,8 +32453,7 @@
         "racing": "miniz",
         "surface": "foam"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "roostookcountycarclub",
@@ -32754,8 +32647,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rpmraceway",
@@ -32953,8 +32845,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rugburnspeedway",
@@ -32994,8 +32885,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "rushtrack",
@@ -33091,8 +32981,7 @@
       {
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "saccrcpark",
@@ -33259,8 +33148,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "sanluisrcraceway",
@@ -33396,8 +33284,7 @@
       {
         "racing": "crawling"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "saratogarc",
@@ -33783,8 +33670,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "senditrc",
@@ -33822,8 +33708,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "serccc",
@@ -33890,10 +33775,12 @@
     "scrapedAt": "2026-12-27T12:47:16.739Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "scales": [
+          "1/8"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "sgrc",
@@ -34221,8 +34108,7 @@
         "racing": "crawling",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "shorrccc",
@@ -34368,8 +34254,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "sidepiece",
@@ -34523,7 +34408,15 @@
       "sessionsThisMonth": 1279,
       "videosThisMonth": 92
     },
-    "scrapedAt": "2026-12-27T12:47:41.110Z"
+    "scrapedAt": "2026-12-27T12:47:41.110Z",
+    "layouts": [
+      {
+        "racing": "miniz",
+        "scales": [
+          "1/28"
+        ]
+      }
+    ]
   },
   {
     "slug": "silverhorserc",
@@ -34691,8 +34584,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "siparkinglotracers",
@@ -34765,8 +34657,7 @@
       {
         "surface": "asphalt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "sjracing",
@@ -34832,10 +34723,10 @@
     "scrapedAt": "2026-12-27T12:47:54.283Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "skagitriverraceway",
@@ -34886,8 +34777,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "skycraftrcraceway",
@@ -35020,8 +34910,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "smbraceway",
@@ -35304,10 +35193,13 @@
     "scrapedAt": "2026-12-27T12:48:15.321Z",
     "layouts": [
       {
-        "surface": "foam"
+        "racing": "miniz",
+        "surface": "foam",
+        "scales": [
+          "1/28"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "snakeriverrc",
@@ -35343,8 +35235,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "snormexico",
@@ -35452,10 +35343,10 @@
     "scrapedAt": "2026-12-27T12:48:21.596Z",
     "layouts": [
       {
-        "surface": "foam"
+        "surface": "foam",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "sorrcc",
@@ -35701,8 +35592,7 @@
       {
         "racing": "oval"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "speedparadiserctrack",
@@ -35773,10 +35663,13 @@
     "scrapedAt": "2026-12-27T12:48:34.958Z",
     "layouts": [
       {
-        "surface": "foam"
+        "racing": "miniz",
+        "surface": "foam",
+        "scales": [
+          "1/28"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "spransyraceway",
@@ -35981,7 +35874,15 @@
       "sessionsThisMonth": 110,
       "videosThisMonth": 0
     },
-    "scrapedAt": "2026-12-27T12:48:43.585Z"
+    "scrapedAt": "2026-12-27T12:48:43.585Z",
+    "layouts": [
+      {
+        "racing": "miniz",
+        "scales": [
+          "1/28"
+        ]
+      }
+    ]
   },
   {
     "slug": "srcmca",
@@ -36054,8 +35955,7 @@
         "racing": "onroad",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "sshobbies",
@@ -36349,8 +36249,7 @@
       {
         "racing": "crawling"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "strraceway",
@@ -36434,8 +36333,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "sugaspeedway",
@@ -36537,8 +36435,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "sunvistarcclub",
@@ -36725,8 +36622,7 @@
         "racing": "oval",
         "surface": "concrete"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "suwonrc",
@@ -36832,8 +36728,7 @@
         "racing": "miniz",
         "surface": "foam"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "swfriversideraceway",
@@ -36901,8 +36796,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "swrcp",
@@ -37244,8 +37138,7 @@
         "surface": "dirt",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "taylorrcworld",
@@ -37289,8 +37182,7 @@
         "racing": "oval",
         "surface": "concrete"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "tbrc",
@@ -37329,8 +37221,7 @@
         "surface": "dirt",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "tcescala",
@@ -37774,8 +37665,7 @@
         "surface": "dirt",
         "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "theemporiumwv",
@@ -37863,8 +37753,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "thefactoryrcracewayoval",
@@ -37909,8 +37798,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "thefarmrc",
@@ -37987,8 +37875,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "thehobbyshop",
@@ -38122,8 +38009,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "theovalofficerctrack",
@@ -38162,8 +38048,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "thepebble",
@@ -38201,8 +38086,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "thepenraceway",
@@ -38248,8 +38132,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "thepitrctrack",
@@ -38287,8 +38170,7 @@
         "surface": "foam",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "theracersden",
@@ -38325,10 +38207,10 @@
     "scrapedAt": "2026-12-27T12:50:17.282Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "theracersdenonroad",
@@ -38365,10 +38247,10 @@
     "scrapedAt": "2026-12-27T12:50:18.770Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "thercparks",
@@ -38458,8 +38340,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "therichfieldraceway",
@@ -38504,8 +38385,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "theshop",
@@ -38748,8 +38628,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "theyardrcraceway",
@@ -38890,8 +38769,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "thompsonvalleyrc",
@@ -38935,9 +38813,12 @@
       },
       {
         "racing": "onroad"
+      },
+      {
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "threeriversrchobbies",
@@ -39146,8 +39027,7 @@
         "racing": "drag",
         "surface": "asphalt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "thunderalleyraceway",
@@ -39220,8 +39100,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "thunderdome",
@@ -39396,8 +39275,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "tnrraceway",
@@ -39576,10 +39454,14 @@
     "scrapedAt": "2026-12-27T12:51:05.250Z",
     "layouts": [
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "scales": [
+          "1/8",
+          "1/10",
+          "1/12"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "tonyge",
@@ -39934,8 +39816,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "tracksideoval",
@@ -40162,10 +40043,10 @@
         "indoor": false
       },
       {
-        "surface": "carpet"
+        "surface": "carpet",
+        "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "trc",
@@ -40212,10 +40093,12 @@
         ]
       },
       {
-        "surface": "turf"
+        "surface": "turf",
+        "scales": [
+          "1/10"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "tricitiesrcracing",
@@ -40296,8 +40179,7 @@
         "surface": "dirt",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "tristarspeedway",
@@ -40604,8 +40486,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "turnburn",
@@ -40644,8 +40525,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "twincountyspeedway",
@@ -40687,8 +40567,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "twinfallsrc",
@@ -40893,8 +40772,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "underdogrc",
@@ -40975,8 +40853,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "unrealrc",
@@ -41056,8 +40933,7 @@
           "1/18"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "upstatesprinttour",
@@ -41424,8 +41300,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "viberc",
@@ -41691,8 +41566,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "walkerrcspeedway",
@@ -41942,8 +41816,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "westcoast",
@@ -42152,8 +42025,7 @@
       {
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "wheelspinraceway",
@@ -42253,8 +42125,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "whiterosehobbies",
@@ -42297,10 +42168,10 @@
         "racing": "oval"
       },
       {
-        "surface": "asphalt"
+        "surface": "asphalt",
+        "indoor": false
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "willowrc",
@@ -42338,10 +42209,12 @@
     "scrapedAt": "2026-12-27T12:52:56.616Z",
     "layouts": [
       {
-        "surface": "dirt"
+        "surface": "dirt",
+        "scales": [
+          "1/10"
+        ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "willson",
@@ -42464,8 +42337,7 @@
         "racing": "oval",
         "surface": "carpet"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "wnrc",
@@ -42502,8 +42374,7 @@
         "racing": "oval",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "wocrc",
@@ -42801,8 +42672,7 @@
         "racing": "offroad",
         "surface": "dirt"
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "wrightawayspeedway",
@@ -42842,8 +42712,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "xcrbaycity",
@@ -42921,8 +42790,7 @@
           "1/10"
         ]
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "xtremercraceway843",
@@ -42994,8 +42862,7 @@
         "surface": "carpet",
         "indoor": true
       }
-    ],
-    "surfaceSource": "liverc"
+    ]
   },
   {
     "slug": "zhutao",

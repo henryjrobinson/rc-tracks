@@ -1,0 +1,4985 @@
+{
+  "1066racing": {
+    "triedAt": "2027-01-01T23:57:20.007Z",
+    "pages": [
+      "https://1066racing.company.site"
+    ],
+    "found": [
+      {
+        "surface": "turf",
+        "indoor": false,
+        "words": "Summer: We race outdoors on a huge 40x30m astroturf track on Sunday mornings fortnightly",
+        "page": "https://1066racing.company.site"
+      },
+      {
+        "surface": "carpet",
+        "words": "30x18m max) EOS carpet tracks",
+        "page": "https://1066racing.company.site"
+      },
+      {
+        "surface": "turf",
+        "words": "LARGE Astroturf track)",
+        "page": "https://1066racing.company.site"
+      }
+    ]
+  },
+  "1066rc": {
+    "triedAt": "2027-01-01T23:51:03.007Z",
+    "pages": [
+      "http://www.rcraceway.com"
+    ],
+    "found": []
+  },
+  "1upracing": {
+    "triedAt": "2027-01-01T23:57:20.036Z",
+    "pages": [
+      "https://1upracing.com/",
+      "https://1upracing.com/blogs/2025-1up-cup-series/current-entry-list"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "scales": [
+          "1/8"
+        ],
+        "words": "past “The Dirt” 1/8 Track",
+        "page": "https://1upracing.com/"
+      }
+    ]
+  },
+  "28sra": {
+    "triedAt": "2027-01-01T23:51:03.008Z",
+    "pages": [
+      "http://www.28sra.com",
+      "http://www.28sra.com/pages/track-locator",
+      "http://www.28sra.com/pages/new-track-submission"
+    ],
+    "found": []
+  },
+  "400rcraceway": {
+    "triedAt": "2027-01-01T23:57:20.037Z",
+    "pages": [
+      "http://400rcraceway.ca"
+    ],
+    "found": [
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "indoor": true,
+        "scales": [
+          "1/10"
+        ],
+        "words": "Ontario's Exclusive 1/10 Scale Indoor Offroad Dirt Track",
+        "page": "http://400rcraceway.ca"
+      },
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "indoor": false,
+        "scales": [
+          "1/8",
+          "1/10"
+        ],
+        "words": "1/10-1/8 Outdoor Offroad Dirt Track",
+        "page": "http://400rcraceway.ca"
+      },
+      {
+        "surface": "dirt",
+        "indoor": false,
+        "scales": [
+          "1/8"
+        ],
+        "words": "Steeler Park is a 230-by-140-foot outdoor clay track built for 1/8-scale RC racing",
+        "page": "http://400rcraceway.ca"
+      },
+      {
+        "surface": "dirt",
+        "indoor": true,
+        "words": "This 50 by 100-foot heated clay track is one of the premier indoor tracks in Ontario",
+        "page": "http://400rcraceway.ca"
+      }
+    ]
+  },
+  "412rccomplex": {
+    "triedAt": "2027-01-01T23:51:03.009Z",
+    "pages": [
+      "http://www.412rccomplex.com"
+    ],
+    "found": []
+  },
+  "417raceplace": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:03.009Z",
+    "problem": "robots.txt of 417raceplace.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND 417raceplace.com (https://417raceplace.com/robots.txt)"
+  },
+  "46rc": {
+    "triedAt": "2027-01-01T23:51:03.010Z",
+    "pages": [
+      "https://46rc.net",
+      "https://46rc.net/2026/01/20/2025-rhythm-raceway-new-years-bash/",
+      "https://46rc.net/streaming-and-media/"
+    ],
+    "found": []
+  },
+  "5280raceway": {
+    "triedAt": "2027-01-01T23:51:03.433Z",
+    "pages": [
+      "http://www.5280raceway.com/",
+      "http://www.5280raceway.com/about/",
+      "http://www.5280raceway.com/key/"
+    ],
+    "found": []
+  },
+  "702rconroadclub": {
+    "triedAt": "2027-01-01T23:51:04.803Z",
+    "pages": [
+      "http://www.702rconroadclub.com"
+    ],
+    "found": []
+  },
+  "997rcraceway": {
+    "triedAt": "2027-01-01T23:57:20.037Z",
+    "pages": [
+      "https://997rcraceway.com",
+      "https://997rcraceway.com/pages/track-hours",
+      "https://997rcraceway.com/pages/racing"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "Oval Carpet Racing",
+        "page": "https://997rcraceway.com"
+      },
+      {
+        "racing": "offroad",
+        "surface": "carpet",
+        "indoor": true,
+        "words": "We currently have an indoor carpet off road track",
+        "page": "https://997rcraceway.com"
+      },
+      {
+        "racing": "onroad",
+        "surface": "carpet",
+        "indoor": true,
+        "words": "an indoor carpet on road track",
+        "page": "https://997rcraceway.com"
+      }
+    ]
+  },
+  "997rcracewayonroad": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:11.001Z",
+    "problem": "robots.txt of www.997rcraceway.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.997rcraceway.com (http://www.997rcraceway.com/robots.txt)"
+  },
+  "abcrc": {
+    "triedAt": "2027-01-01T23:51:06.931Z",
+    "pages": [
+      "http://www.asianbuggychamps.com"
+    ],
+    "found": []
+  },
+  "acshobbies": {
+    "triedAt": "2027-01-01T23:57:20.038Z",
+    "pages": [
+      "http://www.acshobbies.com",
+      "http://www.acshobbies.com/pages/tracks",
+      "http://www.acshobbies.com/pages/about-us"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "words": "The \"Rink\" is a carpet banked track located at ACS Hobbies",
+        "page": "http://www.acshobbies.com/pages/tracks"
+      },
+      {
+        "racing": "offroad",
+        "surface": "carpet",
+        "words": "be customized from a banked oval track into a carpet off-road race track",
+        "page": "http://www.acshobbies.com/pages/tracks"
+      },
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "be customized from a banked oval track into a carpet off-road race track",
+        "page": "http://www.acshobbies.com/pages/tracks"
+      }
+    ]
+  },
+  "actmcrc": {
+    "triedAt": "2027-01-01T23:57:20.039Z",
+    "pages": [
+      "https://www.actmcrc.org.au/",
+      "https://www.actmcrc.org.au/page/indoor-information",
+      "https://www.actmcrc.org.au/classes"
+    ],
+    "found": [
+      {
+        "surface": "asphalt",
+        "words": "our asphalt track located off Kett St in Kambah",
+        "page": "https://www.actmcrc.org.au/"
+      },
+      {
+        "surface": "carpet",
+        "words": "This is the only traction compound that we will be using on the carpet as mixing compound on a carpet track is not ideal",
+        "page": "https://www.actmcrc.org.au/page/indoor-information"
+      },
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "our indoor carpet track",
+        "page": "https://www.actmcrc.org.au/classes"
+      },
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "scales": [
+          "1/12"
+        ],
+        "words": "We race regularly race 1/12 13.5 LMP cars at our indoor carpet track",
+        "page": "https://www.actmcrc.org.au/classes"
+      }
+    ]
+  },
+  "adoberc": {
+    "triedAt": "2027-01-01T23:57:20.039Z",
+    "pages": [
+      "https://www.adoberc.com",
+      "https://www.adoberc.com/about/",
+      "https://www.adoberc.com/off-road/",
+      "https://www.adoberc.com/dirt-oval/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Dirt Oval",
+        "page": "https://www.adoberc.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "scales": [
+          "1/10"
+        ],
+        "words": "1/10 Dirt Oval racing",
+        "page": "https://www.adoberc.com/about/"
+      },
+      {
+        "surface": "dirt",
+        "words": "Motorsports: High-intensity dirt-track racing at Adobe Mountain Speedway",
+        "page": "https://www.adoberc.com/about/"
+      }
+    ]
+  },
+  "adocarc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:09.121Z",
+    "problem": "robots.txt of www.adocarc.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.adocarc.com (http://www.adocarc.com/robots.txt)"
+  },
+  "adrenalinercracing": {
+    "triedAt": "2027-01-01T23:57:20.040Z",
+    "pages": [
+      "http://www.adrenalinercracing.com",
+      "http://www.adrenalinercracing.com/pages/facilities",
+      "https://www.adrenalinercracing.com/pages/rc-surface",
+      "http://www.adrenalinercracing.com/pages/contact",
+      "http://www.adrenalinercracing.com/pages/about-adrenaline"
+    ],
+    "found": [
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "words": "Indoor + Outdoor Off-Road Dirt Tracks",
+        "page": "http://www.adrenalinercracing.com"
+      }
+    ]
+  },
+  "ajusco": {
+    "triedAt": "2027-01-01T23:51:11.107Z",
+    "pages": [
+      "http://www.hobbyshop.mx"
+    ],
+    "found": []
+  },
+  "allstarspeedway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:12.168Z",
+    "problem": "www.allstarspeedwayhobbyshop.yolasite.com refused with HTTP 403 for http://www.allstarspeedwayhobbyshop.yolasite.com/"
+  },
+  "amainsdrc": {
+    "triedAt": "2027-01-01T23:57:23.001Z",
+    "pages": [
+      "https://www.amaintracks.com/",
+      "https://www.amaintracks.com/facilities/",
+      "https://www.amaintracks.com/silver-dollar-rc-raceway/"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "indoor": false,
+        "words": "Silver Dollar R/C Raceway Outdoor Dirt Track",
+        "page": "https://www.amaintracks.com/silver-dollar-rc-raceway/"
+      },
+      {
+        "surface": "carpet",
+        "words": "the large carpet track will have an abundance of traction",
+        "page": "https://www.amaintracks.com/silver-dollar-rc-raceway/"
+      }
+    ]
+  },
+  "amarilloracewaypark": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:12.879Z",
+    "problem": "robots.txt of www.amaracewaypark.com could not be read, so nothing more is asked: The operation was aborted due to timeout (http://www.amaracewaypark.com/robots.txt)"
+  },
+  "apex28raceway": {
+    "triedAt": "2027-01-01T23:51:13.592Z",
+    "pages": [
+      "http://www.apex28raceway.com"
+    ],
+    "found": []
+  },
+  "apexraceway": {
+    "triedAt": "2027-01-01T23:51:15.274Z",
+    "pages": [
+      "http://www.apexraceway.com"
+    ],
+    "found": []
+  },
+  "apexraceway2": {
+    "triedAt": "2027-01-01T23:51:21.922Z",
+    "pages": [
+      "http://www.apexraceway.com"
+    ],
+    "found": []
+  },
+  "arcorraceway": {
+    "triedAt": "2027-01-01T23:51:16.098Z",
+    "pages": [
+      "http://www.arcorraceway.org"
+    ],
+    "found": []
+  },
+  "arcr": {
+    "triedAt": "2027-01-01T23:57:24.425Z",
+    "pages": [
+      "http://arcr.org.au",
+      "http://arcr.org.au/TheTrack"
+    ],
+    "found": [
+      {
+        "surface": "turf",
+        "indoor": false,
+        "words": "We have race meets fortnightly on an Outdoor Astro turf track at Mitchell Park",
+        "page": "http://arcr.org.au"
+      },
+      {
+        "surface": "turf",
+        "words": "We're currently racing on an Astro track surface in the North East corner of Mitchell Park",
+        "page": "http://arcr.org.au/TheTrack"
+      }
+    ]
+  },
+  "arearc": {
+    "triedAt": "2027-01-01T23:51:17.569Z",
+    "pages": [
+      "http://www.msmvlog.com",
+      "http://www.msmvlog.com/pages/mini-z-starter-wizard"
+    ],
+    "found": []
+  },
+  "aspenpark": {
+    "triedAt": "2027-01-01T23:51:17.580Z",
+    "pages": [
+      "https://www.aspenparkrc.com"
+    ],
+    "found": []
+  },
+  "atmorerc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:19.040Z",
+    "problem": "atmorerc.com refused with HTTP 403 for https://atmorerc.com/"
+  },
+  "attitudercraceway": {
+    "triedAt": "2027-01-01T23:51:19.310Z",
+    "pages": [
+      "http://www.attitudercraceway.com"
+    ],
+    "found": []
+  },
+  "auburnrc": {
+    "triedAt": "2027-01-01T23:57:24.505Z",
+    "pages": [
+      "http://www.auburnrc.com",
+      "http://www.auburnrc.com/oval-info",
+      "http://www.auburnrc.com/offroad-info-1"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "indoor": false,
+        "words": "largest outdoor dirt oval RC tracks on the West Coast",
+        "page": "http://www.auburnrc.com"
+      },
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "scales": [
+          "1/10"
+        ],
+        "words": "the one of the only public 1/10 Dirt Offroad Tracks in Northern California",
+        "page": "http://www.auburnrc.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Dirt Oval Info",
+        "page": "http://www.auburnrc.com/oval-info"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "scales": [
+          "1/10"
+        ],
+        "words": "1/10 Dirt Oval Track",
+        "page": "http://www.auburnrc.com/oval-info"
+      }
+    ]
+  },
+  "auburnrcoffroad": {
+    "triedAt": "2027-01-01T23:57:35.709Z",
+    "pages": [
+      "http://www.auburnrc.com",
+      "http://www.auburnrc.com/oval-info",
+      "http://www.auburnrc.com/offroad-info-1"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "indoor": false,
+        "words": "largest outdoor dirt oval RC tracks on the West Coast",
+        "page": "http://www.auburnrc.com"
+      },
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "scales": [
+          "1/10"
+        ],
+        "words": "the one of the only public 1/10 Dirt Offroad Tracks in Northern California",
+        "page": "http://www.auburnrc.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Dirt Oval Info",
+        "page": "http://www.auburnrc.com/oval-info"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "scales": [
+          "1/10"
+        ],
+        "words": "1/10 Dirt Oval Track",
+        "page": "http://www.auburnrc.com/oval-info"
+      }
+    ]
+  },
+  "aucklandindoor": {
+    "triedAt": "2027-01-01T23:51:21.979Z",
+    "pages": [
+      "http://www.airccc.co.nz",
+      "http://airccc.co.nz/?page_id=14",
+      "http://www.airccc.co.nz/?page_id=14"
+    ],
+    "found": []
+  },
+  "awhobby": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:23.831Z",
+    "problem": "robots.txt of www.awhobby.com could not be read, so nothing more is asked: www.awhobby.com refused with HTTP 403 for http://www.awhobby.com/robots.txt"
+  },
+  "badfasthobbies": {
+    "triedAt": "2027-01-01T23:57:24.659Z",
+    "pages": [
+      "https://BadFastHobbies.com",
+      "https://www.badfasthobbies.com/outdoor-track.htm",
+      "https://www.badfasthobbies.com/about-us.htm"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "INDOOR CARPET TRACK",
+        "page": "https://BadFastHobbies.com"
+      }
+    ]
+  },
+  "bayrc": {
+    "triedAt": "2027-01-01T23:51:24.310Z",
+    "pages": [
+      "http://www.bayrc.com.au"
+    ],
+    "found": []
+  },
+  "bbhobbiesky": {
+    "triedAt": "2027-01-01T23:51:24.411Z",
+    "pages": [
+      "http://www.b-bhobbies.com"
+    ],
+    "found": []
+  },
+  "bbmodsraceway": {
+    "triedAt": "2027-01-01T23:57:25.632Z",
+    "pages": [
+      "http://bbmods.net",
+      "https://bbmods.net/wp/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "May 16-17 – The 2025 JConcepts Dirt Oval Nationals",
+        "page": "http://bbmods.net"
+      }
+    ]
+  },
+  "beachlineraceway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:25.788Z",
+    "problem": "robots.txt of beachlineraceway.com could not be read, so nothing more is asked: fetch failed: Hostname/IP does not match certificate's altnames: Host: beachlineraceway.com. is not in the cert's altnam"
+  },
+  "beachminiz": {
+    "triedAt": "2027-01-01T23:57:28.674Z",
+    "pages": [
+      "http://www.beachrc.com",
+      "https://beachrc.com/surface-radios/",
+      "https://beachrc.com/surface-receivers/",
+      "https://beachrc.com/track-accessories/",
+      "https://beachrc.com/oval-hq/",
+      "https://beachrc.com/dirt-late-model/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "your RC dirt oval car",
+        "page": "https://beachrc.com/oval-hq/"
+      }
+    ]
+  },
+  "begorcraceway": {
+    "triedAt": "2027-01-01T23:51:27.488Z",
+    "pages": [
+      "https://www.begoraceway.ca/",
+      "https://www.begoraceway.ca/article/fermeture-de-la-piste-de-competition-nouveau-layout-en-preparation-pour-la-quebec-classic-2026",
+      "https://www.begoraceway.ca/article/grande-reouverture-ce-vendredi-piste-off-road-et-nouvelle-piste-basher"
+    ],
+    "found": []
+  },
+  "bellevillerc": {
+    "triedAt": "2027-01-01T23:51:27.520Z",
+    "pages": [
+      "https://www.bellevillerc.com"
+    ],
+    "found": []
+  },
+  "blackhorsercraceway": {
+    "triedAt": "2027-01-01T23:57:28.999Z",
+    "pages": [
+      "http://www.BigSkyRCM.org",
+      "https://bigskyrcm.org/about-us",
+      "https://bigskyrcm.org/about-us/"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "we now have a RC dirt car racing track",
+        "page": "https://bigskyrcm.org/about-us"
+      }
+    ]
+  },
+  "blhobbiesraceway": {
+    "triedAt": "2027-01-01T23:51:29.673Z",
+    "pages": [
+      "http://www.blhobbies.com"
+    ],
+    "found": []
+  },
+  "bombracingclub": {
+    "triedAt": "2027-01-01T23:57:29.624Z",
+    "pages": [
+      "https://bombracingshop.co.uk/",
+      "https://bombracingshop.co.uk/pages/about-us"
+    ],
+    "found": [
+      {
+        "surface": "foam",
+        "words": "Nick on a full-size RCP track",
+        "page": "https://bombracingshop.co.uk/pages/about-us"
+      }
+    ]
+  },
+  "borderbowlraceway": {
+    "triedAt": "2027-01-01T23:51:31.349Z",
+    "pages": [
+      "https://borderperformance.com/"
+    ],
+    "found": []
+  },
+  "borrccc": {
+    "triedAt": "2027-01-01T23:51:33.382Z",
+    "pages": [
+      "http://bendigorccarclub.com",
+      "https://bendigorccarclub.com/public/pages/track-layouts",
+      "https://bendigorccarclub.com/public/pages/2026-rcra-ep-on-road-superstock-vic-titles"
+    ],
+    "found": []
+  },
+  "brca8rx": {
+    "triedAt": "2027-01-01T23:57:30.759Z",
+    "pages": [
+      "https://www.brca.org/racer-hub/sections/8rx",
+      "https://www.brca.org/racer-hub/sections/12th-oval",
+      "https://www.brca.org/racer-hub/sections/12th-oval/f2-stockcars",
+      "https://www.brca.org/racer-hub/sections/10th-off-road",
+      "https://www.brca.org/racer-hub/sections/10th-off-road-trucks",
+      "https://www.brca.org/8th-rally-cross-home/brca-1-8th-off-road-2027-national-season-dates"
+    ],
+    "found": [
+      {
+        "surface": "turf",
+        "words": "Surfaces can include Astroturf",
+        "page": "https://www.brca.org/racer-hub/sections/8rx"
+      },
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "indoor": true,
+        "words": "We race indoors on a carpet track oval in shape",
+        "page": "https://www.brca.org/racer-hub/sections/12th-oval"
+      }
+    ]
+  },
+  "brccc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:33.506Z",
+    "problem": "robots.txt of wynnumrc.org.au could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND wynnumrc.org.au (http://wynnumrc.org.au/robots.txt)"
+  },
+  "brcccvic": {
+    "triedAt": "2027-01-01T23:51:33.630Z",
+    "pages": [
+      "http://www.brccc.org",
+      "https://brccc.org/about-the-club/",
+      "https://brccc.org/about-the-club/committee-information/"
+    ],
+    "found": []
+  },
+  "bricklanespeedway": {
+    "triedAt": "2027-01-01T23:51:34.184Z",
+    "pages": [
+      "http://www.bricklanespeedway.com"
+    ],
+    "found": []
+  },
+  "brooklynhobbiesminiz": {
+    "triedAt": "2027-01-01T23:51:39.082Z",
+    "pages": [
+      "http://www.brooklynhobbies.com",
+      "https://www.brooklynhobbies.com/1-28-glr-nexx-pin-mini-z",
+      "https://www.brooklynhobbies.com/mini-z-rtr",
+      "https://www.brooklynhobbies.com/about-us"
+    ],
+    "found": []
+  },
+  "bullringhighbankrcraceway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:40.303Z",
+    "problem": "robots.txt of bullringrcraceway could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND bullringrcraceway (http://bullringrcraceway/robots.txt)"
+  },
+  "bwsraceway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:40.459Z",
+    "problem": "robots.txt of www.brightwrightstuff.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.brightwrightstuff.com (http://www.brightwrightstuff.com/robots.txt)"
+  },
+  "cairnsrc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:40.521Z",
+    "problem": "robots.txt of www.cairnsrc.com could not be read, so nothing more is asked: fetch failed: read ETIMEDOUT (http://www.cairnsrc.com/robots.txt)"
+  },
+  "calraceway": {
+    "triedAt": "2027-01-01T23:51:40.853Z",
+    "pages": [
+      "http://www.calraceway.com"
+    ],
+    "found": []
+  },
+  "camrc": {
+    "triedAt": "2027-01-01T23:51:41.181Z",
+    "pages": [
+      "https://camrctrack.com/"
+    ],
+    "found": []
+  },
+  "canberraoffroad": {
+    "triedAt": "2027-01-01T23:57:31.218Z",
+    "pages": [
+      "http://www.cormcc.org",
+      "https://www.cormcc.org/about"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "The racing track at CORMCC is a clay base track",
+        "page": "https://www.cormcc.org/about"
+      }
+    ]
+  },
+  "canterburyradiocontrolcarclub": {
+    "triedAt": "2027-01-01T23:51:41.833Z",
+    "pages": [
+      "https://crccc.co.nz/",
+      "https://crccc.co.nz/1-8-scale-onroad-rc-racing-4wd-ic/"
+    ],
+    "found": []
+  },
+  "capitalcityraceway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:42.263Z",
+    "problem": "robots.txt of www.facebook.com does not allow https://www.facebook.com/groups/CapitalCityRaceyway/"
+  },
+  "capitalmodelracers": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:42.661Z",
+    "problem": "robots.txt of www.nzrca.co.nz does not allow https://www.nzrca.co.nz/clubs/cmr"
+  },
+  "carcarcalgary": {
+    "triedAt": "2027-01-01T23:57:32.566Z",
+    "pages": [
+      "https://www.carcarcalgary.ca/",
+      "https://www.carcarcalgary.ca/classes-track-info/",
+      "https://www.carcarcalgary.ca/about-us/"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "on a special indoor carpet track",
+        "page": "https://www.carcarcalgary.ca/about-us/"
+      }
+    ]
+  },
+  "cargit": {
+    "triedAt": "2027-01-01T23:51:44.257Z",
+    "pages": [
+      "http://www.cargit.com"
+    ],
+    "found": []
+  },
+  "castlehillrc": {
+    "triedAt": "2027-01-01T23:57:33.192Z",
+    "pages": [
+      "https://www.castlehillrc.com.au/"
+    ],
+    "found": [
+      {
+        "surface": "concrete",
+        "words": "The facility boasts a 700 square metre track featuring a Boral Coat painted concrete surface for enhanced traction",
+        "page": "https://www.castlehillrc.com.au/"
+      }
+    ]
+  },
+  "cganderacers": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:45.729Z",
+    "problem": "robots.txt of www.tsrcar.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.tsrcar.com (http://www.tsrcar.com/robots.txt)"
+  },
+  "challengerc": {
+    "triedAt": "2027-01-01T23:51:45.764Z",
+    "pages": [
+      "http://ChallengeRC.com",
+      "https://challengerc.com/about/"
+    ],
+    "found": []
+  },
+  "chargersrc": {
+    "triedAt": "2027-01-01T23:57:36.352Z",
+    "pages": [
+      "https://www.chargersrc.net/",
+      "https://www.chargersrc.net/about",
+      "https://www.chargersrc.net/dirtracing",
+      "https://www.chargersrc.net/copy-of-about"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "scales": [
+          "1/10"
+        ],
+        "words": "We also have a second dirt track within the same facility that will be used solely for 1/10th scale vintage racing",
+        "page": "https://www.chargersrc.net/about"
+      },
+      {
+        "surface": "dirt",
+        "words": "DIRT TRACK LEAD",
+        "page": "https://www.chargersrc.net/about"
+      }
+    ]
+  },
+  "chieflandraceway": {
+    "triedAt": "2027-01-01T23:57:36.612Z",
+    "pages": [
+      "http://chieflandrcraceway.com/",
+      "https://chieflandrcraceway.com/tracks"
+    ],
+    "found": [
+      {
+        "surface": "concrete",
+        "indoor": false,
+        "words": "Our first track is the outdoor concrete track",
+        "page": "https://chieflandrcraceway.com/tracks"
+      },
+      {
+        "surface": "concrete",
+        "words": "The high banked concrete track",
+        "page": "https://chieflandrcraceway.com/tracks"
+      }
+    ]
+  },
+  "circcc": {
+    "triedAt": "2027-01-01T23:51:47.482Z",
+    "pages": [
+      "https://www.circcc.co.nz/",
+      "https://www.circcc.co.nz/about/"
+    ],
+    "found": []
+  },
+  "clanfieldcrrc": {
+    "triedAt": "2027-01-01T23:51:48.931Z",
+    "pages": [
+      "https://www.clanfieldcrcc.com/",
+      "https://www.clanfieldcrcc.com/about"
+    ],
+    "found": []
+  },
+  "clermontrc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:49.430Z",
+    "problem": "robots.txt of www.clermontrc.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.clermontrc.com (http://www.clermontrc.com/robots.txt)"
+  },
+  "coastal1rc": {
+    "triedAt": "2027-01-01T23:57:37.570Z",
+    "pages": [
+      "http://www.coastalrcspeedway.com",
+      "http://www.coastalrcspeedway.com/about-tcg",
+      "http://www.coastalrcspeedway.com/about-us"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "There are 2 massive indoor carpet tracks located inside our 19000 sq ft facility",
+        "page": "http://www.coastalrcspeedway.com/about-us"
+      }
+    ]
+  },
+  "coastalrcoffroad": {
+    "triedAt": "2027-01-01T23:57:49.050Z",
+    "pages": [
+      "http://www.coastalrcspeedway.com",
+      "http://www.coastalrcspeedway.com/about-tcg",
+      "http://www.coastalrcspeedway.com/about-us"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "There are 2 massive indoor carpet tracks located inside our 19000 sq ft facility",
+        "page": "http://www.coastalrcspeedway.com/about-us"
+      }
+    ]
+  },
+  "coastalrconroad": {
+    "triedAt": "2027-01-01T23:57:56.038Z",
+    "pages": [
+      "http://www.coastalrcspeedway.com",
+      "http://www.coastalrcspeedway.com/about-tcg",
+      "http://www.coastalrcspeedway.com/about-us"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "There are 2 massive indoor carpet tracks located inside our 19000 sq ft facility",
+        "page": "http://www.coastalrcspeedway.com/about-us"
+      }
+    ]
+  },
+  "cobracardiff": {
+    "triedAt": "2027-01-01T23:57:38.590Z",
+    "pages": [
+      "http://www.cobracardiff.co.uk"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "words": "Race on our 32 × 18m EOS carpet track",
+        "page": "http://www.cobracardiff.co.uk"
+      }
+    ]
+  },
+  "cornerexitmedia": {
+    "triedAt": "2027-01-01T23:51:51.585Z",
+    "pages": [
+      "https://cornerexitmedia.com"
+    ],
+    "found": []
+  },
+  "corr": {
+    "triedAt": "2027-01-01T23:51:51.989Z",
+    "pages": [
+      "https://corraceway.wixsite.com/mysite"
+    ],
+    "found": []
+  },
+  "cosmicraceway": {
+    "triedAt": "2027-01-01T23:57:39.964Z",
+    "pages": [
+      "http://www.friendlyhobbies.com",
+      "http://www.friendlyhobbies.com/pages/rc-track",
+      "http://www.friendlyhobbies.com/pages/about-us",
+      "https://www.friendlyhobbies.com/pages/about-us"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "words": "Carpet Track",
+        "page": "http://www.friendlyhobbies.com"
+      },
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "Race on our smooth indoor carpet track built for speed",
+        "page": "http://www.friendlyhobbies.com"
+      }
+    ]
+  },
+  "counties": {
+    "triedAt": "2027-01-01T23:57:41.387Z",
+    "pages": [
+      "http://www.countiesrc.co.nz",
+      "http://www.countiesrc.co.nz/track-facilities/",
+      "http://www.countiesrc.co.nz/sample-page/",
+      "http://www.countiesrc.co.nz/2027-nzrca-1-10th-offroad-national-championships/",
+      "http://www.countiesrc.co.nz/2022-north-island-1-10th-offroad-champs/"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "a loose dirt surface",
+        "page": "http://www.countiesrc.co.nz/track-facilities/"
+      }
+    ]
+  },
+  "countiesrc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:54.758Z",
+    "problem": "robots.txt of www.rcracing.co.nz could not be read, so nothing more is asked: www.rcracing.co.nz refused with HTTP 403 for http://www.rcracing.co.nz/robots.txt"
+  },
+  "countylineracewayandhobby": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:55.004Z",
+    "problem": "robots.txt of countylineracewayandhobby.com could not be read, so nothing more is asked: fetch failed: connect ECONNREFUSED 127.0.0.1:80 (http://countylineracewayandhobby.com/robots.txt)"
+  },
+  "countylinerc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:55.041Z",
+    "problem": "robots.txt of countylinercraceway could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND countylinercraceway (http://countylinercraceway/robots.txt)"
+  },
+  "coyotehobbiesraceway": {
+    "triedAt": "2027-01-01T23:51:55.155Z",
+    "pages": [
+      "http://www.coyotehobbiesraceway.com"
+    ],
+    "found": []
+  },
+  "crashnbashhobbies": {
+    "triedAt": "2027-01-01T23:57:42.758Z",
+    "pages": [
+      "https://crashnbashhobbies.com/",
+      "https://crashnbashhobbies.com/tools-and-accessories/track-equipment.html",
+      "https://crashnbashhobbies.com/track-side",
+      "https://crashnbashhobbies.com/sales/guest/form",
+      "https://crashnbashhobbies.com/rc-vehicles/on-road-cars.html",
+      "https://crashnbashhobbies.com/j-concepts-0495-j-concepts-0495-p2-tlr-22x-4-body-with-carpet-turf-wing.html"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "words": "the carpet track also includes access",
+        "page": "https://crashnbashhobbies.com/track-side"
+      }
+    ]
+  },
+  "crchobbies": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:56.750Z",
+    "problem": "robots.txt of www.crchobbiesinc.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.crchobbiesinc.com (http://www.crchobbiesinc.com/robots.txt)"
+  },
+  "crcraceway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:51:56.812Z",
+    "problem": "robots.txt of www.facebook.com does not allow http://www.facebook.com/RaceCRC/"
+  },
+  "cruizinrc": {
+    "triedAt": "2027-01-01T23:51:58.213Z",
+    "pages": [
+      "http://www.cruizinrc.com"
+    ],
+    "found": []
+  },
+  "danburyhobbycenter": {
+    "triedAt": "2027-01-01T23:51:59.854Z",
+    "pages": [
+      "https://www.horizonhobby.com/on/demandware.store/Sites-horizon-us-Site/default/Stores-Details?storeID=15583",
+      "https://www.horizonhobby.com/radios/surface/",
+      "https://www.horizonhobby.com/radios/surface/transmitters/",
+      "https://www.horizonhobby.com/radios/surface/receivers/",
+      "https://www.horizonhobby.com/radios/surface/servos/",
+      "https://www.horizonhobby.com/cars-and-trucks/by-type/on-road-vehicles/"
+    ],
+    "found": []
+  },
+  "darkwolf": {
+    "triedAt": "2027-01-01T23:52:01.306Z",
+    "pages": [
+      "https://www.darkwolfsolutions.com"
+    ],
+    "found": []
+  },
+  "darlingtoninrc": {
+    "triedAt": "2027-01-01T23:57:43.066Z",
+    "pages": [
+      "http://www.darlingtoninrcraceway.com",
+      "http://www.darlingtoninrcraceway.com/index.html"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "IN R/C Raceway RC Carpet Oval in Darlington",
+        "page": "http://www.darlingtoninrcraceway.com"
+      }
+    ]
+  },
+  "ddoval": {
+    "triedAt": "2027-01-01T23:52:02.299Z",
+    "pages": [
+      "http://www.dndrcraceway.com"
+    ],
+    "found": []
+  },
+  "deltarc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:03.789Z",
+    "problem": "www.deltarc.com refused with HTTP 403 for http://www.deltarc.com/"
+  },
+  "diamondbackrc": {
+    "triedAt": "2027-01-01T23:52:04.695Z",
+    "pages": [
+      "http://diamondbackrc.com"
+    ],
+    "found": []
+  },
+  "diehardrcracing": {
+    "triedAt": "2027-01-01T23:57:43.191Z",
+    "pages": [
+      "http://www.diehardrc.com",
+      "https://www.diehardrc.com/cars/",
+      "https://www.diehardrc.com/cars",
+      "https://www.diehardrc.com/about_us/"
+    ],
+    "found": [
+      {
+        "surface": "turf",
+        "words": "Astro Turf Track",
+        "page": "http://www.diehardrc.com"
+      },
+      {
+        "surface": "dirt",
+        "words": "Dirt Track",
+        "page": "http://www.diehardrc.com"
+      },
+      {
+        "surface": "carpet",
+        "words": "It is a carpet surface",
+        "page": "https://www.diehardrc.com/cars/"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "We Are Racing Dirt Oval At The Hangar this winter",
+        "page": "https://www.diehardrc.com/cars/"
+      },
+      {
+        "racing": "offroad",
+        "surface": "turf",
+        "words": "Off-Road Turf Track",
+        "page": "https://www.diehardrc.com/cars/"
+      },
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "words": "Off-Road Dirt Track",
+        "page": "https://www.diehardrc.com/cars/"
+      },
+      {
+        "surface": "turf",
+        "scales": [
+          "1/10"
+        ],
+        "words": "We currently have 10 different features at DieHard Family RC Park such as our 1/10th scale turf track",
+        "page": "https://www.diehardrc.com/about_us/"
+      },
+      {
+        "surface": "dirt",
+        "scales": [
+          "1/8",
+          "1/10"
+        ],
+        "words": "our 1/8th + 1/10th scale Dirt track",
+        "page": "https://www.diehardrc.com/about_us/"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "scales": [
+          "1/8",
+          "1/10"
+        ],
+        "words": "Our latest track is our 1/8th +1/10th scale Clay Oval",
+        "page": "https://www.diehardrc.com/about_us/"
+      }
+    ]
+  },
+  "dirtdudesrc": {
+    "triedAt": "2027-01-01T23:57:47.427Z",
+    "pages": [
+      "https://dirtdudesrc.com/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "scales": [
+          "1/10"
+        ],
+        "words": "clay mix 1/10th scale dirt oval built on a working farm in Delmar",
+        "page": "https://dirtdudesrc.com/"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Signage placement at one of the most unique RC facilities on the East Coast — a lit dirt oval on a working farm",
+        "page": "https://dirtdudesrc.com/"
+      }
+    ]
+  },
+  "dirtrunners": {
+    "triedAt": "2027-01-01T23:57:48.368Z",
+    "pages": [
+      "http://www.dirtrunners.com",
+      "https://www.dirtrunners.com/outdoor-racing/outdoor-track-info/",
+      "https://www.dirtrunners.com/indoor-racing/indoor-track-info/",
+      "https://www.dirtrunners.com/about-dr-rc/getting-started/",
+      "https://www.dirtrunners.com/outdoor-racing/outdoor-registration-form/",
+      "https://www.dirtrunners.com/about-dr-rc/"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "OUTDOOR Facilities OUTDOOR Off-Road OUTDOOR Dirt Oval INDOOR Carpet Oval INDOOR Roadcourse Were Open for 2026",
+        "page": "http://www.dirtrunners.com"
+      },
+      {
+        "surface": "carpet",
+        "words": "OUTDOOR Facilities OUTDOOR Off-Road OUTDOOR Dirt Oval INDOOR Carpet Oval INDOOR Roadcourse Were Open for 2026",
+        "page": "http://www.dirtrunners.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Track LayoutOutdoor Dirt Oval",
+        "page": "https://www.dirtrunners.com/outdoor-racing/outdoor-track-info/"
+      },
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "Track LayoutIndoor Carpet Oval",
+        "page": "https://www.dirtrunners.com/indoor-racing/indoor-track-info/"
+      }
+    ]
+  },
+  "disturbingthenor": {
+    "triedAt": "2027-01-01T23:52:07.419Z",
+    "pages": [
+      "https://www.dtnrc.com/",
+      "https://www.dtnrc.com/about"
+    ],
+    "found": []
+  },
+  "dkperformance": {
+    "triedAt": "2027-01-01T23:52:07.671Z",
+    "pages": [
+      "http://hamilton-yamaha.com",
+      "https://www.hamilton-yamaha.com/Dealer-Info/About-Us"
+    ],
+    "found": []
+  },
+  "dnc": {
+    "triedAt": "2027-01-01T23:57:48.939Z",
+    "pages": [
+      "http://www.thedirt.us",
+      "https://thedirt.us/tracks/",
+      "https://thedirt.us/2025/03/dnc-entries-are-open-at-the-track-until-race-day/",
+      "https://thedirt.us/perris/",
+      "https://thedirt.us/author/joey/",
+      "https://thedirt.us/2026/02/new-sponsors-for-the-dnc-oval-challenge/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "scales": [
+          "1/10"
+        ],
+        "words": "1:10 Dirt Oval Track $20 for practice (please use the Venmo",
+        "page": "https://thedirt.us/perris/"
+      }
+    ]
+  },
+  "dollarhobbyz": {
+    "triedAt": "2027-01-01T23:57:49.528Z",
+    "pages": [
+      "http://www.dollarhobbyz.com",
+      "http://www.dollarhobbyz.com/pages/dollar-hobbyz-raceway"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "We have a beautiful indoor carpet track conveniently located in Woodbury",
+        "page": "http://www.dollarhobbyz.com/pages/dollar-hobbyz-raceway"
+      },
+      {
+        "surface": "carpet",
+        "words": "protruding screws that can damage the carpet track surface",
+        "page": "http://www.dollarhobbyz.com/pages/dollar-hobbyz-raceway"
+      }
+    ]
+  },
+  "dorcraceway": {
+    "triedAt": "2027-01-01T23:52:11.665Z",
+    "pages": [
+      "http://crestwoodrc.ca"
+    ],
+    "found": []
+  },
+  "dprcraceway": {
+    "triedAt": "2027-01-01T23:57:50.303Z",
+    "pages": [
+      "http://www.dp-rc.com",
+      "http://www.dp-rc.com/kits/",
+      "https://dp-rc.com/our-race-tracks/",
+      "https://dp-rc.com/about-us/",
+      "http://www.dp-rc.com/ultimate-racing-dirt-off-cleaner/",
+      "https://dp-rc.com/ultimate-racing-dirt-off-cleaner/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "indoor": false,
+        "words": "DPRC Outdoor Dirt Track – Oval",
+        "page": "https://dp-rc.com/our-race-tracks/"
+      },
+      {
+        "surface": "dirt",
+        "indoor": false,
+        "words": "Our outdoor dirt track is home",
+        "page": "https://dp-rc.com/our-race-tracks/"
+      },
+      {
+        "surface": "dirt",
+        "words": "The packed dirt surface provides excellent grip",
+        "page": "https://dp-rc.com/our-race-tracks/"
+      },
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "scales": [
+          "1/10"
+        ],
+        "words": "DPRC Indoor Carpet Track – 1/10 Scale (Winter Only)",
+        "page": "https://dp-rc.com/our-race-tracks/"
+      }
+    ]
+  },
+  "drcr": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:14.957Z",
+    "problem": "robots.txt of www.dixonsrcraceway.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.dixonsrcraceway.com (http://www.dixonsrcraceway.com/robots.txt)"
+  },
+  "drprc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:15.118Z",
+    "problem": "robots.txt of drprc.com could not be read, so nothing more is asked: HTTP 500 for https://drprc.com/robots.txt"
+  },
+  "drracing": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:16.410Z",
+    "problem": "fetch failed: Headers Overflow Error (https://houseofrc.com/places/1359)"
+  },
+  "dtrc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:16.888Z",
+    "problem": "robots.txt of dtrc could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND dtrc (http://dtrc/robots.txt)"
+  },
+  "dudleyhillraceway": {
+    "triedAt": "2027-01-01T23:52:16.907Z",
+    "pages": [
+      "http://www.dudleyhillraceway.com"
+    ],
+    "found": []
+  },
+  "eastantrimbuggyclub": {
+    "triedAt": "2027-01-01T23:52:18.718Z",
+    "pages": [
+      "https://eastantrimbc.co.uk/"
+    ],
+    "found": []
+  },
+  "ebrcraceway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:20.584Z",
+    "problem": "HTTP 404 for https://www.ebrcraceway.com/"
+  },
+  "edmontonrcpark": {
+    "triedAt": "2027-01-01T23:52:20.599Z",
+    "pages": [
+      "http://www.rcbe.ca",
+      "https://www.rcbe.ca/blank-mpvle"
+    ],
+    "found": []
+  },
+  "edsrc": {
+    "triedAt": "2027-01-01T23:57:50.497Z",
+    "pages": [
+      "http://www.edsrc.com"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Dirt Oval",
+        "page": "http://www.edsrc.com"
+      },
+      {
+        "racing": "offroad",
+        "surface": "carpet",
+        "indoor": true,
+        "words": "Indoor Off-Road Carpet Track",
+        "page": "http://www.edsrc.com"
+      }
+    ]
+  },
+  "ellishouse": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:22.389Z",
+    "problem": "robots.txt of ellishouse.info could not be read, so nothing more is asked: fetch failed: Connect Timeout Error (attempted address: ellishouse.info:80, timeout: 10000ms) (http://ellishouse.info/robots."
+  },
+  "emcc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:24.063Z",
+    "problem": "robots.txt of www.emcc.net.au could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.emcc.net.au (http://www.emcc.net.au/robots.txt)"
+  },
+  "enhobbies": {
+    "triedAt": "2027-01-01T23:57:54.557Z",
+    "pages": [
+      "http://enhobbies.com"
+    ],
+    "found": [
+      {
+        "racing": "offroad",
+        "surface": "carpet",
+        "words": "Premier Off-Road + On-Road Carpet Tracks",
+        "page": "http://enhobbies.com"
+      },
+      {
+        "racing": "onroad",
+        "surface": "carpet",
+        "words": "Premier Off-Road + On-Road Carpet Tracks",
+        "page": "http://enhobbies.com"
+      }
+    ]
+  },
+  "enhobbiesoval": {
+    "triedAt": "2027-01-01T23:57:55.984Z",
+    "pages": [
+      "https://enhobbies.com"
+    ],
+    "found": [
+      {
+        "racing": "offroad",
+        "surface": "carpet",
+        "words": "Premier Off-Road + On-Road Carpet Tracks",
+        "page": "https://enhobbies.com"
+      },
+      {
+        "racing": "onroad",
+        "surface": "carpet",
+        "words": "Premier Off-Road + On-Road Carpet Tracks",
+        "page": "https://enhobbies.com"
+      }
+    ]
+  },
+  "ercraceway": {
+    "triedAt": "2027-01-01T23:57:55.860Z",
+    "pages": [
+      "http://www.hobbysc.com"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Erc dirt oval",
+        "page": "http://www.hobbysc.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "1RC Carpet Oval at ERC",
+        "page": "http://www.hobbysc.com"
+      }
+    ]
+  },
+  "erp": {
+    "triedAt": "2027-01-01T23:57:57.259Z",
+    "pages": [
+      "http://www.etheridgeraceparts.com",
+      "http://www.etheridgeraceparts.com/about",
+      "https://www.etheridgeraceparts.com/browse?brand=9648",
+      "https://www.etheridgeraceparts.com/browse?brand=9532"
+    ],
+    "found": []
+  },
+  "etc": {
+    "triedAt": "2027-01-01T23:52:25.151Z",
+    "pages": [
+      "https://www.hobbyetc.com/",
+      "https://www.hobbyetc.com/about-us"
+    ],
+    "found": []
+  },
+  "eteamhobby": {
+    "triedAt": "2027-01-01T23:57:58.720Z",
+    "pages": [
+      "http://www.e-teamhobbyplex.com/",
+      "http://www.e-teamhobbyplex.com/about.html"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "60X40 Indoor CRC Black Carpet Track",
+        "page": "http://www.e-teamhobbyplex.com/"
+      },
+      {
+        "surface": "carpet",
+        "words": "inside carpet track",
+        "page": "http://www.e-teamhobbyplex.com/"
+      }
+    ]
+  },
+  "evesham": {
+    "triedAt": "2027-01-01T23:52:26.368Z",
+    "pages": [
+      "http://www.eveshammicroracers.co.uk"
+    ],
+    "found": []
+  },
+  "excelrc": {
+    "triedAt": "2027-01-01T23:52:26.895Z",
+    "pages": [
+      "https://www.excelrc.com/excel-rc-events/",
+      "https://www.excelrc.com/pages/about-excel-rc-hobbies"
+    ],
+    "found": []
+  },
+  "fastandfuntoyandhobby": {
+    "triedAt": "2027-01-01T23:52:27.623Z",
+    "pages": [
+      "http://fastandfuntoyandhobby.com"
+    ],
+    "found": []
+  },
+  "fastlanehobbies": {
+    "triedAt": "2027-01-01T23:58:01.409Z",
+    "pages": [
+      "http://www.fastlanehobbies.com",
+      "http://www.fastlanehobbies.com/view/?id=154",
+      "http://www.fastlanehobbies.com/view/?id=152",
+      "http://www.fastlanehobbies.com/tracks/carpet/",
+      "http://www.fastlanehobbies.com/tracks/offroad/",
+      "http://www.fastlanehobbies.com/tracks/"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "words": "Jan 31st as we will be using the carpet track room for additional pit space for the Jam",
+        "page": "http://www.fastlanehobbies.com/view/?id=152"
+      }
+    ]
+  },
+  "fenderbenders": {
+    "triedAt": "2027-01-01T23:58:03.001Z",
+    "pages": [
+      "https://rancherovillagercclub.com",
+      "https://rancherovillagercclub.com/club-track-guide/",
+      "https://rancherovillagercclub.com/2026/12/12/concrete-track-silver-12-11-26/",
+      "https://rancherovillagercclub.com/2023/09/03/new-additions-to-concrete-track/",
+      "https://rancherovillagercclub.com/2022/06/29/concrete-track-gets-new-spectator-seating/",
+      "https://rancherovillagercclub.com/2021/08/08/track-featured-in-winter-texan/"
+    ],
+    "found": [
+      {
+        "surface": "concrete",
+        "words": "Featuring the ONLY Concrete Track",
+        "page": "https://rancherovillagercclub.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "one of the best dirt ovals in the valley",
+        "page": "https://rancherovillagercclub.com"
+      },
+      {
+        "surface": "dirt",
+        "words": "DIRT TRACK EVERY TUESDAY MORNING @ 8:30am Oct-May (No racing Jun",
+        "page": "https://rancherovillagercclub.com"
+      }
+    ]
+  },
+  "finishlineraceway": {
+    "triedAt": "2027-01-01T23:58:04.125Z",
+    "pages": [
+      "http://www.finishlineraceway.com",
+      "http://www.finishlineraceway.com/indoor-carpet-offroad-1",
+      "http://www.finishlineraceway.com/dirt-offroad",
+      "http://www.finishlineraceway.com/carpet-oval",
+      "http://www.finishlineraceway.com/dirt-oval-1",
+      "http://www.finishlineraceway.com/mini-z-racing"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "Carpet Oval",
+        "page": "http://www.finishlineraceway.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Dirt Oval",
+        "page": "http://www.finishlineraceway.com"
+      },
+      {
+        "surface": "dirt",
+        "words": "Hobby Store Indoor Carpet Racing Outdoor Dirt Oval + Offroad",
+        "page": "http://www.finishlineraceway.com"
+      }
+    ]
+  },
+  "firststatehobbies": {
+    "triedAt": "2027-01-01T23:52:31.966Z",
+    "pages": [
+      "http://www.firststatehobbies.com"
+    ],
+    "found": []
+  },
+  "fmraceway": {
+    "triedAt": "2027-01-01T23:58:05.292Z",
+    "pages": [
+      "https://frostymodels.com/pages/frosty-models-raceway",
+      "https://frostymodels.com/pages/recommend-carpet-tyres"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "words": "Grey Carpet Track Surface",
+        "page": "https://frostymodels.com/pages/frosty-models-raceway"
+      }
+    ]
+  },
+  "forgassracing": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:34.717Z",
+    "problem": "HTTP 404 for https://forgassracing.godaddysites.com/"
+  },
+  "frcc": {
+    "triedAt": "2027-01-01T23:52:35.098Z",
+    "pages": [
+      "https://elitercp.com/",
+      "https://elitercp.com/2026-jconcepts-florida-carpet-championship-race-report/",
+      "https://elitercp.com/ons/",
+      "https://elitercp.com/ins/"
+    ],
+    "found": []
+  },
+  "ftrcr": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:35.181Z",
+    "problem": "robots.txt of www.facebook.com does not allow https://www.facebook.com/MNRCRacing/"
+  },
+  "fullthrottleorlando": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:35.931Z",
+    "problem": "robots.txt of www.fullthrottleraceway.com could not be read, so nothing more is asked: fetch failed: read ECONNRESET (https://www.fullthrottleraceway.com/robots.txt)"
+  },
+  "fullthrottlercshawano": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:36.134Z",
+    "problem": "robots.txt of www.fullthrottlercshawano.com could not be read, so nothing more is asked: www.fullthrottlercshawano.com refused with HTTP 403 for https://www.fullthrottlercshawano.com/robots.txt"
+  },
+  "fwpg": {
+    "triedAt": "2027-01-01T23:52:36.312Z",
+    "pages": [
+      "http://www.factoryworks.com",
+      "http://www.factoryworks.com/about"
+    ],
+    "found": []
+  },
+  "galaxyrc": {
+    "triedAt": "2027-01-01T23:52:37.344Z",
+    "pages": [
+      "http://www.galaxyrcracers.org"
+    ],
+    "found": []
+  },
+  "gallimods": {
+    "triedAt": "2027-01-01T23:52:38.668Z",
+    "pages": [
+      "https://www.gallimods.com"
+    ],
+    "found": []
+  },
+  "gandsraceway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:39.256Z",
+    "problem": "HTTP 404 for https://www.gandsraceway.com/"
+  },
+  "genesisrcraceway": {
+    "triedAt": "2027-01-01T23:58:06.315Z",
+    "pages": [
+      "http://www.genesisrcraceway.com",
+      "https://www.genesisrcraceway.com/raceway/",
+      "https://www.genesisrcraceway.com/about-us/"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "words": "a 90×40 CRC Black carpet track",
+        "page": "http://www.genesisrcraceway.com"
+      }
+    ]
+  },
+  "getahobby": {
+    "triedAt": "2027-01-01T23:58:06.439Z",
+    "pages": [
+      "https://www.getahobby.net/service/the-raceway/",
+      "https://www.getahobby.net/trains/o-trains/train-track/",
+      "https://www.getahobby.net/trains/n-trains/train-track/",
+      "https://www.getahobby.net/trains/ho-trains/train-track/",
+      "https://www.getahobby.net/service/about/"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "Our indoor carpet track is located at 575 Morgantown Road in Uniontown",
+        "page": "https://www.getahobby.net/service/the-raceway/"
+      }
+    ]
+  },
+  "gofastraceway": {
+    "triedAt": "2027-01-01T23:58:07.271Z",
+    "pages": [
+      "http://www.gofasthobbies.com"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Dirt Oval + Drag Racing RC Cars Works",
+        "page": "http://www.gofasthobbies.com"
+      },
+      {
+        "racing": "drag",
+        "surface": "dirt",
+        "words": "Dirt Oval + Drag Racing RC Cars Works",
+        "page": "http://www.gofasthobbies.com"
+      }
+    ]
+  },
+  "grccc": {
+    "triedAt": "2027-01-01T23:58:08.683Z",
+    "pages": [
+      "http://www.grccc.org.au"
+    ],
+    "found": [
+      {
+        "surface": "asphalt",
+        "indoor": true,
+        "words": "Australia's only indoor asphalt RC track",
+        "page": "http://www.grccc.org.au"
+      }
+    ]
+  },
+  "grcor": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:45.289Z",
+    "problem": "robots.txt of www.grcor.com.au could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.grcor.com.au (http://www.grcor.com.au/robots.txt)"
+  },
+  "grcraceway": {
+    "triedAt": "2027-01-01T23:52:45.450Z",
+    "pages": [
+      "http://www.galenaro.co.kr",
+      "http://www.galenaro.co.kr/kr/facilities",
+      "http://www.galenaro.co.kr/kr/facilities?tab=notice"
+    ],
+    "found": []
+  },
+  "greenevillerc": {
+    "triedAt": "2027-01-01T23:52:47.007Z",
+    "pages": [
+      "http://www.greenevillerc.com/"
+    ],
+    "found": []
+  },
+  "gridzraceway": {
+    "triedAt": "2027-01-01T23:52:47.049Z",
+    "pages": [
+      "http://Gridzraceway.com"
+    ],
+    "found": []
+  },
+  "groundpounders": {
+    "triedAt": "2027-01-01T23:52:47.705Z",
+    "pages": [
+      "http://www.thegroundpounders.com"
+    ],
+    "found": []
+  },
+  "gspeed": {
+    "triedAt": "2027-01-01T23:58:08.777Z",
+    "pages": [
+      "http://www.gshobby.com",
+      "https://gshobby.com/radios-and-accessories/surface-receivers/",
+      "https://gshobby.com/radios-and-accessories/surface-transmitters/",
+      "https://gshobby.com/losi-1-12-imsa-grom-ford-racing-mustang-gt3-awd-electric-rtr-on-road-car-blue-w-2-4ghz-radio-battery-charger-los-2165t3/",
+      "https://gshobby.com/losi-1-12-imsa-grom-chevrolet-corvette-z06-gt3-r-awd-electric-rtr-on-road-car-yellow-w-2-4ghz-radio-battery-charger-los-2165t1/",
+      "https://gshobby.com/team-associated-rc10b84-1-1-10-4wd-off-road-electric-buggy-kit-carpet-version-asc90058/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "-Dirt Oval",
+        "page": "https://gshobby.com/radios-and-accessories/surface-receivers/"
+      }
+    ]
+  },
+  "gsrcraceway": {
+    "triedAt": "2027-01-01T23:52:50.300Z",
+    "pages": [
+      "http://www.gsrc.us"
+    ],
+    "found": []
+  },
+  "gulfcoastraceway": {
+    "triedAt": "2027-01-01T23:52:51.260Z",
+    "pages": [
+      "http://gulfcoast-raceway.com"
+    ],
+    "found": []
+  },
+  "hamiltonrccc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:51.752Z",
+    "problem": "robots.txt of www.hrccc.nz could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.hrccc.nz (http://www.hrccc.nz/robots.txt)"
+  },
+  "hankperryrc": {
+    "triedAt": "2027-01-01T23:52:51.874Z",
+    "pages": [
+      "https://www.rcccs.net/",
+      "https://www.rcccs.net/racing/2017/3/26/track-marshall"
+    ],
+    "found": []
+  },
+  "harewood": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:52.071Z",
+    "problem": "robots.txt of www.harewoodrc.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.harewoodrc.com (http://www.harewoodrc.com/robots.txt)"
+  },
+  "hblss": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:52:52.111Z",
+    "problem": "robots.txt of www.hblss.co.nz could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.hblss.co.nz (http://www.hblss.co.nz/robots.txt)"
+  },
+  "hbrc": {
+    "triedAt": "2027-01-01T23:52:52.269Z",
+    "pages": [
+      "https://hbrcracing.co.nz"
+    ],
+    "found": []
+  },
+  "heroesparadise": {
+    "triedAt": "2027-01-01T23:58:10.150Z",
+    "pages": [
+      "http://www.heroesparadise.com",
+      "http://www.heroesparadise.com/rc",
+      "http://www.heroesparadise.com/about-us"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Clay Tri-Oval",
+        "page": "http://www.heroesparadise.com"
+      }
+    ]
+  },
+  "highbanksrcspeedway": {
+    "triedAt": "2027-01-01T23:58:11.647Z",
+    "pages": [
+      "http://www.highbanksrc.com",
+      "http://www.highbanksrc.com/dirt-oval",
+      "http://www.highbanksrc.com/dirt-oval/schedule",
+      "http://www.highbanksrc.com/dirt-oval/getting-started",
+      "http://www.highbanksrc.com/about"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Dirt Oval",
+        "page": "http://www.highbanksrc.com"
+      },
+      {
+        "surface": "dirt",
+        "words": "Surface is compacted clay",
+        "page": "http://www.highbanksrc.com/dirt-oval"
+      }
+    ]
+  },
+  "highdeserthobbies": {
+    "triedAt": "2027-01-01T23:52:54.162Z",
+    "pages": [
+      "https://highdeserthobbiespalmdale.com/",
+      "https://highdeserthobbiespalmdale.com/activities/on-road-racing/",
+      "https://highdeserthobbiespalmdale.com/info/about-hdh/"
+    ],
+    "found": []
+  },
+  "highvoltagercspeedway": {
+    "triedAt": "2027-01-01T23:58:12.782Z",
+    "pages": [
+      "http://www.highvoltagercspeedway.com",
+      "https://www.highvoltagercspeedway.com/the-tracks",
+      "https://www.highvoltagercspeedway.com/copy-of-track-info"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "We are back \"Racin' On The Rug\" every Monday for Carpet Oval",
+        "page": "http://www.highvoltagercspeedway.com"
+      },
+      {
+        "surface": "carpet",
+        "words": "We host 2 full time Carpet R/C Tracks",
+        "page": "http://www.highvoltagercspeedway.com"
+      }
+    ]
+  },
+  "highvoltagercspeedwaycarpetoffroad": {
+    "triedAt": "2027-01-01T23:58:18.800Z",
+    "pages": [
+      "http://www.highvoltagercspeedway.com",
+      "https://www.highvoltagercspeedway.com/the-tracks",
+      "https://www.highvoltagercspeedway.com/copy-of-track-info"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "We are back \"Racin' On The Rug\" every Monday for Carpet Oval",
+        "page": "http://www.highvoltagercspeedway.com"
+      },
+      {
+        "surface": "carpet",
+        "words": "We host 2 full time Carpet R/C Tracks",
+        "page": "http://www.highvoltagercspeedway.com"
+      }
+    ]
+  },
+  "hillbillyraceway": {
+    "triedAt": "2027-01-01T23:58:13.789Z",
+    "pages": [
+      "http://hillbillyraceway.co"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "an all-clay racing surface",
+        "page": "http://hillbillyraceway.co"
+      }
+    ]
+  },
+  "hillsoffroadrc": {
+    "triedAt": "2027-01-01T23:52:59.481Z",
+    "pages": [
+      "http://www.hillsoffroadrc.com",
+      "https://www.hillsoffroadrc.com/about"
+    ],
+    "found": []
+  },
+  "hittersundergroundraceway": {
+    "triedAt": "2027-01-01T23:53:00.815Z",
+    "pages": [
+      "http://www.huraceway.com",
+      "http://www.huraceway.com/racing/on-road/",
+      "http://www.huraceway.com/racing/off-road/"
+    ],
+    "found": []
+  },
+  "hnmc": {
+    "triedAt": "2027-01-01T23:58:17.726Z",
+    "pages": [
+      "http://www.hnmc.co.uk"
+    ],
+    "found": [
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "scales": [
+          "1/8"
+        ],
+        "words": "These include a large dirt track which is suitable for 1/8th sized off-road nitro",
+        "page": "http://www.hnmc.co.uk"
+      },
+      {
+        "surface": "turf",
+        "words": "We also have an astro track dedicated",
+        "page": "http://www.hnmc.co.uk"
+      }
+    ]
+  },
+  "hobbyactionrcraceway": {
+    "triedAt": "2027-01-01T23:58:18.067Z",
+    "pages": [
+      "http://www.hobbyaction.net",
+      "https://www.hobbyaction.net/toys-games/slot-cars/slot-car-tracks/",
+      "https://www.hobbyaction.net/rc-car/kyosho/mini-z/",
+      "https://www.hobbyaction.net/rc-car/bodies-and-wings/dirt-oval-bodies/",
+      "https://www.hobbyaction.net/rc-car/dirt-oval/",
+      "https://www.hobbyaction.net/rc-car/dirt-oval/custom-works/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Dirt Oval",
+        "page": "http://www.hobbyaction.net"
+      }
+    ]
+  },
+  "hobbyfactoryfinland": {
+    "triedAt": "2027-01-01T23:53:04.153Z",
+    "pages": [
+      "https://hobbyfactory.fi/en/"
+    ],
+    "found": []
+  },
+  "hobbyhideaway": {
+    "triedAt": "2027-01-01T23:53:04.375Z",
+    "pages": [
+      "http://www.hobbyhideaway.ca",
+      "http://www.hobbyhideaway.ca/miniz"
+    ],
+    "found": []
+  },
+  "hobbyprocenter": {
+    "triedAt": "2027-01-01T23:53:04.693Z",
+    "pages": [
+      "http://www.hobbyprocenter.com",
+      "https://www.hobbyprocenter.com/about.htm"
+    ],
+    "found": []
+  },
+  "hobizone": {
+    "triedAt": "2027-01-01T23:53:05.792Z",
+    "pages": [
+      "http://www.hobizone.org"
+    ],
+    "found": []
+  },
+  "hoosieroval": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:06.194Z",
+    "problem": "robots.txt of www.hoosierrchobbyplex.com could not be read, so nothing more is asked: fetch failed: read ECONNRESET (https://www.hoosierrchobbyplex.com/robots.txt)"
+  },
+  "hoosierrc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:07.616Z",
+    "problem": "robots.txt of www.hoosierrchobbyplex.com could not be read, so nothing more is asked: fetch failed: read ECONNRESET (https://www.hoosierrchobbyplex.com/robots.txt)"
+  },
+  "hoosierrchobbyplexcarpet": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:07.616Z",
+    "problem": "robots.txt of www.hoosierrchobbyplex.com could not be read, so nothing more is asked: fetch failed: read ECONNRESET (https://www.hoosierrchobbyplex.com/robots.txt)"
+  },
+  "horizongrandprix": {
+    "triedAt": "2027-01-01T23:53:07.616Z",
+    "pages": [
+      "https://www.h2grandprix.com/",
+      "https://www.h2grandprix.com/blogs/design-and-manufacturing-from-sketch-to-track",
+      "https://www.h2grandprix.com/about-us"
+    ],
+    "found": []
+  },
+  "hostilespeedway": {
+    "triedAt": "2027-01-01T23:53:08.136Z",
+    "pages": [
+      "http://Hostileracing.com",
+      "https://hostileracing.com/elements/pages/about/"
+    ],
+    "found": []
+  },
+  "hotgearsrc": {
+    "triedAt": "2027-01-01T23:53:09.409Z",
+    "pages": [
+      "http://hotgearsrc.com"
+    ],
+    "found": []
+  },
+  "hotlapspeedway": {
+    "triedAt": "2027-01-01T23:53:10.942Z",
+    "pages": [
+      "http://hotlapspeedway.com"
+    ],
+    "found": []
+  },
+  "hotrodhobbies": {
+    "triedAt": "2027-01-01T23:58:18.702Z",
+    "pages": [
+      "http://www.hotrodhobbies.com",
+      "http://www.hotrodhobbies.com/off-road-track.html",
+      "http://www.hotrodhobbies.com/dirt-oval-track.html",
+      "http://www.hotrodhobbies.com/tracks-hot-rod-hobbies.html",
+      "http://www.hotrodhobbies.com/contact.html",
+      "http://www.hotrodhobbies.com/tuesday-off-road-race-series.html"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Dirt Oval Track",
+        "page": "http://www.hotrodhobbies.com"
+      },
+      {
+        "surface": "dirt",
+        "words": "Two Full Size Dirt R/C Tracks",
+        "page": "http://www.hotrodhobbies.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "indoor": false,
+        "words": "Hot Rod Hobbies Outdoor Banked Dirt Oval R/C Track",
+        "page": "http://www.hotrodhobbies.com/dirt-oval-track.html"
+      },
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "words": "Come Rip It Up On Our Real Dirt Off-Road Track",
+        "page": "http://www.hotrodhobbies.com/tracks-hot-rod-hobbies.html"
+      }
+    ]
+  },
+  "houstonrc": {
+    "triedAt": "2027-01-01T23:53:13.077Z",
+    "pages": [
+      "http://www.HoustonRC.net"
+    ],
+    "found": []
+  },
+  "houstonrcminiz": {
+    "triedAt": "2027-01-01T23:53:18.808Z",
+    "pages": [
+      "http://www.HoustonRC.net"
+    ],
+    "found": []
+  },
+  "hvrc": {
+    "triedAt": "2027-01-01T23:58:20.887Z",
+    "pages": [
+      "https://www.racehvrc.com"
+    ],
+    "found": [
+      {
+        "racing": "offroad",
+        "surface": "turf",
+        "words": "all-electric off-road turf track in Ripon",
+        "page": "https://www.racehvrc.com"
+      }
+    ]
+  },
+  "i70rcraceway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:14.907Z",
+    "problem": "robots.txt of i70qma.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND i70qma.com (http://i70qma.com/robots.txt)"
+  },
+  "i80remotecontrol": {
+    "triedAt": "2027-01-01T23:53:14.974Z",
+    "pages": [
+      "http://i-80remotecontrol.com"
+    ],
+    "found": []
+  },
+  "iamrchobbyshop": {
+    "triedAt": "2027-01-01T23:58:20.986Z",
+    "pages": [
+      "http://iamrchobbyshop.com",
+      "http://iamrchobbyshop.com/pages/imrc-raceway",
+      "https://iamrchobbyshop.com/pages/imrc-raceway",
+      "http://iamrchobbyshop.com/pages/about-us"
+    ],
+    "found": [
+      {
+        "racing": "miniz",
+        "surface": "foam",
+        "words": "a dedicated MINI-Z RCP track",
+        "page": "http://iamrchobbyshop.com/pages/imrc-raceway"
+      },
+      {
+        "surface": "carpet",
+        "words": "Carpet Track",
+        "page": "http://iamrchobbyshop.com/pages/imrc-raceway"
+      },
+      {
+        "surface": "foam",
+        "words": "Our professionally maintained RCP track provides consistent year-round racing",
+        "page": "http://iamrchobbyshop.com/pages/imrc-raceway"
+      }
+    ]
+  },
+  "ifmar": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:16.954Z",
+    "problem": "robots.txt of www.ifmar.org could not be read, so nothing more is asked: fetch failed: Hostname/IP does not match certificate's altnames: Host: www.ifmar.org. is not in the cert's altnames: DNS:ifmar."
+  },
+  "illawarraremotecontroloffroad": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:18.927Z",
+    "problem": "robots.txt of www.ircoffroad.com could not be read, so nothing more is asked: fetch failed: C0D9480A02000000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/o"
+  },
+  "incom": {
+    "triedAt": "2027-01-01T23:53:19.146Z",
+    "pages": [
+      "http://www.incomsports.com"
+    ],
+    "found": []
+  },
+  "indoorraceway": {
+    "triedAt": "2027-01-01T23:53:19.960Z",
+    "pages": [
+      "https://www.indoor-raceway.co.uk/",
+      "https://www.indoor-raceway.co.uk/carpet-legends",
+      "https://www.indoor-raceway.co.uk/on-road"
+    ],
+    "found": []
+  },
+  "indyrc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:20.340Z",
+    "problem": "HTTP 404 for https://www.indyrcraceway.net/classes.html"
+  },
+  "inertiarc": {
+    "triedAt": "2027-01-01T23:53:20.430Z",
+    "pages": [
+      "http://www.inertiarc.com"
+    ],
+    "found": []
+  },
+  "irmcc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:20.435Z",
+    "problem": "robots.txt of irmcc.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND irmcc.com (https://irmcc.com/robots.txt)"
+  },
+  "irocc": {
+    "triedAt": "2027-01-01T23:53:20.473Z",
+    "pages": [
+      "http://www.irocc.ca",
+      "https://www.irocc.ca/index.php?PHPSESSID=77e2ff0c17795a6b2b04e757ebd8414d&board=7.0"
+    ],
+    "found": []
+  },
+  "islandspeedway": {
+    "triedAt": "2027-01-01T23:53:24.099Z",
+    "pages": [
+      "http://www.starcollectibles.com"
+    ],
+    "found": []
+  },
+  "jammersraceway": {
+    "triedAt": "2027-01-01T23:58:22.255Z",
+    "pages": [
+      "http://www.jammersraceway.com"
+    ],
+    "found": [
+      {
+        "racing": "offroad",
+        "surface": "carpet",
+        "words": "000 square foot carpet RC track in Indianapolis boasts dynamic layouts for both on-road + off-road that challenge every driver",
+        "page": "http://www.jammersraceway.com"
+      },
+      {
+        "racing": "onroad",
+        "surface": "carpet",
+        "words": "000 square foot carpet RC track in Indianapolis boasts dynamic layouts for both on-road + off-road that challenge every driver",
+        "page": "http://www.jammersraceway.com"
+      }
+    ]
+  },
+  "jaxgominizsrc": {
+    "triedAt": "2027-01-01T23:58:23.535Z",
+    "pages": [
+      "http://www.jaxgominizsrc.com",
+      "http://www.jaxgominizsrc.com/track-location"
+    ],
+    "found": [
+      {
+        "racing": "miniz",
+        "surface": "foam",
+        "indoor": true,
+        "scales": [
+          "1/28"
+        ],
+        "words": "1:28 Scale Indoor Mini-Z's Racing on RCP Track in North East Florida",
+        "page": "http://www.jaxgominizsrc.com"
+      }
+    ]
+  },
+  "jbrchobbies": {
+    "triedAt": "2027-01-01T23:53:24.787Z",
+    "pages": [
+      "http://www.jbrchobbies.com"
+    ],
+    "found": []
+  },
+  "jbrl": {
+    "triedAt": "2027-01-01T23:53:24.872Z",
+    "pages": [
+      "http://www.jimmybabcock.com"
+    ],
+    "found": []
+  },
+  "jingshangchechang": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:25.553Z",
+    "problem": "robots.txt of jingshangcheshang could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND jingshangcheshang (http://jingshangcheshang/robots.txt)"
+  },
+  "jjsraceway": {
+    "triedAt": "2027-01-01T23:53:25.608Z",
+    "pages": [
+      "https://gjriversideraceway.com/"
+    ],
+    "found": []
+  },
+  "jtrcspeedway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:26.134Z",
+    "problem": "HTTP 404 for http://www.jtrchobbies.com/"
+  },
+  "karlskronamrk": {
+    "triedAt": "2027-01-01T23:53:26.561Z",
+    "pages": [
+      "https://kmrk.se"
+    ],
+    "found": []
+  },
+  "kbminiracing": {
+    "triedAt": "2027-01-01T23:53:27.122Z",
+    "pages": [
+      "http://www.kbminiracing.com"
+    ],
+    "found": []
+  },
+  "keiloroffroadcarassociation": {
+    "triedAt": "2027-01-01T23:58:24.149Z",
+    "pages": [
+      "http://www.keilorrc.com.au/",
+      "https://www.keilorrc.com.au/track-side-treats/",
+      "https://www.keilorrc.com.au/keorca-track-rebuild-2019-ready-for-action-soon/",
+      "https://www.keilorrc.com.au/about-us/",
+      "https://www.keilorrc.com.au/race-report-2020-keilor-invitational-brought-to-you-by-campbelltown-hobbies-1-10-ep-off-road/",
+      "https://www.keilorrc.com.au/race-report-australian-nationals-1-10-offroad-sturdy-and-selvaggi-win/"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "indoor": false,
+        "words": "this event is held on an outdoors dirt track in the Australian summer",
+        "page": "https://www.keilorrc.com.au/race-report-2020-keilor-invitational-brought-to-you-by-campbelltown-hobbies-1-10-ep-off-road/"
+      }
+    ]
+  },
+  "kenosharc": {
+    "triedAt": "2027-01-01T23:53:28.713Z",
+    "pages": [
+      "https://www.kenosharc.com"
+    ],
+    "found": []
+  },
+  "kinghobbies": {
+    "triedAt": "2027-01-01T23:53:28.975Z",
+    "pages": [
+      "http://king-hobbies.com",
+      "https://www.king-hobbies.com/outdoor-raceway/",
+      "https://www.king-hobbies.com/indoor-track-schedule/",
+      "https://www.king-hobbies.com/outdoor-track-schedule/",
+      "https://www.king-hobbies.com/indoor-raceway/"
+    ],
+    "found": []
+  },
+  "kingsrc2026": {
+    "triedAt": "2027-01-01T23:53:29.893Z",
+    "pages": [
+      "https://www.kingsrc.org"
+    ],
+    "found": []
+  },
+  "knkhobbies": {
+    "triedAt": "2027-01-01T23:53:30.394Z",
+    "pages": [
+      "http://www.thunderroadhobbies.com",
+      "http://www.thunderroadhobbies.com/offroad-track"
+    ],
+    "found": []
+  },
+  "knox": {
+    "triedAt": "2027-01-01T23:53:30.721Z",
+    "pages": [
+      "http://www.knoxrcclub.com"
+    ],
+    "found": []
+  },
+  "kootenaircracers": {
+    "triedAt": "2027-01-01T23:53:33.193Z",
+    "pages": [
+      "http://www.kootenaircracers.com"
+    ],
+    "found": []
+  },
+  "lakecityflrcovalracers": {
+    "triedAt": "2027-01-01T23:58:25.495Z",
+    "pages": [
+      "https://www.lakecityrcclub.com",
+      "https://www.lakecityrcclub.com/about-us"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "dirt tracks is consistency",
+        "page": "https://www.lakecityrcclub.com/about-us"
+      }
+    ]
+  },
+  "lanesraceway": {
+    "triedAt": "2027-01-01T23:58:25.987Z",
+    "pages": [
+      "https://lanesraceway.com",
+      "https://lanesraceway.com/live-timing/daytona-experience-oval/",
+      "https://lanesraceway.com/live-timing/1rc-dirt-oval/",
+      "https://lanesraceway.com/live-timing/outdoor-rc-track/",
+      "https://lanesraceway.com/tracks/",
+      "https://lanesraceway.com/live-timing/flat-track/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "The 1RC Dirt Oval (wood track)",
+        "page": "https://lanesraceway.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "scales": [
+          "1/18"
+        ],
+        "words": "A dirt oval for 1RC 1/18 scale racing — late models",
+        "page": "https://lanesraceway.com/tracks/"
+      }
+    ]
+  },
+  "lapaddict": {
+    "triedAt": "2027-01-01T23:53:36.551Z",
+    "pages": [
+      "https://rcracecontrol.store/"
+    ],
+    "found": []
+  },
+  "lcrc": {
+    "triedAt": "2027-01-01T23:53:36.716Z",
+    "pages": [
+      "http://www.lcrcraceway.com",
+      "http://www.lcrcraceway.com/pages/facility",
+      "http://www.lcrcraceway.com/pages/about-us",
+      "http://www.lcrcraceway.com/pages/2021-offroad-schedule",
+      "https://lcrcraceway.com/pages/about-us"
+    ],
+    "found": []
+  },
+  "lehircclub": {
+    "triedAt": "2027-01-01T23:53:37.150Z",
+    "pages": [
+      "http://lehirc.club",
+      "https://www.lehirc.club/about"
+    ],
+    "found": []
+  },
+  "leisurehours": {
+    "triedAt": "2027-01-01T23:58:28.400Z",
+    "pages": [
+      "http://lhhrraceway.com"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Radio Controlled Dirt Oval Racing",
+        "page": "http://lhhrraceway.com"
+      }
+    ]
+  },
+  "lowerlevelrc": {
+    "triedAt": "2027-01-01T23:53:39.312Z",
+    "pages": [
+      "http://www.lowerlevelrc.com",
+      "https://lowerlevelrc.com/winter-oval-series/"
+    ],
+    "found": []
+  },
+  "lprcoffroad": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:39.569Z",
+    "problem": "www.lprcs.com refused with HTTP 403 for https://www.lprcs.com/"
+  },
+  "lprconroad": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:40.872Z",
+    "problem": "www.lprcs.com refused with HTTP 403 for https://www.lprcs.com/"
+  },
+  "lprcoval": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:40.872Z",
+    "problem": "www.lprcs.com refused with HTTP 403 for https://www.lprcs.com/"
+  },
+  "lrccc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:40.510Z",
+    "problem": "robots.txt of www.lrccc.ca could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.lrccc.ca (http://www.lrccc.ca/robots.txt)"
+  },
+  "lsrcc": {
+    "triedAt": "2027-01-01T23:58:28.959Z",
+    "pages": [
+      "http://www.lsrcc.com",
+      "http://www.lsrcc.com/tracks/carpet-track",
+      "http://www.lsrcc.com/tracks/dirt-track",
+      "http://www.lsrcc.com/tracks/local-r-c-tracks",
+      "http://www.lsrcc.com/classes/on-road-classes",
+      "http://www.lsrcc.com/classes/off-road-classes"
+    ],
+    "found": [
+      {
+        "racing": "onroad",
+        "surface": "carpet",
+        "words": "On-Road Carpet Track",
+        "page": "http://www.lsrcc.com"
+      },
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "words": "Off-Road Dirt Track",
+        "page": "http://www.lsrcc.com"
+      },
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "scales": [
+          "1/8",
+          "1/10"
+        ],
+        "words": "This off-road dirt track is great for 1/10 + 1/8 scale R/C vehicles",
+        "page": "http://www.lsrcc.com/tracks/dirt-track"
+      },
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "scales": [
+          "1/8"
+        ],
+        "words": "1/8 scale off-road dirt track racing",
+        "page": "http://www.lsrcc.com/tracks/local-r-c-tracks"
+      },
+      {
+        "surface": "dirt",
+        "words": "See the LSRCC Dirt Track Page",
+        "page": "http://www.lsrcc.com/tracks/local-r-c-tracks"
+      },
+      {
+        "surface": "carpet",
+        "words": "See the LSRCC Carpet Track Page",
+        "page": "http://www.lsrcc.com/tracks/local-r-c-tracks"
+      },
+      {
+        "racing": "offroad",
+        "surface": "carpet",
+        "words": "In-door off-road carpet track",
+        "page": "http://www.lsrcc.com/tracks/local-r-c-tracks"
+      }
+    ]
+  },
+  "lynchburgrc": {
+    "triedAt": "2027-01-01T23:53:40.873Z",
+    "pages": [
+      "https://lynchburgrc.com/"
+    ],
+    "found": []
+  },
+  "madisonminirc": {
+    "triedAt": "2027-01-01T23:53:43.236Z",
+    "pages": [
+      "http://www.madisonminirc.com",
+      "http://www.madisonminirc.com/visit"
+    ],
+    "found": []
+  },
+  "mansfieldrc": {
+    "triedAt": "2027-01-01T23:53:43.401Z",
+    "pages": [
+      "http://www.mansfieldrc.com"
+    ],
+    "found": []
+  },
+  "marshallshilltophobbies": {
+    "triedAt": "2027-01-01T23:58:32.211Z",
+    "pages": [
+      "https://www.marshallshilltophobby.com/",
+      "https://www.marshallshilltophobby.com/trackinformation",
+      "https://www.marshallshilltophobby.com/about"
+    ],
+    "found": [
+      {
+        "surface": "asphalt",
+        "words": "paved asphalt surface",
+        "page": "https://www.marshallshilltophobby.com/trackinformation"
+      }
+    ]
+  },
+  "maximusrcraceway": {
+    "triedAt": "2027-01-01T23:53:45.372Z",
+    "pages": [
+      "https://maximusrcraceway.com",
+      "https://maximusrcraceway.com/pages/track-pass-24-7-access",
+      "https://maximusrcraceway.com/pages/new-carpet-info",
+      "https://maximusrcraceway.com/pages/about-rc-racing-f-a-q",
+      "https://maximusrcraceway.com/pages/maximus-2026-roar-carpet-off-road-nationals"
+    ],
+    "found": []
+  },
+  "meyertonrcraceway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:45.519Z",
+    "problem": "robots.txt of meyertonrcraceway.co.za could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND meyertonrcraceway.co.za (http://meyertonrcraceway.co.za/robots.txt)"
+  },
+  "mhorrc": {
+    "triedAt": "2027-01-01T23:58:33.361Z",
+    "pages": [
+      "http://www.mhorrc.com"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "of blue grooved high traction dirt surface",
+        "page": "http://www.mhorrc.com"
+      }
+    ]
+  },
+  "mhorrc1": {
+    "triedAt": "2027-01-01T23:58:36.483Z",
+    "pages": [
+      "http://www.mhorrc.com"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "of blue grooved high traction dirt surface",
+        "page": "http://www.mhorrc.com"
+      }
+    ]
+  },
+  "miltonrcraceway": {
+    "triedAt": "2027-01-01T23:58:33.494Z",
+    "pages": [
+      "https://miltonrcraceway.com/"
+    ],
+    "found": []
+  },
+  "mirageracewaypark": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:48.016Z",
+    "problem": "robots.txt of mirageracewaypark.net could not be read, so nothing more is asked: fetch failed: C0D9480A02000000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openss"
+  },
+  "mmrdirect": {
+    "triedAt": "2027-01-01T23:53:48.109Z",
+    "pages": [
+      "http://molzermoweryracing.com/",
+      "http://molzermoweryracing.com/about.html"
+    ],
+    "found": []
+  },
+  "mobilehobbiesrc13": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:49.538Z",
+    "problem": "HTTP 404 for https://mobile-hobbies.business.site/"
+  },
+  "modelboat": {
+    "triedAt": "2027-01-01T23:53:49.803Z",
+    "pages": [
+      "http://www.modelboat.ee"
+    ],
+    "found": []
+  },
+  "morcc": {
+    "triedAt": "2027-01-01T23:53:50.034Z",
+    "pages": [
+      "https://maitlandoffroadrc.com/"
+    ],
+    "found": []
+  },
+  "morrcc": {
+    "triedAt": "2027-01-01T23:53:50.178Z",
+    "pages": [
+      "https://morrcc.com.au",
+      "https://morrcc.com.au/about"
+    ],
+    "found": []
+  },
+  "mrcr": {
+    "triedAt": "2027-01-01T23:53:51.055Z",
+    "pages": [
+      "http://www.mrcr.ca"
+    ],
+    "found": []
+  },
+  "muncierc": {
+    "triedAt": "2027-01-01T23:53:51.180Z",
+    "pages": [
+      "http://www.muncierc.com",
+      "https://www.muncierc.com/track-info-tips/"
+    ],
+    "found": []
+  },
+  "mytobbies": {
+    "triedAt": "2027-01-01T23:53:51.225Z",
+    "pages": [
+      "http://www.mytobbies.com",
+      "https://www.mytobbies.com/service/track-locator/",
+      "https://www.mytobbies.com/toys/sports-outdoor-play/",
+      "https://www.mytobbies.com/kyo32368em-mini-z-rwd-mr04-porsche-934-rsr-turbo-1.html",
+      "https://www.mytobbies.com/losf1122503-1-12-nascar-rc-racecar-rcr-no-3-gm-goo.html",
+      "https://www.mytobbies.com/service/about/"
+    ],
+    "found": []
+  },
+  "namba19": {
+    "triedAt": "2027-01-01T23:53:52.111Z",
+    "pages": [
+      "http://www.namba19.com/"
+    ],
+    "found": []
+  },
+  "nctracing": {
+    "triedAt": "2027-01-01T23:53:52.270Z",
+    "pages": [
+      "http://www.nctracing.com"
+    ],
+    "found": []
+  },
+  "ndor": {
+    "triedAt": "2027-01-01T23:53:53.099Z",
+    "pages": [
+      "https://www.ndor.org/",
+      "https://www.ndor.org/about-us"
+    ],
+    "found": []
+  },
+  "nemoraceway": {
+    "triedAt": "2027-01-01T23:53:53.808Z",
+    "pages": [
+      "http://www.nemoracing.com",
+      "http://www.nemoracing.com/en-us/pages/nemo-raceway",
+      "http://www.nemoracing.com/en-us"
+    ],
+    "found": []
+  },
+  "neverenoughrc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:53:54.968Z",
+    "problem": "robots.txt of www.neverenoughrc.com could not be read, so nothing more is asked: fetch failed: certificate has expired (https://www.neverenoughrc.com/robots.txt)"
+  },
+  "neverlandhobbiesracingclub": {
+    "triedAt": "2027-01-01T23:53:56.465Z",
+    "pages": [
+      "https://neverlandhobbies.co.nz",
+      "https://neverlandhobbies.co.nz/pages/about-neverland-hobbies-racing-club-nhrc",
+      "https://neverlandhobbies.co.nz/pages/about-us"
+    ],
+    "found": []
+  },
+  "newcastleonroadrc": {
+    "triedAt": "2027-01-01T23:53:56.512Z",
+    "pages": [
+      "https://newcastleonroadrc.com.au",
+      "https://www.newcastleonroadrc.com.au/about-us/"
+    ],
+    "found": []
+  },
+  "newsunracing": {
+    "triedAt": "2027-01-01T23:53:57.112Z",
+    "pages": [
+      "https://newsunracing.com/",
+      "https://newsunracing.com/pages/about-us"
+    ],
+    "found": []
+  },
+  "nextlevelrccars": {
+    "triedAt": "2027-01-01T23:58:34.389Z",
+    "pages": [
+      "https://www.nextlevelrccars.com",
+      "https://nextlevelrccars.com/rc-track-club/",
+      "https://nextlevelrccars.com/drift-on-track-package/",
+      "https://nextlevelrccars.com/about/"
+    ],
+    "found": [
+      {
+        "racing": "miniz",
+        "surface": "foam",
+        "scales": [
+          "1/28"
+        ],
+        "words": "Our 1:28 Mini-Z track runs on World Famous RCP track",
+        "page": "https://nextlevelrccars.com/rc-track-club/"
+      },
+      {
+        "racing": "miniz",
+        "surface": "foam",
+        "words": "Our Kyosho Mini-Z track runs on world famous RCP track",
+        "page": "https://nextlevelrccars.com/about/"
+      }
+    ]
+  },
+  "nightlight": {
+    "triedAt": "2027-01-01T23:54:00.851Z",
+    "pages": [
+      "http://nightlight.tv",
+      "http://nightlight.tv/about"
+    ],
+    "found": []
+  },
+  "nimrc": {
+    "triedAt": "2027-01-01T23:58:35.715Z",
+    "pages": [
+      "https://www.nimrc.club",
+      "https://www.nimrc.club/track",
+      "https://www.nimrc.club/about"
+    ],
+    "found": [
+      {
+        "surface": "foam",
+        "words": "RCP Track",
+        "page": "https://www.nimrc.club/track"
+      }
+    ]
+  },
+  "nitroxcross": {
+    "triedAt": "2027-01-01T23:54:03.882Z",
+    "pages": [
+      "http://www.nitroxcross.co.uk"
+    ],
+    "found": []
+  },
+  "norcalhobbies": {
+    "triedAt": "2027-01-01T23:58:36.008Z",
+    "pages": [
+      "https://www.norcalhobbies.com",
+      "https://norcalhobbies.com/off-road-carpet-track/",
+      "https://norcalhobbies.com/2027-winter-championship-offroad/",
+      "https://norcalhobbies.com/2027-winter-championship-onroad/"
+    ],
+    "found": [
+      {
+        "racing": "offroad",
+        "surface": "carpet",
+        "words": "Off-Road Carpet Track",
+        "page": "https://www.norcalhobbies.com"
+      },
+      {
+        "surface": "carpet",
+        "words": "The track features a high-grade carpet surface that is usually only experienced at national championship level events",
+        "page": "https://norcalhobbies.com/off-road-carpet-track/"
+      }
+    ]
+  },
+  "norcar": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:54:05.584Z",
+    "problem": "robots.txt of facebook.com does not allow http://facebook.com/NORCARraceway/"
+  },
+  "nswrcrcc": {
+    "triedAt": "2027-01-01T23:54:06.056Z",
+    "pages": [
+      "http://nswrcrcc.org.au",
+      "https://www.nswrcrcc.org.au/about/facilities/",
+      "https://www.nswrcrcc.org.au/about/",
+      "https://www.nswrcrcc.org.au/about/what-classes-do-we-race/",
+      "https://www.nswrcrcc.org.au/about/when-do-we-race/",
+      "https://www.nswrcrcc.org.au/about/where-are-we/"
+    ],
+    "found": []
+  },
+  "nwlarc": {
+    "triedAt": "2027-01-01T23:58:36.898Z",
+    "pages": [
+      "http://www.nwlarc.com",
+      "http://www.nwlarc.com/pages/track-info"
+    ],
+    "found": [
+      {
+        "racing": "miniz",
+        "surface": "foam",
+        "scales": [
+          "1/28"
+        ],
+        "words": "an RCP track for 1/28-scale RC cars",
+        "page": "http://www.nwlarc.com"
+      },
+      {
+        "surface": "foam",
+        "words": "RCP Track",
+        "page": "http://www.nwlarc.com"
+      }
+    ]
+  },
+  "nznhrccc": {
+    "triedAt": "2027-01-01T23:54:06.395Z",
+    "pages": [
+      "https://www.nhrccc.org.nz/"
+    ],
+    "found": []
+  },
+  "offthewallsrc": {
+    "triedAt": "2027-01-01T23:54:06.753Z",
+    "pages": [
+      "https://offthewallsrc.com/"
+    ],
+    "found": []
+  },
+  "oldmill": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:54:08.005Z",
+    "problem": "robots.txt of www.oldmillraceway.com could not be read, so nothing more is asked: www.oldmillraceway.com refused with HTTP 403 for https://www.oldmillraceway.com/robots.txt"
+  },
+  "omra": {
+    "triedAt": "2027-01-01T23:54:08.307Z",
+    "pages": [
+      "http://www.omra.co.uk",
+      "http://www.omra.co.uk/about"
+    ],
+    "found": []
+  },
+  "oneeighthracers": {
+    "triedAt": "2027-01-01T23:58:37.499Z",
+    "pages": [
+      "http://www.oneeighthracers.com",
+      "http://www.oneeighthracers.com/indoor",
+      "http://www.oneeighthracers.com/contact-old",
+      "http://www.oneeighthracers.com/about"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "Indoor carpet track",
+        "page": "http://www.oneeighthracers.com"
+      },
+      {
+        "surface": "asphalt",
+        "words": "we lost our legendary asphalt track location in 2021",
+        "page": "http://www.oneeighthracers.com/contact-old"
+      },
+      {
+        "racing": "onroad",
+        "surface": "asphalt",
+        "words": "fastest scale car on road asphalt surfaces in the United States",
+        "page": "http://www.oneeighthracers.com/about"
+      }
+    ]
+  },
+  "ontrackrc": {
+    "triedAt": "2027-01-01T23:54:09.334Z",
+    "pages": [
+      "https://ontrackraceway.com",
+      "https://www.ontrackraceway.com/about-us/"
+    ],
+    "found": []
+  },
+  "outlawrcbc": {
+    "triedAt": "2027-01-01T23:54:12.611Z",
+    "pages": [
+      "http://outlawrc.org/"
+    ],
+    "found": []
+  },
+  "overlookraceway": {
+    "triedAt": "2027-01-01T23:54:12.833Z",
+    "pages": [
+      "http://www.overlookraceway.com"
+    ],
+    "found": []
+  },
+  "p1minirc": {
+    "triedAt": "2027-01-01T23:58:37.634Z",
+    "pages": [
+      "https://www.p1minirc.com",
+      "https://www.p1minirc.com/mini-z-track-layouts/",
+      "https://p1minirc.com/mini-z-track-layouts/",
+      "https://www.p1minirc.com/mini-z-track-layout/5-16-p1-mini-rc-club-race/",
+      "https://www.p1minirc.com/mini-z-track-layout/2-14-p1-mini-rc-club-race/",
+      "https://www.p1minirc.com/about-us/"
+    ],
+    "found": [
+      {
+        "racing": "miniz",
+        "surface": "foam",
+        "scales": [
+          "1/28"
+        ],
+        "words": "We run a 1:28 scale RCP track",
+        "page": "https://www.p1minirc.com/about-us/"
+      },
+      {
+        "racing": "onroad",
+        "surface": "asphalt",
+        "words": "asphalt onroad track in Mesa",
+        "page": "https://www.p1minirc.com/about-us/"
+      }
+    ]
+  },
+  "pdnr": {
+    "triedAt": "2027-01-01T23:54:14.908Z",
+    "pages": [
+      "https://pdnr.org.au",
+      "https://pdnr.org.au/information?about"
+    ],
+    "found": []
+  },
+  "pdrc": {
+    "triedAt": "2027-01-01T23:54:16.735Z",
+    "pages": [
+      "https://www.palmdesertrctrack.com/",
+      "https://www.palmdesertrctrack.com/pages/about-us"
+    ],
+    "found": []
+  },
+  "pdxrcunderground": {
+    "triedAt": "2027-01-01T23:58:38.576Z",
+    "pages": [
+      "http://www.pdxrcunderground.com"
+    ],
+    "found": [
+      {
+        "racing": "offroad",
+        "surface": "carpet",
+        "words": "Carpet off-road track",
+        "page": "http://www.pdxrcunderground.com"
+      }
+    ]
+  },
+  "phdr": {
+    "triedAt": "2027-01-01T23:54:19.383Z",
+    "pages": [
+      "http://www.pinehillsdirtracing.com"
+    ],
+    "found": []
+  },
+  "philhurd": {
+    "triedAt": "2027-01-01T23:58:39.741Z",
+    "pages": [
+      "https://www.philhurdrc.com",
+      "https://www.philhurdrc.com/about",
+      "https://www.philhurdrc.com/about-1"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "The track began small as a dirt oval track using sandy dirt that was there for baseball fields",
+        "page": "https://www.philhurdrc.com/about-1"
+      }
+    ]
+  },
+  "pineywoodsraceway": {
+    "triedAt": "2027-01-01T23:58:40.632Z",
+    "pages": [
+      "http://www.pineywoodsraceway.com",
+      "https://www.pineywoodsraceway.com/2026-track-championship",
+      "https://www.pineywoodsraceway.com/2025track-championship",
+      "https://www.pineywoodsraceway.com/classes",
+      "https://www.pineywoodsraceway.com/about-1"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Dirt Oval",
+        "page": "http://www.pineywoodsraceway.com"
+      },
+      {
+        "surface": "dirt",
+        "words": "operated RC dirt track located in Quitman",
+        "page": "http://www.pineywoodsraceway.com"
+      }
+    ]
+  },
+  "pitstophobbies": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:54:22.248Z",
+    "problem": "robots.txt of www.pitstophobbies.net could not be read, so nothing more is asked: fetch failed: other side closed (http://www.pitstophobbies.net/robots.txt)"
+  },
+  "platinumhobbies": {
+    "triedAt": "2027-01-01T23:54:22.711Z",
+    "pages": [
+      "https://www.platinumhobbies.com"
+    ],
+    "found": []
+  },
+  "pnracing": {
+    "triedAt": "2027-01-01T23:54:23.434Z",
+    "pages": [
+      "http://pnracing.com",
+      "https://www.pnracing.com/about/"
+    ],
+    "found": []
+  },
+  "potteriesrcmcc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:54:23.665Z",
+    "problem": "robots.txt of www.prcmcc.co.uk could not be read, so nothing more is asked: fetch failed: Client network socket disconnected before secure TLS connection was established (https://www.prcmcc.co.uk/robo"
+  },
+  "prgrc": {
+    "triedAt": "2027-01-01T23:54:24.019Z",
+    "pages": [
+      "http://prgrc.com"
+    ],
+    "found": []
+  },
+  "pyrorc": {
+    "triedAt": "2027-01-01T23:54:25.204Z",
+    "pages": [
+      "https://pyro-rc.com",
+      "https://pyro-rc.com/pages/the-track",
+      "https://pyro-rc.com/pages/about-us"
+    ],
+    "found": []
+  },
+  "qrccra": {
+    "triedAt": "2027-01-01T23:54:25.991Z",
+    "pages": [
+      "http://www.qrccra.org.au",
+      "http://www.qrccra.org.au/members/the-track/",
+      "http://www.qrccra.org.au/2015-england-park-model-raceway-track-redevelopment/",
+      "http://www.qrccra.org.au/12th-scale-pics/",
+      "http://www.qrccra.org.au/f1s-on-track/",
+      "http://www.qrccra.org.au/2015-england-park-model-raceway-track-redevelopment/27012015-capture4/"
+    ],
+    "found": []
+  },
+  "racelinerc": {
+    "triedAt": "2027-01-01T23:54:27.216Z",
+    "pages": [
+      "http://www.racelinerc.com"
+    ],
+    "found": []
+  },
+  "racetime": {
+    "triedAt": "2027-01-01T23:54:29.524Z",
+    "pages": [
+      "https://racetimeentertainment.com"
+    ],
+    "found": []
+  },
+  "raceworksrc": {
+    "triedAt": "2027-01-01T23:54:29.873Z",
+    "pages": [
+      "http://www.raceworksrc.com"
+    ],
+    "found": []
+  },
+  "rainmanshobby": {
+    "triedAt": "2027-01-01T23:58:43.423Z",
+    "pages": [
+      "http://www.rainmanshobby.com"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Click HERE for 2027 WINTER CHAMPS Dirt Oval Sign-Ups",
+        "page": "http://www.rainmanshobby.com"
+      },
+      {
+        "surface": "dirt",
+        "words": "High-Bite Clay Track",
+        "page": "http://www.rainmanshobby.com"
+      },
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "words": "A True Clay Off-road Track For Real Off-road Style Racing",
+        "page": "http://www.rainmanshobby.com"
+      }
+    ]
+  },
+  "rajitennagoya": {
+    "triedAt": "2027-01-01T23:54:30.887Z",
+    "pages": [
+      "http://www.rajiten-nagoya.com"
+    ],
+    "found": []
+  },
+  "ramsrcclub": {
+    "triedAt": "2027-01-01T23:58:43.639Z",
+    "pages": [
+      "https://rams-rc.com",
+      "https://rams-rc.com/track-info/",
+      "https://rams-rc.com/about-rams-rc-racing-club/"
+    ],
+    "found": [
+      {
+        "surface": "asphalt",
+        "words": "you'll find your home on our perfectly maintained asphalt track",
+        "page": "https://rams-rc.com"
+      }
+    ]
+  },
+  "rayrobins": {
+    "triedAt": "2027-01-01T23:54:31.723Z",
+    "pages": [
+      "http://Mainehobbies.com",
+      "https://mainehobbies.com/about-us/",
+      "https://mainehobbies.com/home/about-us/"
+    ],
+    "found": []
+  },
+  "rc3racing": {
+    "triedAt": "2027-01-01T23:58:43.852Z",
+    "pages": [
+      "http://www.rc3racing.com",
+      "http://www.rc3racing.com/home/2022-track-layout",
+      "http://www.rc3racing.com/area-tracks",
+      "http://www.rc3racing.com/about-rc3",
+      "http://www.rc3racing.com/about-rc3/classes",
+      "http://www.rc3racing.com/about-rc3/directions"
+    ],
+    "found": [
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "words": "dirt oval+ + off-road races in the Huntsville area since 2001",
+        "page": "http://www.rc3racing.com/about-rc3"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "dirt oval+ + off-road races in the Huntsville area since 2001",
+        "page": "http://www.rc3racing.com/about-rc3"
+      }
+    ]
+  },
+  "rcaddict": {
+    "triedAt": "2027-01-01T23:54:32.808Z",
+    "pages": [
+      "http://www.rcaddict.com",
+      "https://rcaddict.com/pages/about-us?_pos=1&_sid=552bcf684&_ss=r"
+    ],
+    "found": []
+  },
+  "rcchampraceway": {
+    "triedAt": "2027-01-01T23:54:34.314Z",
+    "pages": [
+      "https://rcchampraceway.com"
+    ],
+    "found": []
+  },
+  "rcdestination": {
+    "triedAt": "2027-01-01T23:58:44.924Z",
+    "pages": [
+      "https://www.rcdestination.com",
+      "https://rcdestination.com/tracks/indoor-track/",
+      "https://www.rcdestination.com/tracks/indoor-track/",
+      "https://rcdestination.com/tracks/",
+      "https://rcdestination.com/tracks/crawling-course/",
+      "https://www.rcdestination.com/tracks/crawling-course/"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "featuring both an indoor carpet track",
+        "page": "https://www.rcdestination.com"
+      },
+      {
+        "racing": "offroad",
+        "surface": "carpet",
+        "indoor": true,
+        "words": "Our indoor carpet track is always in one of two configurations—oval + off-road—depending on the day",
+        "page": "https://rcdestination.com/tracks/indoor-track/"
+      },
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "indoor": true,
+        "words": "Our indoor carpet track is always in one of two configurations—oval + off-road—depending on the day",
+        "page": "https://rcdestination.com/tracks/indoor-track/"
+      },
+      {
+        "surface": "carpet",
+        "words": "carpet track",
+        "page": "https://rcdestination.com/tracks/indoor-track/"
+      }
+    ]
+  },
+  "rcdronsracepark": {
+    "triedAt": "2027-01-01T23:54:36.322Z",
+    "pages": [
+      "http://www.rcdrons.com"
+    ],
+    "found": []
+  },
+  "rchq": {
+    "triedAt": "2027-01-01T23:54:37.529Z",
+    "pages": [
+      "http://www.RCHQonline.com"
+    ],
+    "found": []
+  },
+  "rchr": {
+    "triedAt": "2027-01-01T23:54:39.549Z",
+    "pages": [
+      "http://www.rchr.biz",
+      "http://www.rchr.biz/onRoad.php"
+    ],
+    "found": []
+  },
+  "rcmad": {
+    "triedAt": "2027-01-01T23:54:39.611Z",
+    "pages": [
+      "http://www.rc-mad.org"
+    ],
+    "found": []
+  },
+  "rcmadness": {
+    "triedAt": "2027-01-01T23:58:48.143Z",
+    "pages": [
+      "http://www.rcmadness.com",
+      "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/",
+      "https://rcmadness.com/racing/"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "Dirt track",
+        "page": "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/"
+      },
+      {
+        "surface": "turf",
+        "words": "Turf track",
+        "page": "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/"
+      },
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "Black carpet oval runs Saturdays at 10 AM",
+        "page": "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/"
+      },
+      {
+        "racing": "onroad",
+        "surface": "asphalt",
+        "words": "Asphalt on-road + oval",
+        "page": "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/"
+      },
+      {
+        "racing": "oval",
+        "surface": "asphalt",
+        "words": "Asphalt on-road + oval",
+        "page": "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/"
+      },
+      {
+        "surface": "asphalt",
+        "words": "Asphalt track",
+        "page": "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/"
+      },
+      {
+        "surface": "dirt",
+        "indoor": false,
+        "words": "E-Truggy on the outdoor dirt track",
+        "page": "https://rcmadness.com/racing/"
+      }
+    ]
+  },
+  "rcmadness2": {
+    "triedAt": "2027-01-01T23:58:57.028Z",
+    "pages": [
+      "http://www.rcmadness.com",
+      "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/",
+      "https://rcmadness.com/racing/"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "Dirt track",
+        "page": "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/"
+      },
+      {
+        "surface": "turf",
+        "words": "Turf track",
+        "page": "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/"
+      },
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "Black carpet oval runs Saturdays at 10 AM",
+        "page": "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/"
+      },
+      {
+        "racing": "onroad",
+        "surface": "asphalt",
+        "words": "Asphalt on-road + oval",
+        "page": "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/"
+      },
+      {
+        "racing": "oval",
+        "surface": "asphalt",
+        "words": "Asphalt on-road + oval",
+        "page": "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/"
+      },
+      {
+        "surface": "asphalt",
+        "words": "Asphalt track",
+        "page": "https://rcmadness.com/r-c-madness-rc-racing-tracks-indoor-outdoor-rc-race-facility-in-connecticut/"
+      },
+      {
+        "surface": "dirt",
+        "indoor": false,
+        "words": "E-Truggy on the outdoor dirt track",
+        "page": "https://rcmadness.com/racing/"
+      }
+    ]
+  },
+  "rcmisfits": {
+    "triedAt": "2027-01-01T23:54:43.280Z",
+    "pages": [
+      "https://rc-misfits.com/",
+      "https://rc-misfits.com/about-us"
+    ],
+    "found": []
+  },
+  "rcni": {
+    "triedAt": "2027-01-01T23:58:49.184Z",
+    "pages": [
+      "http://www.rc-ni.co.uk",
+      "http://www.rc-ni.co.uk/pages/how-to-find-us?view=track",
+      "http://www.rc-ni.co.uk/pages/about-us?view=club"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "technical corners on our dirt circuit",
+        "page": "http://www.rc-ni.co.uk"
+      },
+      {
+        "surface": "turf",
+        "words": "stadium trucks on our astro circuit",
+        "page": "http://www.rc-ni.co.uk"
+      }
+    ]
+  },
+  "rcpartyco": {
+    "triedAt": "2027-01-01T23:54:46.100Z",
+    "pages": [
+      "http://rcpartyco.com",
+      "https://rcpartyco.com/about-us-2/",
+      "https://rcpartyco.com/vehicle/my-first-mini-z/",
+      "https://rcpartyco.com/vehicle/kyosho-mini-z/"
+    ],
+    "found": []
+  },
+  "rcrca": {
+    "triedAt": "2027-01-01T23:54:46.317Z",
+    "pages": [
+      "http://www.rc-racing-club.ch"
+    ],
+    "found": []
+  },
+  "rcre": {
+    "triedAt": "2027-01-01T23:58:51.734Z",
+    "pages": [
+      "http://www.rcracersedmonton.ca/",
+      "http://www.rcracersedmonton.ca/rc-racing/"
+    ],
+    "found": [
+      {
+        "racing": "offroad",
+        "surface": "carpet",
+        "indoor": true,
+        "words": "INDOOR OFF-ROAD CARPET TRACK",
+        "page": "http://www.rcracersedmonton.ca/"
+      },
+      {
+        "surface": "dirt",
+        "words": "a hard packed track surface (clay mix)",
+        "page": "http://www.rcracersedmonton.ca/rc-racing/"
+      }
+    ]
+  },
+  "rcspeedfactory": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:54:50.249Z",
+    "problem": "robots.txt of www.rcspeedfactory.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.rcspeedfactory.com (http://www.rcspeedfactory.com/robots.txt)"
+  },
+  "rcspeedway": {
+    "triedAt": "2027-01-01T23:54:50.319Z",
+    "pages": [
+      "http://www.rosecityspeedway.com"
+    ],
+    "found": []
+  },
+  "rctracks": {
+    "triedAt": "2027-01-01T23:58:53.587Z",
+    "pages": [
+      "http://www.rctracks.co.uk",
+      "https://www.rctracks.co.uk/track-ledbury",
+      "https://www.rctracks.co.uk/track-brookthorpe"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "After another extensive refurbishment Brookthorpe is now a dirt track once again",
+        "page": "https://www.rctracks.co.uk/track-brookthorpe"
+      }
+    ]
+  },
+  "rctrackwi": {
+    "triedAt": "2027-01-01T23:54:53.535Z",
+    "pages": [
+      "http://burlingtonhobbies.com"
+    ],
+    "found": []
+  },
+  "rcvision": {
+    "triedAt": "2027-01-01T23:54:53.555Z",
+    "pages": [
+      "https://www.rcvision.co.uk/",
+      "https://www.rcvision.co.uk/about"
+    ],
+    "found": []
+  },
+  "redclayrc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:54:54.244Z",
+    "problem": "robots.txt of www.redclayrc.com does not allow https://www.redclayrc.com/"
+  },
+  "redlinehobbies": {
+    "triedAt": "2027-01-01T23:54:54.944Z",
+    "pages": [
+      "http://www.redlinehobbiesny.com",
+      "https://www.redlinehobbiesny.com/about-us.htm"
+    ],
+    "found": []
+  },
+  "reflexrc": {
+    "triedAt": "2027-01-01T23:54:54.961Z",
+    "pages": [
+      "https://www.reflexracing.net",
+      "https://www.reflexracing.net/About-Us_ep_7.html",
+      "https://www.reflexracing.net/Mini-Z-and-128th-Scale_c_83.html",
+      "https://www.reflexracing.net/mini-z-mr-04.html",
+      "https://www.reflexracing.net/Mini-Z-MR-03_c_8.html",
+      "https://www.reflexracing.net/Mini-Z-Motors-and-Batteries_c_15.html"
+    ],
+    "found": []
+  },
+  "remoteworldmcc": {
+    "triedAt": "2027-01-01T23:54:55.785Z",
+    "pages": [
+      "https://remoteworldmcc.co.uk/",
+      "https://remoteworldmcc.co.uk/pages/about-us"
+    ],
+    "found": []
+  },
+  "revolutionraceway": {
+    "triedAt": "2027-01-01T23:58:54.742Z",
+    "pages": [
+      "https://jhobbies.com/",
+      "https://jhobbies.com/jhrr/",
+      "https://jhobbies.com/about-us/"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "We offer dirt track racing",
+        "page": "https://jhobbies.com/jhrr/"
+      }
+    ]
+  },
+  "revrace": {
+    "triedAt": "2027-01-01T23:58:55.673Z",
+    "pages": [
+      "http://www.revhobby.com"
+    ],
+    "found": []
+  },
+  "rhodeislandrc": {
+    "triedAt": "2027-01-01T23:58:58.110Z",
+    "pages": [
+      "http://www.RhodeIslandRC.com",
+      "http://www.rhodeislandrc.com/track-pass"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "Wednesday- Carpet Oval Test",
+        "page": "http://www.RhodeIslandRC.com"
+      },
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "indoor": false,
+        "words": "outdoor off road dirt track",
+        "page": "http://www.rhodeislandrc.com/track-pass"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "indoor": false,
+        "words": "outdoor dirt oval during store hours",
+        "page": "http://www.rhodeislandrc.com/track-pass"
+      },
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "drive your car at our facility on the indoor carpet track during store hours",
+        "page": "http://www.rhodeislandrc.com/track-pass"
+      }
+    ]
+  },
+  "rhythmrc": {
+    "triedAt": "2027-01-01T23:58:59.406Z",
+    "pages": [
+      "http://rhythmrc.com",
+      "http://rhythmrc.com/1-10-indoor-carpet-off-road-racing"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "scales": [
+          "1/10"
+        ],
+        "words": "Rhythm RC indoor race facility is a dedicated indoor carpet racing track for 1/10 scale",
+        "page": "http://rhythmrc.com/1-10-indoor-carpet-off-road-racing"
+      }
+    ]
+  },
+  "rickshobbyfarm": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:54:58.855Z",
+    "problem": "robots.txt of rickshobbyfarm.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND rickshobbyfarm.com (http://rickshobbyfarm.com/robots.txt)"
+  },
+  "rir": {
+    "triedAt": "2027-01-01T23:58:59.666Z",
+    "pages": [
+      "http://www.rir.nz",
+      "https://www.rir.nz/dirtoval",
+      "https://www.rir.nz/about-us",
+      "https://www.rir.nz/general-5-1"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "RC Dirt Oval Speedway",
+        "page": "http://www.rir.nz"
+      },
+      {
+        "surface": "dirt",
+        "scales": [
+          "1/10"
+        ],
+        "words": "a 1/10th electric dirt RC track",
+        "page": "https://www.rir.nz/about-us"
+      }
+    ]
+  },
+  "rivercityraceway": {
+    "triedAt": "2027-01-01T23:54:58.891Z",
+    "pages": [
+      "http://www.rivercityraceway.org",
+      "https://rivercityraceway.org/track-sponsors/",
+      "https://rivercityraceway.org/off-road-race-format/"
+    ],
+    "found": []
+  },
+  "roadrunners": {
+    "triedAt": "2027-01-01T23:55:01.847Z",
+    "pages": [
+      "http://www.roadrunnersrc.com"
+    ],
+    "found": []
+  },
+  "roar": {
+    "triedAt": "2027-01-01T23:55:02.464Z",
+    "pages": [
+      "http://www.roarracing.com/",
+      "http://www.roarracing.com/track_locator.php",
+      "http://www.roarracing.com/about.php",
+      "http://www.roarracing.com/national_races.php"
+    ],
+    "found": []
+  },
+  "robinhoodraceway": {
+    "triedAt": "2027-01-01T23:58:59.978Z",
+    "pages": [
+      "http://www.robinhoodraceway.com"
+    ],
+    "found": [
+      {
+        "surface": "turf",
+        "indoor": false,
+        "words": "Outdoor Astro/Multi-Surface Track",
+        "page": "http://www.robinhoodraceway.com"
+      },
+      {
+        "surface": "dirt",
+        "words": "Outdoor Carpet/Clay Track",
+        "page": "http://www.robinhoodraceway.com"
+      },
+      {
+        "surface": "carpet",
+        "words": "Outdoor Carpet/Clay Track",
+        "page": "http://www.robinhoodraceway.com"
+      }
+    ]
+  },
+  "roboracer": {
+    "triedAt": "2027-01-01T23:55:03.505Z",
+    "pages": [
+      "https://roboracer.ai/"
+    ],
+    "found": []
+  },
+  "rocck": {
+    "triedAt": "2027-01-01T23:55:04.901Z",
+    "pages": [
+      "http://www.rocckracing.com/",
+      "https://www.rocckracing.com/track/"
+    ],
+    "found": []
+  },
+  "rockcityrc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:06.541Z",
+    "problem": "robots.txt of rockcityrc.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND rockcityrc.com (http://rockcityrc.com/robots.txt)"
+  },
+  "rocknriprc": {
+    "triedAt": "2027-01-01T23:55:06.572Z",
+    "pages": [
+      "http://www.rocknriprc.com",
+      "http://www.rocknriprc.com/about"
+    ],
+    "found": []
+  },
+  "rockymountainrc": {
+    "triedAt": "2027-01-01T23:59:00.922Z",
+    "pages": [
+      "https://www.rockymountainrc.com/",
+      "https://www.rockymountainrc.com/about"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Dirt Oval classes",
+        "page": "https://www.rockymountainrc.com/"
+      }
+    ]
+  },
+  "rockyrc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:07.234Z",
+    "problem": "robots.txt of www.rockyrc.org could not be read, so nothing more is asked: HTTP 409 for http://www.rockyrc.org/robots.txt"
+  },
+  "roostookcountycarclub": {
+    "triedAt": "2027-01-01T23:59:01.639Z",
+    "pages": [
+      "https://rccc.2-day.org/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Ray Vogel Dirt Ovals (SR10) Stock",
+        "page": "https://rccc.2-day.org/"
+      }
+    ]
+  },
+  "rorc": {
+    "triedAt": "2027-01-01T23:59:01.930Z",
+    "pages": [
+      "http://www.rorcracing.com"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "RC Dirt Oval Racing in Roseburg Oregon",
+        "page": "http://www.rorcracing.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "indoor": true,
+        "words": "The only indoor Dirt Oval in Oregon",
+        "page": "http://www.rorcracing.com"
+      }
+    ]
+  },
+  "rosaledarctrack": {
+    "triedAt": "2027-01-01T23:55:09.788Z",
+    "pages": [
+      "http://www.planethobbies2.com"
+    ],
+    "found": []
+  },
+  "rosecityscaleracing": {
+    "triedAt": "2027-01-01T23:59:01.989Z",
+    "pages": [
+      "http://www.rosecityscaleracing.org",
+      "https://www.rosecityscaleracing.org/25-26-indoor-schedule",
+      "https://www.rosecityscaleracing.org/about"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "words": "a permanent carpet track that will also be available for practice",
+        "page": "http://www.rosecityscaleracing.org"
+      },
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "indoor carpet track that is open for practice",
+        "page": "https://www.rosecityscaleracing.org/about"
+      }
+    ]
+  },
+  "rrcsa": {
+    "triedAt": "2027-01-01T23:55:12.137Z",
+    "pages": [
+      "http://radioracingcarssa.org.au/",
+      "http://radioracingcarssa.org.au/about-the-club/the-track/",
+      "http://radioracingcarssa.org.au/about-the-club/membership/",
+      "http://radioracingcarssa.org.au/about-the-club/classes/",
+      "http://radioracingcarssa.org.au/about-the-club/the-weather/"
+    ],
+    "found": []
+  },
+  "rugburnspeedway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:13.075Z",
+    "problem": "robots.txt of www.rugburnspeedway.com does not allow http://www.rugburnspeedway.com/"
+  },
+  "sammyc24": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:14.183Z",
+    "problem": "robots.txt of www.sammyc.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.sammyc.com (http://www.sammyc.com/robots.txt)"
+  },
+  "sarda110offroad": {
+    "triedAt": "2027-01-01T23:59:03.554Z",
+    "pages": [
+      "https://www.sarda-rc.org/",
+      "https://www.sarda-rc.org/sarda-off-road-nationals-2021-round-1-zwartkops-rcx/",
+      "https://www.sarda-rc.org/2020-sarda-on-road-nitro-round-1-tvr-race-report/",
+      "https://www.sarda-rc.org/2019-sarda-national-off-road-nationals-round-4-report/",
+      "https://www.sarda-rc.org/2019-sarda-national-ep-off-road-championship-rd2-report/",
+      "https://www.sarda-rc.org/about-sarda/"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "words": "the challenge was its bumpy high grip carpet surface",
+        "page": "https://www.sarda-rc.org/"
+      }
+    ]
+  },
+  "sdlrc": {
+    "triedAt": "2027-01-01T23:55:14.537Z",
+    "pages": [
+      "https://rc.nesbot.com/sdlrc"
+    ],
+    "found": []
+  },
+  "sdmcc": {
+    "triedAt": "2027-01-01T23:59:03.736Z",
+    "pages": [
+      "http://www.sdmcc.com.au/"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "Current Track (Compacted Clay Surface):",
+        "page": "http://www.sdmcc.com.au/"
+      }
+    ]
+  },
+  "sdrc": {
+    "triedAt": "2027-01-01T23:55:15.293Z",
+    "pages": [
+      "http://www.sdrcraceway.com",
+      "http://www.sdrcraceway.com/about"
+    ],
+    "found": []
+  },
+  "serccc": {
+    "triedAt": "2027-01-01T23:55:17.591Z",
+    "pages": [
+      "http://www.serccc.com.au"
+    ],
+    "found": []
+  },
+  "shawsrctrack": {
+    "triedAt": "2027-01-01T23:59:07.001Z",
+    "pages": [
+      "http://www.shawsrcshop.com",
+      "https://www.shawsrcshop.com/the-track",
+      "https://www.shawsrcshop.com/copy-of-mini-z-indoor-racing",
+      "https://www.shawsrcshop.com/about-3",
+      "https://www.shawsrcshop.com/about-shaw-s",
+      "https://www.shawsrcshop.com/copy-of-red-river-shootout-series-race"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "DIRT OVAL RACES",
+        "page": "http://www.shawsrcshop.com"
+      }
+    ]
+  },
+  "shorrccc": {
+    "triedAt": "2027-01-01T23:59:07.030Z",
+    "pages": [
+      "http://shorrcccinfo.wixsite.com/shorrccc",
+      "https://shorrcccinfo.wixsite.com/shorrccc/the-track",
+      "https://shorrcccinfo.wixsite.com/shorrccc/trackissues",
+      "https://shorrcccinfo.wixsite.com/shorrccc/about",
+      "https://shorrcccinfo.wixsite.com/shorrccc/about-3"
+    ],
+    "found": [
+      {
+        "surface": "turf",
+        "words": "our astro-track",
+        "page": "https://shorrcccinfo.wixsite.com/shorrccc/the-track"
+      }
+    ]
+  },
+  "showmemoyouthracingorg": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:20.001Z",
+    "problem": "fetch failed: Headers Overflow Error (https://houseofrc.com/organizations/1243)"
+  },
+  "sidepiece": {
+    "triedAt": "2027-01-01T23:55:22.594Z",
+    "pages": [
+      "https://www.sidepieceracing.com",
+      "https://www.sidepieceracing.com/car-kits/mini-z-28thscale-kits",
+      "https://www.sidepieceracing.com/car-kits/8thscale-elec-offroad",
+      "https://www.sidepieceracing.com/car-kits/8thscale-nitro-offroad",
+      "https://www.sidepieceracing.com/car-kits/10thscale-offroad",
+      "https://www.sidepieceracing.com/index.php?route=product/category&path=77_349"
+    ],
+    "found": []
+  },
+  "sigp": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:26.073Z",
+    "problem": "robots.txt of www.arc-chn.com could not be read, so nothing more is asked: www.arc-chn.com refused with HTTP 403 for http://www.arc-chn.com/robots.txt"
+  },
+  "silverdalehobbies": {
+    "triedAt": "2027-01-01T23:55:26.134Z",
+    "pages": [
+      "https://www.silverdalehobbies.com",
+      "https://www.silverdalehobbies.com/drift",
+      "https://www.silverdalehobbies.com/mini-z",
+      "https://www.silverdalehobbies.com/visit"
+    ],
+    "found": []
+  },
+  "silverhorserc": {
+    "triedAt": "2027-01-01T23:55:26.649Z",
+    "pages": [
+      "http://www.rchobbync.com",
+      "http://www.rchobbync.com/pages/mini-z-racing",
+      "http://www.rchobbync.com/pages/about"
+    ],
+    "found": []
+  },
+  "silverstonercmcc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:27.285Z",
+    "problem": "robots.txt of www.silverstonercmcc.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.silverstonercmcc.com (http://www.silverstonercmcc.com/robots.txt)"
+  },
+  "simara": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:27.337Z",
+    "problem": "robots.txt of www.simara.club could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.simara.club (http://www.simara.club/robots.txt)"
+  },
+  "skagitriverraceway": {
+    "triedAt": "2027-01-01T23:59:07.042Z",
+    "pages": [
+      "https://www.skagitriverraceway.com",
+      "https://www.skagitriverraceway.com/skagit-river-raceway",
+      "https://www.skagitriverraceway.com/skagit-county-fairgrounds",
+      "https://www.skagitriverraceway.com/about-us"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "CARPET OVAL RACING",
+        "page": "https://www.skagitriverraceway.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Dirt Oval",
+        "page": "https://www.skagitriverraceway.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "indoor": false,
+        "words": "Our Summer Outdoor Dirt Oval",
+        "page": "https://www.skagitriverraceway.com"
+      },
+      {
+        "racing": "onroad",
+        "surface": "carpet",
+        "indoor": true,
+        "words": "Our Winter Indoor Carpet Oval + On-Road Program",
+        "page": "https://www.skagitriverraceway.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "indoor": true,
+        "words": "Our Winter Indoor Carpet Oval + On-Road Program",
+        "page": "https://www.skagitriverraceway.com"
+      },
+      {
+        "surface": "dirt",
+        "indoor": false,
+        "words": "passing freight trains at the outdoor dirt tracks",
+        "page": "https://www.skagitriverraceway.com"
+      },
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "words": "NORA Dirt Oval + Offroad",
+        "page": "https://www.skagitriverraceway.com"
+      },
+      {
+        "surface": "dirt",
+        "words": "The dirt track is open year round",
+        "page": "https://www.skagitriverraceway.com/skagit-river-raceway"
+      },
+      {
+        "surface": "dirt",
+        "indoor": true,
+        "words": "two indoor dirt tracks",
+        "page": "https://www.skagitriverraceway.com/about-us"
+      }
+    ]
+  },
+  "slidewaysrc": {
+    "triedAt": "2027-01-01T23:55:27.744Z",
+    "pages": [
+      "https://slidewaysrc.wixsite.com/my-site",
+      "https://slidewaysrc.wixsite.com/my-site/about"
+    ],
+    "found": []
+  },
+  "smbraceway": {
+    "triedAt": "2027-01-01T23:59:07.663Z",
+    "pages": [
+      "https://smbraceway.co.uk/",
+      "https://smbraceway.co.uk/about/"
+    ],
+    "found": [
+      {
+        "surface": "turf",
+        "words": "We race electric radio control cars on our new permanent All Weather Astro Turf Track",
+        "page": "https://smbraceway.co.uk/"
+      }
+    ]
+  },
+  "smm": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:29.581Z",
+    "problem": "robots.txt of www.stm.or.kr could not be read, so nothing more is asked: fetch failed: Connect Timeout Error (attempted address: www.stm.or.kr:443, timeout: 10000ms) (https://www.stm.or.kr/robots.txt)"
+  },
+  "smokeymounatinrc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:29.960Z",
+    "problem": "robots.txt of smokeymountainrc could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND smokeymountainrc (http://smokeymountainrc/robots.txt)"
+  },
+  "snormexico": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:29.975Z",
+    "problem": "robots.txt of www.snormexico.com.mx could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.snormexico.com.mx (http://www.snormexico.com.mx/robots.txt)"
+  },
+  "socalraceway": {
+    "triedAt": "2027-01-01T23:55:30.109Z",
+    "pages": [
+      "https://socalrc.com/"
+    ],
+    "found": []
+  },
+  "sorrcc": {
+    "triedAt": "2027-01-01T23:55:31.630Z",
+    "pages": [
+      "http://www.skoffroad.ca",
+      "http://www.skoffroad.ca/www.skoffroad.ca/about/",
+      "http://www.skoffroad.ca/www.skoffroad.ca/schedule/",
+      "http://www.skoffroad.ca/www.skoffroad.ca/new-racers/",
+      "https://www.skoffroad.ca/about/"
+    ],
+    "found": []
+  },
+  "southbay128": {
+    "triedAt": "2027-01-01T23:55:31.664Z",
+    "pages": [
+      "https://rcstreetshop.com/",
+      "https://rcstreetshop.com/164-drift-and-on-road",
+      "https://rcstreetshop.com/13-car?cars=kyosho-mini-z",
+      "https://rcstreetshop.com/content/4-about-us"
+    ],
+    "found": []
+  },
+  "southwalesrccarclub": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:31.849Z",
+    "problem": "robots.txt of www.southwalesrccarclub.co.uk could not be read, so nothing more is asked: fetch failed: C0D9480A02000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/o"
+  },
+  "speedsquad": {
+    "triedAt": "2027-01-01T23:55:32.320Z",
+    "pages": [
+      "https://www.speedsquad.net"
+    ],
+    "found": []
+  },
+  "springfieldsuperspeedway": {
+    "triedAt": "2027-01-01T23:55:32.419Z",
+    "pages": [
+      "http://springfieldsuperspeedway.com"
+    ],
+    "found": []
+  },
+  "src": {
+    "triedAt": "2027-01-01T23:55:32.425Z",
+    "pages": [
+      "https://www.sotosracingcompoundllc.com/",
+      "https://www.sotosracingcompoundllc.com/pages/about"
+    ],
+    "found": []
+  },
+  "srcrscoring": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:32.985Z",
+    "problem": "robots.txt of wordpress.com does not allow https://wordpress.com/typo/?subdomain=seattlercracers"
+  },
+  "ssspeedway": {
+    "triedAt": "2027-01-01T23:55:35.383Z",
+    "pages": [
+      "http://www.smallscalespeedway.biz"
+    ],
+    "found": []
+  },
+  "stivesrccc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:35.520Z",
+    "problem": "robots.txt of www.stivesrc.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.stivesrc.com (http://www.stivesrc.com/robots.txt)"
+  },
+  "stlouisdirtburners": {
+    "triedAt": "2027-01-01T23:59:08.181Z",
+    "pages": [
+      "http://www.dirtburners.org",
+      "https://www.dirtburners.org/about/our-track/",
+      "https://www.dirtburners.org/about/",
+      "https://www.dirtburners.org/about/our-club/",
+      "https://www.dirtburners.org/about/meet-the-team/",
+      "https://www.dirtburners.org/about/our-partners/"
+    ],
+    "found": [
+      {
+        "surface": "dirt",
+        "words": "Louis Dirt Burners' track has been located in Kirkwood",
+        "page": "https://www.dirtburners.org/about/our-track/"
+      }
+    ]
+  },
+  "stricklandrc": {
+    "triedAt": "2027-01-01T23:55:35.603Z",
+    "pages": [
+      "http://www.highflyhobbies.com"
+    ],
+    "found": []
+  },
+  "superg": {
+    "triedAt": "2027-01-01T23:59:08.205Z",
+    "pages": [
+      "http://www.supergdrift.com",
+      "https://supergdrift.com/pages/super-g-raceway-mini-z-1-28",
+      "http://www.supergdrift.com/pages/about"
+    ],
+    "found": [
+      {
+        "surface": "foam",
+        "words": "We purchased our first RCP Track Set",
+        "page": "https://supergdrift.com/pages/super-g-raceway-mini-z-1-28"
+      }
+    ]
+  },
+  "suwonrc": {
+    "triedAt": "2027-01-01T23:55:37.546Z",
+    "pages": [
+      "https://cafe.daum.net/SuwonRC"
+    ],
+    "found": []
+  },
+  "swflrc": {
+    "triedAt": "2027-01-01T23:59:10.155Z",
+    "pages": [
+      "http://www.swflrcr.com",
+      "https://swflrcr.com/community/give/swflrc-raceway-donations"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "words": "the carpet track",
+        "page": "https://swflrcr.com/community/give/swflrc-raceway-donations"
+      }
+    ]
+  },
+  "switchbackrc": {
+    "triedAt": "2027-01-01T23:59:12.118Z",
+    "pages": [
+      "https://www.switchbackrc.org/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Switchback RC in the Village is the best Dirt Oval RC Racing Track in the Mid Ohio Valley area",
+        "page": "https://www.switchbackrc.org/"
+      }
+    ]
+  },
+  "tacomarcraceway": {
+    "triedAt": "2027-01-01T23:55:39.724Z",
+    "pages": [
+      "http://tacomarc.com"
+    ],
+    "found": []
+  },
+  "tamiamiparkraceway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:39.896Z",
+    "problem": "robots.txt of www.trackfastpass.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.trackfastpass.com (http://www.trackfastpass.com/robots.txt)"
+  },
+  "taranaki": {
+    "triedAt": "2027-01-01T23:55:40.043Z",
+    "pages": [
+      "http://trccc.org.nz/"
+    ],
+    "found": []
+  },
+  "taurangaindoor": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:40.337Z",
+    "problem": "robots.txt of www.tirccc.co.nz could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.tirccc.co.nz (http://www.tirccc.co.nz/robots.txt)"
+  },
+  "teamjoybox": {
+    "triedAt": "2027-01-01T23:55:40.898Z",
+    "pages": [
+      "http://www.teamjoybox.com"
+    ],
+    "found": []
+  },
+  "teamrecklesscrew": {
+    "triedAt": "2027-01-01T23:55:41.086Z",
+    "pages": [
+      "http://www.teamrecklesscrew.com",
+      "https://teamrecklesscrew.com/about/"
+    ],
+    "found": []
+  },
+  "tftr": {
+    "triedAt": "2027-01-01T23:55:44.082Z",
+    "pages": [
+      "http://tftr.org.au",
+      "http://tftr.org.au/pages/location",
+      "http://tftr.org.au/pages/track-layouts"
+    ],
+    "found": []
+  },
+  "thanhlongrctrack": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:44.409Z",
+    "problem": "robots.txt of www.vinguyenhobbies.com could not be read, so nothing more is asked: fetch failed: connect ETIMEDOUT 127.0.0.1:443 (https://www.vinguyenhobbies.com/robots.txt)"
+  },
+  "thedirt": {
+    "triedAt": "2027-01-01T23:57:58.180Z",
+    "pages": [
+      "http://www.thedirt.us",
+      "https://thedirt.us/tracks/",
+      "https://thedirt.us/2025/03/dnc-entries-are-open-at-the-track-until-race-day/",
+      "https://thedirt.us/perris/",
+      "https://thedirt.us/author/joey/",
+      "https://thedirt.us/2026/02/new-sponsors-for-the-dnc-oval-challenge/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "scales": [
+          "1/10"
+        ],
+        "words": "1:10 Dirt Oval Track $20 for practice (please use the Venmo",
+        "page": "https://thedirt.us/perris/"
+      }
+    ]
+  },
+  "thefactoryrcraceway": {
+    "triedAt": "2027-01-01T23:55:45.469Z",
+    "pages": [
+      "http://www.thefactoryrcraceway.com"
+    ],
+    "found": []
+  },
+  "thefactoryrcracewayoval": {
+    "triedAt": "2027-01-01T23:55:56.503Z",
+    "pages": [
+      "http://www.thefactoryrcraceway.com"
+    ],
+    "found": []
+  },
+  "thehobbyshop": {
+    "triedAt": "2027-01-01T23:55:45.625Z",
+    "pages": [
+      "http://thehobbyshoponline.com"
+    ],
+    "found": []
+  },
+  "theracersden": {
+    "triedAt": "2027-01-01T23:55:45.989Z",
+    "pages": [
+      "http://www.theracersden.com"
+    ],
+    "found": []
+  },
+  "theracersdenonroad": {
+    "triedAt": "2027-01-01T23:55:49.897Z",
+    "pages": [
+      "http://www.theracersden.com"
+    ],
+    "found": []
+  },
+  "thercparks": {
+    "triedAt": "2027-01-01T23:55:47.909Z",
+    "pages": [
+      "http://THERCPARKS.COM",
+      "http://thercparks.com/about"
+    ],
+    "found": []
+  },
+  "therichfieldraceway": {
+    "triedAt": "2027-01-01T23:55:48.563Z",
+    "pages": [
+      "http://www.richfieldraceway.com"
+    ],
+    "found": []
+  },
+  "theshop": {
+    "triedAt": "2027-01-01T23:55:48.737Z",
+    "pages": [
+      "https://www.theshopbagsgreenbay.com/",
+      "https://www.theshopbagsgreenbay.com/about"
+    ],
+    "found": []
+  },
+  "theslotcartrack": {
+    "triedAt": "2027-01-01T23:59:13.542Z",
+    "pages": [
+      "https://theslotcartrack.com/",
+      "https://theslotcartrack.com/4%22-dirt-late-models"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "RC CARPET OVAL",
+        "page": "https://theslotcartrack.com/"
+      }
+    ]
+  },
+  "thetrackgaithersburg": {
+    "triedAt": "2027-01-01T23:59:14.455Z",
+    "pages": [
+      "http://www.rctrack.com",
+      "https://www.rctrack.com/about"
+    ],
+    "found": [
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "indoor": true,
+        "scales": [
+          "1/10"
+        ],
+        "words": "Our R/C tracks include an indoor offroad + oval clay track for racing 1/10 Buggies",
+        "page": "http://www.rctrack.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "indoor": true,
+        "scales": [
+          "1/10"
+        ],
+        "words": "Our R/C tracks include an indoor offroad + oval clay track for racing 1/10 Buggies",
+        "page": "http://www.rctrack.com"
+      }
+    ]
+  },
+  "thobbies": {
+    "triedAt": "2027-01-01T23:55:52.234Z",
+    "pages": [
+      "https://www.thobbies.com/",
+      "https://www.thobbies.com/pages/about-us"
+    ],
+    "found": []
+  },
+  "thompsonvalleyrc": {
+    "triedAt": "2027-01-01T23:59:15.536Z",
+    "pages": [
+      "http://www.thompsonvalleyrc.com",
+      "https://www.thompsonvalleyrc.com/outdoor-season",
+      "https://www.thompsonvalleyrc.com/delivery"
+    ],
+    "found": [
+      {
+        "racing": "onroad",
+        "surface": "asphalt",
+        "words": "OnRoad Asphalt Track",
+        "page": "http://www.thompsonvalleyrc.com"
+      }
+    ]
+  },
+  "threeriversrchobbies": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:52.624Z",
+    "problem": "robots.txt of www.threeriversrchobbies.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.threeriversrchobbies.com (https://www.threeriversrchobbies.com/robots.tx"
+  },
+  "throttleuprc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:52.663Z",
+    "problem": "robots.txt of www.throttleuprccars.com could not be read, so nothing more is asked: The operation was aborted due to timeout (https://www.throttleuprccars.com/robots.txt)"
+  },
+  "thsleander": {
+    "triedAt": "2027-01-01T23:55:53.382Z",
+    "pages": [
+      "https://www.thehobbyshoptx.com"
+    ],
+    "found": []
+  },
+  "thunderalley": {
+    "triedAt": "2027-01-01T23:55:53.686Z",
+    "pages": [
+      "http://www.thunder-alley.com/"
+    ],
+    "found": []
+  },
+  "thunderdome": {
+    "triedAt": "2027-01-01T23:59:16.086Z",
+    "pages": [
+      "http://www.thunderdomeraceway.com",
+      "http://www.thunderdomeraceway.com/trackinfo",
+      "http://www.thunderdomeraceway.com/onroad",
+      "http://www.thunderdomeraceway.com/oval"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "scales": [
+          "1/10",
+          "1/12"
+        ],
+        "words": "1/10th + 1/12th Scale Carpet Track",
+        "page": "http://www.thunderdomeraceway.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "scales": [
+          "1/10"
+        ],
+        "words": "1/10th Banked Carpet Oval",
+        "page": "http://www.thunderdomeraceway.com"
+      },
+      {
+        "racing": "onroad",
+        "surface": "carpet",
+        "scales": [
+          "1/12"
+        ],
+        "words": "1/12th Carpet On-Road + Oval racing",
+        "page": "http://www.thunderdomeraceway.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "scales": [
+          "1/12"
+        ],
+        "words": "1/12th Carpet On-Road + Oval racing",
+        "page": "http://www.thunderdomeraceway.com"
+      }
+    ]
+  },
+  "thunderdomeoval": {
+    "triedAt": "2027-01-01T23:59:26.892Z",
+    "pages": [
+      "http://www.thunderdomeraceway.com",
+      "http://www.thunderdomeraceway.com/trackinfo",
+      "http://www.thunderdomeraceway.com/onroad",
+      "http://www.thunderdomeraceway.com/oval"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "scales": [
+          "1/10",
+          "1/12"
+        ],
+        "words": "1/10th + 1/12th Scale Carpet Track",
+        "page": "http://www.thunderdomeraceway.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "scales": [
+          "1/10"
+        ],
+        "words": "1/10th Banked Carpet Oval",
+        "page": "http://www.thunderdomeraceway.com"
+      },
+      {
+        "racing": "onroad",
+        "surface": "carpet",
+        "scales": [
+          "1/12"
+        ],
+        "words": "1/12th Carpet On-Road + Oval racing",
+        "page": "http://www.thunderdomeraceway.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "scales": [
+          "1/12"
+        ],
+        "words": "1/12th Carpet On-Road + Oval racing",
+        "page": "http://www.thunderdomeraceway.com"
+      }
+    ]
+  },
+  "tiltyard": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:54.936Z",
+    "problem": "robots.txt of www.tiltyard.com could not be read, so nothing more is asked: fetch failed: connect ECONNREFUSED 167.160.88.138:80 (http://www.tiltyard.com/robots.txt)"
+  },
+  "tommysrcraceway": {
+    "triedAt": "2027-01-01T23:59:16.352Z",
+    "pages": [
+      "http://northlandrcclub.org"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "a clay oval",
+        "page": "http://northlandrcclub.org"
+      }
+    ]
+  },
+  "tomracingcircuit": {
+    "triedAt": "2027-01-01T23:55:56.341Z",
+    "pages": [
+      "http://www.tomracing.com"
+    ],
+    "found": []
+  },
+  "topnotchseries": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:56.451Z",
+    "problem": "robots.txt of www.topnotchseries.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND www.topnotchseries.com (http://www.topnotchseries.com/robots.txt)"
+  },
+  "torch": {
+    "triedAt": "2027-01-01T23:55:56.483Z",
+    "pages": [
+      "https://torchracing.co.uk",
+      "https://torchracing.co.uk/about-torch/"
+    ],
+    "found": []
+  },
+  "totalrcarena": {
+    "triedAt": "2027-01-01T23:55:57.746Z",
+    "pages": [
+      "https://www.totalrc.ca/"
+    ],
+    "found": []
+  },
+  "totalrcraceway": {
+    "triedAt": "2027-01-01T23:59:16.817Z",
+    "pages": [
+      "http://www.totalrcraceway.ca"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "Indoor carpet circuit / Cobourg",
+        "page": "http://www.totalrcraceway.ca"
+      },
+      {
+        "racing": "onroad",
+        "surface": "carpet",
+        "words": "Road course + oval layouts / Ozite carpet / Hobby shop on site",
+        "page": "http://www.totalrcraceway.ca"
+      },
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "Road course + oval layouts / Ozite carpet / Hobby shop on site",
+        "page": "http://www.totalrcraceway.ca"
+      }
+    ]
+  },
+  "trackside": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:58.781Z",
+    "problem": "robots.txt of www.tracksideraceway.com could not be read, so nothing more is asked: fetch failed: Hostname/IP does not match certificate's altnames: Host: www.tracksideraceway.com. is not in the cert'"
+  },
+  "tracksideoval": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:56:00.389Z",
+    "problem": "robots.txt of www.tracksideraceway.com could not be read, so nothing more is asked: fetch failed: Hostname/IP does not match certificate's altnames: Host: www.tracksideraceway.com. is not in the cert'"
+  },
+  "tracktimehobbies": {
+    "triedAt": "2027-01-01T23:59:16.896Z",
+    "pages": [
+      "https://jimmyrayrc.com/finishline/",
+      "https://jimmyrayrc.com/localtracks/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Dirt Oval at Hot Rod Hobbies",
+        "page": "https://jimmyrayrc.com/localtracks/"
+      }
+    ]
+  },
+  "trainsandlanes": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:55:59.970Z",
+    "problem": "robots.txt of www.tandlracing.com could not be read, so nothing more is asked: www.tandlracing.com refused with HTTP 503 for http://www.tandlracing.com/robots.txt"
+  },
+  "trc": {
+    "triedAt": "2027-01-01T23:56:00.389Z",
+    "pages": [
+      "http://www.thornhillrc.com",
+      "https://www.thornhillrc.com/tracks"
+    ],
+    "found": []
+  },
+  "truthmotorsports": {
+    "triedAt": "2027-01-01T23:56:00.730Z",
+    "pages": [
+      "https://www.truthmotorsports.com"
+    ],
+    "found": []
+  },
+  "turn2speedway": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:56:01.578Z",
+    "problem": "robots.txt of turn2speedway.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND turn2speedway.com (http://turn2speedway.com/robots.txt)"
+  },
+  "twinfallsrc": {
+    "triedAt": "2027-01-01T23:59:19.562Z",
+    "pages": [
+      "http://twinfallsrc.com",
+      "http://twinfallsrc.com/track-information",
+      "http://twinfallsrc.com/about-us"
+    ],
+    "found": [
+      {
+        "racing": "offroad",
+        "surface": "dirt",
+        "words": "2TRC offers a professionally maintained dirt offroad + Oval tracks designed for competitive racing",
+        "page": "http://twinfallsrc.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "2TRC offers a professionally maintained dirt offroad + Oval tracks designed for competitive racing",
+        "page": "http://twinfallsrc.com"
+      }
+    ]
+  },
+  "uaerc": {
+    "pages": [],
+    "found": [],
+    "triedAt": "2027-01-01T23:56:02.354Z",
+    "problem": "robots.txt of rc-me.com could not be read, so nothing more is asked: fetch failed: getaddrinfo ENOTFOUND rc-me.com (http://rc-me.com/robots.txt)"
+  },
+  "undergroundrc": {
+    "triedAt": "2027-01-01T23:59:19.858Z",
+    "pages": [
+      "http://www.urcraceway.com",
+      "https://urcraceway.com/frequently-asked-questions-underground-rc-raceway-copy/",
+      "https://urcraceway.com/race-tracks/",
+      "https://urcraceway.com/drift-track/",
+      "https://urcraceway.com/on-road-vehicles/",
+      "https://urcraceway.com/on-road-vehicles/schumacher/"
+    ],
+    "found": [
+      {
+        "racing": "oval",
+        "surface": "carpet",
+        "words": "Carpet Oval",
+        "page": "http://www.urcraceway.com"
+      },
+      {
+        "racing": "oval",
+        "surface": "dirt",
+        "words": "Clay Oval",
+        "page": "http://www.urcraceway.com"
+      },
+      {
+        "racing": "offroad",
+        "surface": "carpet",
+        "indoor": true,
+        "words": "We have five indoor RC tracks: Carpet Off-Road",
+        "page": "https://urcraceway.com/frequently-asked-questions-underground-rc-raceway-copy/"
+      },
+      {
+        "racing": "offroad",
+        "surface": "carpet",
+        "words": "Off-Road Carpet Track: Get ready",
+        "page": "https://urcraceway.com/race-tracks/"
+      },
+      {
+        "surface": "carpet",
+        "words": "1RC Scale Carpet Track: Ready for some serious racing",
+        "page": "https://urcraceway.com/race-tracks/"
+      }
+    ]
+  },
+  "uscoc": {
+    "triedAt": "2027-01-01T23:56:02.402Z",
+    "pages": [
+      "http://www.carpetoffroad.com"
+    ],
+    "found": []
+  },
+  "velocityrcracewaygreene": {
+    "triedAt": "2027-01-01T23:59:20.650Z",
+    "pages": [
+      "https://www.velocityrcraceway.com/",
+      "https://www.velocityrcraceway.com/book-online"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "indoor": true,
+        "words": "Indoor Carpet Track",
+        "page": "https://www.velocityrcraceway.com/"
+      },
+      {
+        "racing": "oval",
+        "surface": "asphalt",
+        "indoor": false,
+        "words": "Outdoor Asphalt Oval",
+        "page": "https://www.velocityrcraceway.com/"
+      }
+    ]
+  },
+  "ventrexraceway": {
+    "triedAt": "2027-01-01T23:56:03.883Z",
+    "pages": [
+      "http://www.ventrexcollectibles.com"
+    ],
+    "found": []
+  },
+  "viljandilk": {
+    "triedAt": "2027-01-01T23:56:04.668Z",
+    "pages": [
+      "https://viljandilk.ee"
+    ],
+    "found": []
+  },
+  "vmrc": {
+    "triedAt": "2027-01-01T23:56:05.529Z",
+    "pages": [
+      "http://www.vmrc.ee"
+    ],
+    "found": []
+  },
+  "werrc": {
+    "triedAt": "2027-01-01T23:59:20.817Z",
+    "pages": [
+      "https://werrc.com/RaceTracks"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "words": "carpet tracks rotate seasonally",
+        "page": "https://werrc.com/RaceTracks"
+      }
+    ]
+  },
+  "westcoast": {
+    "triedAt": "2027-01-01T23:56:07.140Z",
+    "pages": [
+      "http://www.wcmrc.asn.au"
+    ],
+    "found": []
+  },
+  "wheelspinraceway": {
+    "triedAt": "2027-01-01T23:59:21.329Z",
+    "pages": [
+      "https://wheelspinmodels.co.uk/raceway/",
+      "https://wheelspinmodels.co.uk/c/track-1564/",
+      "https://wheelspinmodels.co.uk/raceway/booking/",
+      "https://wheelspinmodels.co.uk/p/wheelspin-raceway-car-hire-43/",
+      "https://wheelspinmodels.co.uk/raceway/faq/",
+      "https://wheelspinmodels.co.uk/p/wheelspin-raceway-code-of-conduct-54/"
+    ],
+    "found": [
+      {
+        "surface": "carpet",
+        "words": "Featuring a high grip EOS carpet track",
+        "page": "https://wheelspinmodels.co.uk/raceway/"
+      }
+    ]
+  },
+  "whiterosehobbies": {
+    "triedAt": "2027-01-01T23:59:22.103Z",
+    "pages": [
+      "http://www.whiterosehobbies.com",
+      "http://www.whiterosehobbies.com/pages/surface-rc-by-brand",
+      "http://www.whiterosehobbies.com/pages/rc-on-road-racing-by-class",
+      "http://www.whiterosehobbies.com/pages/rc-on-road-racing-by-manufacturer",
+      "http://www.whiterosehobbies.com/pages/about-us"
+    ],
+    "found": [
+      {
+        "surface": "asphalt",
+        "words": "WRH Asphalt Track",
+        "page": "http://www.whiterosehobbies.com"
+      }
+    ]
+  },
+  "windsorrc": {
+    "triedAt": "2027-01-01T23:56:08.581Z",
+    "pages": [
+      "https://www.windsorrcraceway.com"
+    ],
+    "found": []
+  },
+  "wolfram": {
+    "triedAt": "2027-01-01T23:56:09.921Z",
+    "pages": [
+      "https://www.wolframrc.com"
+    ],
+    "found": []
+  },
+  "wrcspeedway": {
+    "triedAt": "2027-01-01T23:56:10.089Z",
+    "pages": [
+      "http://wrcspeedway.com"
+    ],
+    "found": []
+  },
+  "xtremercraceway": {
+    "triedAt": "2027-01-01T23:56:12.540Z",
+    "pages": [
+      "http://www.xtremerc.ca",
+      "http://www.xtremerc.ca/pages/about-us2"
+    ],
+    "found": []
+  },
+  "zrh": {
+    "triedAt": "2027-01-01T23:56:12.687Z",
+    "pages": [
+      "http://www.RaceVTA.com"
+    ],
+    "found": []
+  },
+  "zwartkopsrcx": {
+    "triedAt": "2027-01-01T23:56:14.899Z",
+    "pages": [
+      "http://www.zwartkopsrcx.co.za"
+    ],
+    "found": []
+  }
+}
