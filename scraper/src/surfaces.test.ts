@@ -2,11 +2,11 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { test } from 'node:test';
-import { mergeLayouts, namedLayouts, websiteLayouts } from './layouts.js';
+import { mergeLayouts, namedLayouts, venueLayouts, websiteFindings } from './layouts.js';
 import { RACING, SURFACES, surfacesOf, type Layout } from './types.js';
 
 const namedSurfaces = (text: string) => surfacesOf({ layouts: namedLayouts(text) });
-const namedTrackSurfaces = (text: string) => surfacesOf({ layouts: websiteLayouts(text) });
+const namedTrackSurfaces = (text: string) => surfacesOf({ layouts: websiteFindings(text) });
 const root = resolve(import.meta.dirname, '../..');
 
 test('both readers can find every surface in the list', () => {
@@ -60,8 +60,30 @@ test('a surface never moves to another track', () => {
   assert.deepEqual(mergeLayouts([{ racing: 'offroad', surface: 'carpet' }, { racing: 'offroad', indoor: false }]).length, 2);
 });
 
-test('on a website, racing counts only beside a surface and a word for a track', () => {
-  assert.deepEqual(websiteLayouts('Off-road tires | Carpet spikes | Visit our indoor carpet off-road track | Crawler parts'), [{ racing: 'offroad', surface: 'carpet', indoor: true }]);
+test('on a website, racing counts only beside a surface, and the words are kept', () => {
+  assert.deepEqual(websiteFindings('Off-road tires | Carpet spikes | Dirt Oval rules | Visit our indoor carpet off-road track | Crawler parts'), [
+    { racing: 'offroad', surface: 'carpet', indoor: true, words: 'Visit our indoor carpet off-road track' },
+  ]);
+});
+
+test('a product, a closed track and a rule on a website are not tracks', () => {
+  for (const text of ['JConcepts 1/10 Dirt Oval Latemodel Body', 'Asphalt Track (permanently closed)', 'There will be no indoor carpet track this year', 'Dirt Oval RTR']) assert.deepEqual(websiteFindings(text), [], text);
+});
+
+test('a surface beside the second track does not count for the first', () => {
+  assert.deepEqual(namedLayouts('a fantastic OffRoad Track and OnRoad Asphalt Track'), [{ racing: 'offroad' }, { racing: 'onroad', surface: 'asphalt' }]);
+  assert.deepEqual(namedLayouts('the crawler course or outdoor off road dirt track'), [{ racing: 'offroad', surface: 'dirt', indoor: false }, { racing: 'crawling' }]);
+});
+
+test('a track for 1/28 cars is a Mini-Z track', () => {
+  assert.deepEqual(namedLayouts('We run a 1:28 scale RCP track'), [{ racing: 'miniz', surface: 'foam', scales: ['1/28'] }]);
+});
+
+test('the website adds tracks to LiveRC, and a loose surface only when LiveRC names none', () => {
+  const website: Layout[] = [{ surface: 'carpet' }, { racing: 'onroad', surface: 'asphalt' }];
+  assert.deepEqual(venueLayouts([{ racing: 'oval', surface: 'dirt' }], website), [{ racing: 'onroad', surface: 'asphalt' }, { racing: 'oval', surface: 'dirt' }]);
+  assert.deepEqual(venueLayouts([{ racing: 'oval' }], website), [{ racing: 'onroad', surface: 'asphalt' }, { racing: 'oval' }, { surface: 'carpet' }]);
+  assert.deepEqual(venueLayouts(), []);
 });
 
 test('every confirmed track has known words, and says how it is known and since when', () => {

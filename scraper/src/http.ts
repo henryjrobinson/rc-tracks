@@ -31,6 +31,8 @@ export type PoliteOptions = {
   retries?: number;
   /** Extra headers, such as a key. They go only to the site of the address, never to one it redirects to. */
   headers?: Record<string, string>;
+  /** Read and obey the robots.txt of the site, as is always done for LiveRC. For every website that we crawl. */
+  obeyRobots?: boolean;
 };
 export type PoliteFetch = (url: string, options?: PoliteOptions) => Promise<string>;
 type Page = { text: string; type: string };
@@ -47,28 +49,29 @@ const reasonOf = (error: unknown) => {
 
 /**
  * Makes the one function that sends requests. It remembers which sites refused, when each was last asked,
- * and the robots.txt of LiveRC, so make it once per run. Call it for one page at a time.
+ * and each robots.txt, so make it once per run. Call it for one page at a time.
  */
 export function createPoliteFetch(world: World = { fetch, sleep: (ms) => new Promise((r) => setTimeout(r, ms)), now: Date.now }): PoliteFetch {
   const refused = new Map<string, string>();
   const lastEnd = new Map<string, number>();
-  let liveRcRules: Robots | undefined;
+  const robots = new Map<string, Robots>();
 
   function refuse(site: string, reason: string): never {
     refused.set(site, reason);
     throw new Refused(reason);
   }
 
-  async function readLiveRcRules(): Promise<Robots> {
-    const url = `https://${LIVERC}/robots.txt`;
+  async function readRobots(site: string, origin: string): Promise<Robots> {
+    const url = isLiveRc(site) ? `https://${LIVERC}/robots.txt` : `${origin}/robots.txt`;
     try {
-      const { text, type } = await request(url, { accept: 'text/plain', retries: 2 }, true);
-      // A web page here is an error page or a check for robots. Its rules are unknown, so it does not count as "no rules".
-      if (!/^text\/plain\b/i.test(type)) throw new Error(`it is not a text file (${type || 'no type'})`);
+      const { text, type } = await request(url, { accept: 'text/plain', retries: isLiveRc(site) ? 2 : 0, ...(!isLiveRc(site) && { timeoutMs: 12_000, maxBytes: 600_000, cutAtLimit: true }) }, true);
+      // A web page here is an error page or a check for robots. For LiveRC its rules are then unknown, so it does not count as "no rules".
+      // Many small websites answer every address with their home page, and that has no rules in it.
+      if (isLiveRc(site) && !/^text\/plain\b/i.test(type)) throw new Error(`it is not a text file (${type || 'no type'})`);
       return parseRobots(text, 'rc-tracks');
     } catch (error) {
       if (error instanceof NotFound) return parseRobots('', 'rc-tracks');
-      return refuse(LIVERC, `robots.txt of ${LIVERC} could not be read, so nothing more is asked: ${reasonOf(error)}`);
+      return refuse(site, `robots.txt of ${site} could not be read, so nothing more is asked: ${reasonOf(error)}`);
     }
   }
 
@@ -77,12 +80,12 @@ export function createPoliteFetch(world: World = { fetch, sleep: (ms) => new Pro
     const site = siteOf(url);
     const stopped = refused.get(site);
     if (stopped) throw new Refused(stopped);
-    if (isLiveRc(site) && !forRobots) {
-      liveRcRules ??= await readLiveRcRules();
-      if (!isAllowed(liveRcRules, url.href)) throw new Refused(`robots.txt of ${LIVERC} does not allow ${url.href}`);
+    if ((isLiveRc(site) || options.obeyRobots) && !forRobots) {
+      if (!robots.has(site)) robots.set(site, await readRobots(site, url.origin));
+      if (!isAllowed(robots.get(site)!, url.href)) throw new Refused(`robots.txt of ${site} does not allow ${url.href}`);
     }
 
-    const pause = isLiveRc(site) ? Math.max(LIVERC_PAUSE_MS, liveRcRules?.pauseMs ?? 0) : OTHER_PAUSE_MS;
+    const pause = Math.max(isLiveRc(site) ? LIVERC_PAUSE_MS : OTHER_PAUSE_MS, robots.get(site)?.pauseMs ?? 0);
     const last = lastEnd.get(site);
     if (last !== undefined) await world.sleep(Math.max(0, last + pause - world.now()));
 

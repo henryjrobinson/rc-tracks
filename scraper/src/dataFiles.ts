@@ -6,6 +6,8 @@ const DATA_DIR = resolve(dirname(fileURLToPath(import.meta.url)), '../../site/da
 
 export const TRACKS = resolve(DATA_DIR, 'tracks.json');
 export const GEOCODED = resolve(DATA_DIR, 'tracks.geocoded.json');
+/** What the websites of the venues say. Only the website crawler writes it, so the LiveRC crawl cannot lose it. */
+export const WEBSITES = resolve(DATA_DIR, 'websites.json');
 export const GEOCODE_CACHE = resolve(DATA_DIR, 'geocode-cache.json');
 
 /** Reads a data file. Only a file that does not exist gives `missing`; a broken one is an error. */

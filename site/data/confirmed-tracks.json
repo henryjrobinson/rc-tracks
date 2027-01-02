@@ -1,4 +1,14 @@
 {
+  "amainsdrc": {
+    "layouts": [
+      { "surface": "dirt", "indoor": false },
+      { "racing": "offroad", "surface": "carpet", "indoor": true },
+      { "racing": "onroad", "surface": "carpet", "indoor": true },
+      { "racing": "oval", "indoor": false }
+    ],
+    "how": "amaintracks.com, the home page and the page about Silver Dollar RC Raceway",
+    "on": "2027-01-01"
+  },
   "deltarc": {
     "layouts": [
       { "racing": "offroad", "surface": "dirt", "indoor": false, "scales": ["1/8", "1/10"] },

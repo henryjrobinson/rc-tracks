@@ -6,7 +6,7 @@ Worldwide directory of RC tracks. Track details come from the public track pages
 
 - `scraper/` — Node/TypeScript crawler. Fetches the LiveRC index, then each track subdomain, and writes structured JSON.
 - `site/` — Next.js search site. Reads its own `site/data/*.json` at build time.
-- `site/data/` — Output: `tracks.json` (from LiveRC) and `tracks.geocoded.json` (with lat/lng).
+- `site/data/` — Output: `tracks.json` (from LiveRC), `tracks.geocoded.json` (with lat/lng) and `websites.json` (from the venues' own websites).
 
 ## Scraper
 
@@ -22,7 +22,7 @@ npm run geocode     # writes ../site/data/tracks.geocoded.json (uses Nominatim, 
 One venue can have several tracks, such as carpet for off-road and asphalt for on-road. Each track has `layouts`: a list with the racing, the surface, indoor or outdoor, and the scales. `scraper/src/layouts.ts` reads them from the description.
 
 - What a source does not say is left out. A surface is never worked out from the kind of racing or from another track at the venue, and never taken from a web search.
-- LiveRC comes first. `npm run enrich-website` reads the websites of the venues where LiveRC names no surface, and `geocode` keeps what it found.
+- LiveRC comes first. The website of the venue adds tracks. Where LiveRC names a surface, it adds only tracks of which it names the racing too.
 - The filters for racing, surface, and indoor or outdoor must all fit the same track.
 - Foam tile is shown as "Foam tile (RCP)".
 
@@ -31,6 +31,15 @@ When somebody knows a venue, add it to `site/data/confirmed-tracks.json`. That r
 ```json
 { "track-slug": { "layouts": [{ "racing": "miniz", "surface": "foam", "indoor": true, "scales": ["1/28"] }], "how": "Visited the track", "on": "2027-01-15" } }
 ```
+
+### Websites of the venues
+
+`npm run crawl-websites` reads the websites of the venues, and the "Website crawl" workflow does it every Wednesday. Each run takes the 130 that were read the longest ago, so each website is read about once a month.
+
+- It reads the home page and at most five more pages of the same site, chosen by the words in their links.
+- It obeys `robots.txt` of each website, and asks one website for one page at a time.
+- It does not read Facebook and other sites that are not the venue's own.
+- `site/data/websites.json` holds each track it found, with the page and the words that say so. A website that cannot be read keeps what it said before.
 
 Every request goes through `scraper/src/http.ts`, which keeps these rules:
 

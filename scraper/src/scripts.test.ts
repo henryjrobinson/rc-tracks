@@ -66,13 +66,19 @@ test('crawl: saves a full crawl, and a sample saves nothing', async (t) => {
   assert.equal(JSON.parse(read('tracks.json'))[0].city, 'Austin');
 });
 
-test('enrich-website: a website that refuses is skipped and the next one is read', async (t) => {
-  const { run, read } = await setUp(t, [track('a', { website: 'https://a.example/' }), track('b', { website: 'https://b.example/' })], {
-    'https://a.example/': answer(403), 'https://b.example/': answer(200, '<p>Indoor carpet track</p>'),
+test('crawl-websites: saves what the websites say, and touches no other file', async (t) => {
+  const { run, read, files } = await setUp(t, [track('a', { website: 'https://a.example/' }), track('b', { website: 'https://b.example/' })], {
+    'https://a.example/': answer(403), 'https://b.example/': answer(200, '<p>Indoor carpet oval track</p>'),
   });
-  const { code, output } = await run('enrich-website');
+  const before = read('tracks.json');
+  const { code, output } = await run('crawl-websites');
   assert.equal(code, 0, output);
-  assert.deepEqual(JSON.parse(read('tracks.geocoded.json')).map((x: GeocodedTrack) => [x.layouts, x.surfaceSource]), [[undefined, undefined], [[{ surface: 'carpet' }], 'website']]);
+  const reads = JSON.parse(read('websites.json'));
+  assert.match(reads.a.problem, /403/);
+  assert.deepEqual(reads.b.found, [{ racing: 'oval', surface: 'carpet', indoor: true, words: 'Indoor carpet oval track', page: 'https://b.example/' }]);
+  assert.equal(read('tracks.json'), before);
+  assert.deepEqual(files(), ['tracks.geocoded.json', 'tracks.json', 'websites.json']);
+  assert.equal((await run('crawl-websites', '--limit=x')).code, 1);
 });
 
 const place = (q: string) => `https://nominatim.openstreetmap.org/search?q=${encodeURIComponent(q)}&format=json&limit=1`;

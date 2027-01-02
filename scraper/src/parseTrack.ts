@@ -1,6 +1,6 @@
 import * as cheerio from 'cheerio';
 import { namedLayouts } from './layouts.js';
-import { surfacesOf, type IndexEntry, type LifetimeStats, type MonthlyStats, type Track } from './types.js';
+import type { IndexEntry, LifetimeStats, MonthlyStats, Track } from './types.js';
 
 const TITLE_SUFFIX = / :: Broadcast and Results :: LiveRC$/i;
 const NOSPAM = /noSpam\(\s*'([^']+)'\s*,\s*'([^']+)'\s*\)/i;
@@ -63,7 +63,6 @@ export function parseTrack(entry: IndexEntry, html: string, scrapedAt: string): 
     facebook: facebook && !/sharer|share\.php|dialog/.test(facebook) ? facebook : undefined,
     description: description?.slice(0, 800),
     layouts: layouts.length ? layouts : undefined,
-    surfaceSource: surfacesOf({ layouts }).length ? 'liverc' : undefined,
     indoor,
     scales: scales.length ? scales : undefined,
     dimensions,

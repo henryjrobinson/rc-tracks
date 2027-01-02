@@ -6,7 +6,7 @@
   "scripts": {
     "crawl": "tsx src/crawl.ts",
     "geocode": "tsx src/geocode.ts",
-    "enrich-website": "tsx src/enrich-website.ts",
+    "crawl-websites": "tsx src/crawl-websites.ts",
     "typecheck": "tsc -p .",
     "test": "tsx --test src/*.test.ts",
     "test-sample": "tsx src/crawl.ts --sample"
