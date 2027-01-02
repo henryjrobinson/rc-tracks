@@ -76,3 +76,15 @@ test('a website that fails keeps what it said, and a venue that left LiveRC goes
   assert.match(all.club.problem!, /403/);
   assert.equal(Date.parse(all.club.triedAt), NOW);
 });
+
+test('stops between venues of one website and between pages when the time is over, and keeps what was there', async () => {
+  let time = NOW;
+  const found = [{ racing: 'oval' as const, surface: 'dirt' as const, page: 'https://club.example/tracks', words: 'Dirt oval' }];
+  const asked: string[] = [];
+  const makeFetch = () => async (url: string) => { asked.push(url); time += 1000; return '<a href="/tracks">Tracks</a>'; };
+  const before = { a: read(40, { found }), b: read(35) };
+  const all = await crawlWebsites([venue('a', HOME), venue('b', HOME)], before, { limit: 10, maxMs: 500, now: () => time, makeFetch });
+  assert.deepEqual(asked, [HOME]);
+  assert.deepEqual(all.a.found, found);
+  assert.deepEqual(all.b, before.b);
+});

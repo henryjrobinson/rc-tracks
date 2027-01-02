@@ -12,7 +12,8 @@
     "test-sample": "tsx src/crawl.ts --sample"
   },
   "dependencies": {
-    "cheerio": "^1.0.0"
+    "cheerio": "^1.0.0",
+    "undici": "^7.25.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",

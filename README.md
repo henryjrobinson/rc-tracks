@@ -39,6 +39,7 @@ When somebody knows a venue, add it to `site/data/confirmed-tracks.json`. That r
 - It reads the home page and at most five more pages of the same site, chosen by the words in their links.
 - It obeys `robots.txt` of each website, and asks one website for one page at a time.
 - It does not read Facebook and other sites that are not the venue's own.
+- It asks only addresses on the public internet, and skips a website whose `robots.txt` wants a pause of more than 30 seconds.
 - `site/data/websites.json` holds each track it found, with the page and the words that say so. A website that cannot be read keeps what it said before.
 
 Every request goes through `scraper/src/http.ts`, which keeps these rules:

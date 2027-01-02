@@ -27,7 +27,7 @@ export function dueVenues(tracks: Venue[], reads: Reads, now: number): Venue[] {
 }
 
 /** Reads the home page and the pages that most likely describe the tracks. Throws when the home page cannot be read. */
-export async function readWebsite(website: string, before: WebsiteRead | undefined, politeFetch: PoliteFetch, triedAt: string): Promise<WebsiteRead> {
+export async function readWebsite(website: string, before: WebsiteRead | undefined, politeFetch: PoliteFetch, triedAt: string, isOutOfTime = () => false): Promise<WebsiteRead> {
   const found: Finding[] = [];
   const pages: string[] = [];
   const add = (html: string, page: string) => {
@@ -38,6 +38,7 @@ export async function readWebsite(website: string, before: WebsiteRead | undefin
   add(home, website);
   for (const page of trackPages(home, website)) {
     try {
+      if (isOutOfTime()) throw new Error('no time left in this run');
       add(await politeFetch(page, PAGE), page);
     } catch (error) {
       // A page that fails today can be back next month, so what it said stays.
@@ -57,14 +58,16 @@ export async function crawlWebsites(tracks: Venue[], reads: Reads, { limit, maxM
   const all: Reads = Object.fromEntries(Object.entries(reads).filter(([slug]) => listed.has(slug)));
   // Venues that share a website stand in one group, so that it never gets two requests at once.
   const groups = [...Map.groupBy(dueVenues(tracks, all, begin).slice(0, limit), ({ website }) => hostOf(website!)).values()];
+  const isOutOfTime = () => now() - begin >= maxMs;
   let done = 0;
   const work = async () => {
-    for (let group = groups.shift(); group && now() - begin < maxMs; group = groups.shift()) {
+    for (let group = groups.shift(); group && !isOutOfTime(); group = groups.shift()) {
       const politeFetch = makeFetch();
       for (const { slug, website } of group) {
+        if (isOutOfTime()) return;
         const triedAt = new Date(now()).toISOString();
         try {
-          all[slug] = await readWebsite(website!, all[slug], politeFetch, triedAt);
+          all[slug] = await readWebsite(website!, all[slug], politeFetch, triedAt, isOutOfTime);
           console.log(`${slug}: ${all[slug].pages.length} pages, ${all[slug].found.length} tracks named`);
         } catch (error) {
           const problem = (error as Error).message.slice(0, 200);
