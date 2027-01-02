@@ -1011,8 +1011,8 @@
   "countylineracewayandhobby": {
     "pages": [],
     "found": [],
-    "triedAt": "2026-01-01T00:00:00.000Z",
-    "problem": "robots.txt of countylineracewayandhobby.com could not be read, so nothing more is asked: fetch failed: connect ECONNREFUSED 127.0.0.1:80 (http://countylineracewayandhobby.com/robots.txt)"
+    "triedAt": "2027-01-02T00:14:27.967Z",
+    "problem": "robots.txt of countylineracewayandhobby.com could not be read, so nothing more is asked: fetch failed: countylineracewayandhobby.com is not on the public internet (http://countylineracewayandhobby.com"
   },
   "countylinerc": {
     "pages": [],
@@ -4364,8 +4364,8 @@
   "thanhlongrctrack": {
     "pages": [],
     "found": [],
-    "triedAt": "2026-01-01T00:00:00.000Z",
-    "problem": "robots.txt of www.vinguyenhobbies.com could not be read, so nothing more is asked: fetch failed: connect ETIMEDOUT 127.0.0.1:443 (https://www.vinguyenhobbies.com/robots.txt)"
+    "triedAt": "2027-01-02T00:14:27.978Z",
+    "problem": "robots.txt of www.vinguyenhobbies.com could not be read, so nothing more is asked: fetch failed: www.vinguyenhobbies.com is not on the public internet (https://www.vinguyenhobbies.com/robots.txt)"
   },
   "thedirt": {
     "triedAt": "2027-01-01T23:57:58.180Z",
