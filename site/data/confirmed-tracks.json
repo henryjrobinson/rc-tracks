@@ -1,7 +1,7 @@
 {
   "amainsdrc": {
     "layouts": [
-      { "surface": "dirt", "indoor": false },
+      { "racing": "offroad", "surface": "dirt", "indoor": false },
       { "racing": "offroad", "surface": "carpet", "indoor": true },
       { "racing": "onroad", "surface": "carpet", "indoor": true },
       { "racing": "oval", "indoor": false }
